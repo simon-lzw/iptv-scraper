@@ -1,7 +1,7 @@
 #EXTM3U
 #PLAYLIST: 瑞典 (SE) IPTV 直播源
-#生成时间: 2026-11-28 21:31:51
-#频道数: 68
+#生成时间: 2026-11-29 09:51:12
+#频道数: 69
 
 # ===== 瑞典 (SE) =====
 
@@ -187,6 +187,9 @@ https://stream.sundskanalen.se/live/view/index.m3u8
 
 #EXTINF:-1 tvg-id="SuryoyoSat.se" tvg-logo="https://i.imgur.com/naCNjaB.png" group-title="瑞典",Suryoyo Sat
 https://player-api.new.livestream.com/accounts/10187302/events/6785118/broadcasts/237816618.secure.m3u8
+
+#EXTINF:-1 tvg-id="TV3.gh@SD" tvg-logo="https://i.imgur.com/8t967Hq.png" group-title="瑞典",TV3 (Ghana) (1080p)
+https://cdn.adesaplus.com/TV3/index.m3u8
 
 #EXTINF:-1 tvg-id="TV3.ws@SD" tvg-logo="https://i.imgur.com/VT2Tqmr.png" group-title="瑞典",TV3 (Samoa) (720p) [Not 24/7]
 https://customer-ezarl905qqr949qs.cloudflarestream.com/856e914abd09e036ce9ce4fa649278b2/manifest/video.m3u8
