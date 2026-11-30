@@ -1,7 +1,7 @@
 #EXTM3U
 #PLAYLIST: 德国 (DE) IPTV 直播源
-#生成时间: 2026-11-29 21:33:59
-#频道数: 161
+#生成时间: 2026-11-30 11:02:23
+#频道数: 162
 
 # ===== 德国 (DE) =====
 
@@ -118,6 +118,9 @@ https://jmp2.uk/plu-65c4960d11ced7000812c433.m3u8
 
 #EXTINF:-1 tvg-id="GermanyShore.de@DACH" tvg-logo="https://images.pluto.tv/channels/6447dea7e94c380008dba94c/colorLogoPNG.png" group-title="德国",Germany Shore
 https://jmp2.uk/plu-6447dea7e94c380008dba94c.m3u8
+
+#EXTINF:-1 tvg-id="HGTV.de@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/HGTV_logo.svg/960px-HGTV_logo.svg.png" group-title="德国",HGTV (Germany)
+http://46.244.99.71:8181/stream/18/index.m3u8
 
 #EXTINF:-1 tvg-id="HRFernsehen.de" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/HR-Fernsehen_Logo_2023.svg/500px-HR-Fernsehen_Logo_2023.svg.png" group-title="德国",HR
 https://hrhlsde.akamaized.net/hls/live/2024526/hrhlsde/master.m3u8

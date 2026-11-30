@@ -1,7 +1,7 @@
 #EXTM3U
 #PLAYLIST: 斯里兰卡 (LK) IPTV 直播源
-#生成时间: 2026-11-29 21:33:59
-#频道数: 5
+#生成时间: 2026-11-30 11:02:23
+#频道数: 9
 
 # ===== 斯里兰卡 (LK) =====
 
@@ -11,11 +11,23 @@ https://ahasatv.lk/live-stream/rewind-3600.m3u8
 #EXTINF:-1 tvg-id="HiruTV.lk@SD" tvg-logo="https://i.imgur.com/M66UqPB.png" group-title="斯里兰卡",Hiru TV (360p) [Not 24/7]
 https://tv.hiruhost.com:1936/8012/8012/playlist.m3u8
 
+#EXTINF:-1 tvg-id="ITN.lk@SD" tvg-logo="https://i.imgur.com/NLu3guG.png" group-title="斯里兰卡",ITN (576p) [Geo-blocked]
+https://str001.peotv.lk/ndrm/live/itn/master.m3u8
+
 #EXTINF:-1 tvg-id="JayaTV.lk@SD" tvg-logo="https://i.imgur.com/J8NA1i9.jpeg" group-title="斯里兰卡",Jaya TV (1080p)
 https://live.jayatv.lk/hls/stream.m3u8
 
+#EXTINF:-1 tvg-id="SirasaTV.lk@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/Sirasa_TV_Logo.png/500px-Sirasa_TV_Logo.png" group-title="斯里兰卡",Sirasa TV (576p) [Geo-blocked]
+https://str001.peotv.lk/ndrm/live/sirasa/master.m3u8
+
 #EXTINF:-1 tvg-id="Swarnavahini.lk@SD" tvg-logo="https://i.imgur.com/0hnpeq9.png" group-title="斯里兰卡",Swarnavahini (480p)
 https://teledrama.ebc.lk/TTT/proxy.php
+
+#EXTINF:-1 tvg-id="TNLTV.lk@SD" tvg-logo="https://i.imgur.com/UWsxPJK.png" group-title="斯里兰卡",TNL TV (576p) [Geo-blocked]
+https://str001.peotv.lk/ndrm/live/tv-supreme/master.m3u8
+
+#EXTINF:-1 tvg-id="TVDerana.lk@SD" tvg-logo="https://i.imgur.com/vToOI2s.png" group-title="斯里兰卡",TV Derana (576p) [Geo-blocked]
+https://str001.peotv.lk/ndrm/live/derana/master.m3u8
 
 #EXTINF:-1 tvg-id="TalentTV.lk@HD" tvg-logo="https://talenttv.lk/logo-footer.png" group-title="斯里兰卡",Talent TV (720p)
 http://live.talenttv.lk:8080/hls/x8kd5n3tm8e8lsv/index.m3u8
