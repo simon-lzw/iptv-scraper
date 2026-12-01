@@ -1,7 +1,7 @@
 #EXTM3U
 #PLAYLIST: 爱尔兰 (IE) IPTV 直播源
-#生成时间: 2026-11-30 11:02:23
-#频道数: 22
+#生成时间: 2026-12-01 04:26:10
+#频道数: 23
 
 # ===== 爱尔兰 (IE) =====
 
@@ -46,6 +46,9 @@ https://live.rte.ie/live/a/channel2/channel2.isml/channel2.m3u8
 
 #EXTINF:-1 tvg-id="www.nova.ie" tvg-logo="https://upload.wikimedia.org/wikipedia/en/a/a1/Nova-web1-228x150.jpg" group-title="爱尔兰",Radio Nova
 https://playerservices.streamtheworld.com/api/livestream-redirect/RADIONOVA.mp3
+
+#EXTINF:-1 tvg-id="SkySportsNews.ie@SD" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1314.png" group-title="爱尔兰",Sky Sports News (Ireland) (720p)
+http://92.118.39.47:8081/skyarena/index.m3u8
 
 #EXTINF:-1 tvg-id="spin1038.com" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/2e/Spin_400x400.png" group-title="爱尔兰",Spin 103.8
 https://live-bauerie.sharp-stream.com/SP
