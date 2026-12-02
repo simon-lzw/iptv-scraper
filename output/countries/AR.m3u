@@ -1,7 +1,7 @@
 #EXTM3U
 #PLAYLIST: 阿根廷 (AR) IPTV 直播源
-#生成时间: 2026-12-01 04:26:10
-#频道数: 77
+#生成时间: 2026-12-02 12:14:35
+#频道数: 78
 
 # ===== 阿根廷 (AR) =====
 
@@ -226,6 +226,9 @@ http://www.coninfo.net:1935/previsoratv/live/playlist.m3u8
 
 #EXTINF:-1 tvg-id="TVPublica.ar" tvg-logo="https://i.imgur.com/4hYYpiu.png" group-title="阿根廷",Televisión Pública
 https://www.youtube.com/user/TVPublicaArgentina/live
+
+#EXTINF:-1 tvg-id="TelpinTVCanal2HD.ar@SD" tvg-logo="https://i.imgur.com/qcVSZvo.png" group-title="阿根廷",Telpin TV Canal 2 HD (1080p)
+https://mistserver.telpin.com.ar:8443/hls/telpinlive/index.m3u8
 
 #EXTINF:-1 tvg-id="UrbanaTeve.ar" tvg-logo="https://yt3.ggpht.com/ytc/AKedOLQLeFMWMeoumi-o24ohLPXSEdNL5-oJ9W5oP5KnnA=s900-c-k-c0x00ffffff-no-rj" group-title="阿根廷",Urbana Tevé
 https://www.youtube.com/channel/UCTnbbQUGmWEKeCq9wWoyN0g/live
