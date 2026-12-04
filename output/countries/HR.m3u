@@ -1,7 +1,7 @@
 #EXTM3U
 #PLAYLIST: 克罗地亚 (HR) IPTV 直播源
-#生成时间: 2026-12-03 16:18:34
-#频道数: 38
+#生成时间: 2026-12-04 13:39:24
+#频道数: 39
 
 # ===== 克罗地亚 (HR) =====
 
@@ -79,6 +79,9 @@ https://live.osjecka.com/live/index.m3u8
 
 #EXTINF:-1 tvg-id="PlavaVinkovacka.hr" tvg-logo="https://i.imgur.com/WJJNtQ3.jpg" group-title="克罗地亚",Plava Vinkovačka
 https://edge2.livebroadcastsolutions.com/hls/stream.m3u8
+
+#EXTINF:-1 tvg-id="PronewsTV.gr@SD" tvg-logo="https://i.ibb.co/zGQpM3Y/download-7.png" group-title="克罗地亚",Pronews TV (720p)
+https://pro.free.hr:3887/live/pronewslive.m3u8
 
 #EXTINF:-1 tvg-id="RTLCroatia.hr" tvg-logo="https://i.imgur.com/zAjr6pO.png" group-title="克罗地亚",RTL
 https://d1cs5tlhj75jxe.cloudfront.net/rtl/playlist.m3u8
