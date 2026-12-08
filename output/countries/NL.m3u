@@ -1,7 +1,7 @@
 #EXTM3U
 #PLAYLIST: 荷兰 (NL) IPTV 直播源
-#生成时间: 2026-12-07 10:58:47
-#频道数: 62
+#生成时间: 2026-12-08 03:20:46
+#频道数: 63
 
 # ===== 荷兰 (NL) =====
 
@@ -64,6 +64,9 @@ http://d3isaxd2t6q8zm.cloudfront.net/live/omroepzeeland/tv/index.m3u8
 
 #EXTINF:-1 tvg-id="OmropFryslanTV.nl" tvg-logo="https://i.imgur.com/0VKJLAK.png" group-title="荷兰",Omrop Fryslân
 https://d3pvma9xb2775h.cloudfront.net/live/omropfryslan/f8f68bd5/playlist.m3u8
+
+#EXTINF:-1 tvg-id="ParamountNetwork.nl@SD" tvg-logo="https://i.imgur.com/I0JJySN.png" group-title="荷兰",Paramount Network (Netherlands)
+http://195.184.91.188:8080/play/14/index.m3u8
 
 #EXTINF:-1 tvg-id="Qmusic.nl@SD" tvg-logo="https://i.imgur.com/fMTuqDu.png" group-title="荷兰",Qmusic (720p)
 https://stream.qmusic.nl/qmusic/videohls.m3u8
