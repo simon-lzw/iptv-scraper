@@ -1,7 +1,7 @@
 #EXTM3U
 #PLAYLIST: 斯洛伐克 (SK) IPTV 直播源
-#生成时间: 2026-12-09 14:15:27
-#频道数: 60
+#生成时间: 2026-12-10 16:21:38
+#频道数: 61
 
 # ===== 斯洛伐克 (SK) =====
 
@@ -25,6 +25,9 @@ https://dash3.antik.sk/live/test_docubox_medium_atk/playlist.m3u8
 
 #EXTINF:-1 tvg-id="EWTNBonumTV.hu@SD" tvg-logo="https://i.imgur.com/LdsRz2E.png" group-title="斯洛伐克",EWTN/Bonum TV
 https://dash2.antik.sk/live/ewtn_bonum/index.m3u8
+
+#EXTINF:-1 tvg-id="EnglishClubTV.uk@SD" tvg-logo="https://i.imgur.com/9FMvaRK.png" group-title="斯洛伐克",English Club TV
+https://dash2.antik.sk/live/test_ectv_hd_1200/playlist.m3u8
 
 #EXTINF:-1 tvg-id="EuronewsEnglish.fr@HD" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Euro_News.png" group-title="斯洛伐克",Euronews English HD
 https://dash4.antik.sk/live/test_euronews/playlist.m3u8

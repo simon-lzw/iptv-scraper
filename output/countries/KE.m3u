@@ -1,7 +1,7 @@
 #EXTM3U
 #PLAYLIST: 肯尼亚 (KE) IPTV 直播源
-#生成时间: 2026-12-09 14:15:27
-#频道数: 12
+#生成时间: 2026-12-10 16:21:38
+#频道数: 13
 
 # ===== 肯尼亚 (KE) =====
 
@@ -31,6 +31,9 @@ https://www.standardmedia.co.ke/ktnnews/live
 
 #EXTINF:-1 tvg-id="KTNNews.pk@SD" tvg-logo="https://i.imgur.com/RtEzpPQ.png" group-title="肯尼亚",KTN News (360p)
 https://vodzong.mjunoon.tv:8087/streamtest/KTNNews-151/playlist.m3u8
+
+#EXTINF:-1 tvg-id="KamemeTV.ke@SD" tvg-logo="https://i.imgur.com/z0yttDX.png" group-title="肯尼亚",Kameme TV (1080p)
+https://kamemetv.co.ke/hls/ktv.m3u8
 
 #EXTINF:-1 tvg-id="NTV.ke" tvg-logo="https://i.imgur.com/OpoLjfv" group-title="肯尼亚",NTV Kenya
 https://www.youtube.com/c/NTVKenyaOnline/live
