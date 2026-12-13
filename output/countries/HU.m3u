@@ -1,7 +1,7 @@
 #EXTM3U
 #PLAYLIST: 匈牙利 (HU) IPTV 直播源
-#生成时间: 2026-12-12 16:29:51
-#频道数: 121
+#生成时间: 2026-12-13 15:31:47
+#频道数: 122
 
 # ===== 匈牙利 (HU) =====
 
@@ -49,6 +49,9 @@ https://citytv.hu/playlist.m3u8
 
 #EXTINF:-1 tvg-id="Cool.hu" tvg-logo="https://media.port.hu/images/001/591/100x100/760.jpg" group-title="匈牙利",Cool
 http://141.94.193.53:80/Cool_HD/index.m3u8
+
+#EXTINF:-1 tvg-id="CoolTV.hu@SD" tvg-logo="https://i.imgur.com/rXJtthd.png" group-title="匈牙利",Cool TV (Hungary) (1080p) [Geo-blocked]
+http://141.94.193.53/Cool_HD/index.m3u8
 
 #EXTINF:-1 tvg-id="CsurgoTV.hu@SD" tvg-logo="https://i.imgur.com/vVOEYuj.png" group-title="匈牙利",Csurgo TV (720p)
 https://cstv.medialivecdn.hu/csurgotv/27725804dc13aa23b3970414524d2dbf.sdp/playlist.m3u8
