@@ -1,7 +1,7 @@
 #EXTM3U
 #PLAYLIST: 韩国 (KR) IPTV 直播源
-#生成时间: 2026-12-13 15:31:47
-#频道数: 105
+#生成时间: 2026-12-14 16:52:02
+#频道数: 107
 
 # ===== 韩国 (KR) =====
 
@@ -241,6 +241,12 @@ https://cdn.pishow.tv/ott/live/1017/master.m3u8
 
 #EXTINF:-1 tvg-id="MBCPlusDrama.sa@SD" tvg-logo="https://i.imgur.com/lxWdjXG.png" group-title="韩国",MBC+ Drama (1080p)
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-plus-drama/e37251ec2aac8f6c98f75cd0fa37cd28/index.m3u8
+
+#EXTINF:-1 tvg-id="MBCPlusPower.ae@SD" tvg-logo="https://i.imgur.com/SWa6PX4.png" group-title="韩国",MBC+ Power (1080p)
+http://edge01.cdn.omxx.net/live/ar/sa/mbc/mbc_power/index.m3u8
+
+#EXTINF:-1 tvg-id="MBCPlusVariety.ae@SD" tvg-logo="https://i.imgur.com/SfA0YaR.png" group-title="韩国",MBC+ Variety (1080p)
+http://edge01.cdn.omxx.net/live/ar/sa/mbc/mbc_variety/index.m3u8
 
 #EXTINF:-1 tvg-id="MTN.kr@SD" tvg-logo="https://i.imgur.com/MS0lqoG.png" group-title="韩国",MTN (720p)
 http://183.110.27.87/mtnlive/720/playlist.m3u8
