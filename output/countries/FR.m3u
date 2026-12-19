@@ -1,6 +1,6 @@
 #EXTM3U
 #PLAYLIST: 法国 (FR) IPTV 直播源
-#生成时间: 2026-12-18 18:38:52
+#生成时间: 2026-12-19 07:27:52
 #频道数: 90
 
 # ===== 法国 (FR) =====
@@ -40,9 +40,6 @@ http://145.239.5.177/361/index.m3u8
 
 #EXTINF:-1 tvg-id="CanalPlusActionEurope.nl@Slovakia" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/Canal%2B_Action_2024.svg/1920px-Canal%2B_Action_2024.svg.png" group-title="法国",Canal+ Action Europe Slovakia (720p)
 http://151.80.18.177:86/Canal+_Family_HD/index.m3u8
-
-#EXTINF:-1 tvg-id="CanalPlusGolf.at@SD" tvg-logo="https://www.canalplus.at/media/spthn43t/bild.png" group-title="法国",Canal+ Golf
-https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=126394448
 
 #EXTINF:-1 tvg-id="CanalPlusSport2SK.sk@SD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/a/ab/CANAL%2B_SPORT_2.svg/revision/latest?cb=20241028202739" group-title="法国",Canal+ Sport 2 SK
 http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-canal-plus-sport2/live_fullhd?offsetSeconds=0
@@ -208,6 +205,9 @@ http://145.239.5.177/333/index.m3u8
 
 #EXTINF:-1 tvg-id="RTFrance.fr@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/RT-France-logo.svg/960px-RT-France-logo.svg.png" group-title="法国",RT France (1080p) [Geo-blocked]
 https://rt-fra.rttv.com/dvr/rtfrance/playlist.m3u8
+
+#EXTINF:-1 tvg-id="SkyArte.it@HD" tvg-logo="https://i.imgur.com/IK4Hlwt.png" group-title="法国",Sky Arte (1080p)
+http://edge01.cdn.omxx.net/live/it/it/unit/sky-arte/index.m3u8
 
 #EXTINF:-1 tvg-id="TF1.fr" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/Logo_TF1_2013.svg/500px-Logo_TF1_2013.svg.png" group-title="法国",TF1
 http://151.80.18.177:86/TF1_HD/index.m3u8

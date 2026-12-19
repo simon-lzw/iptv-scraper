@@ -1,6 +1,6 @@
 #EXTM3U
 #PLAYLIST: 波兰 (PL) IPTV 直播源
-#生成时间: 2026-12-18 18:38:52
+#生成时间: 2026-12-19 07:27:52
 #频道数: 181
 
 # ===== 波兰 (PL) =====
@@ -13,6 +13,9 @@ https://stream.4fun.tv:8889/hls/4fk.m3u8
 
 #EXTINF:-1 tvg-id="4FunTV.pl" tvg-logo="https://i.imgur.com/rI1wo2l.png" group-title="波兰",4 Fun TV
 https://stream.4fun.tv:8888/sd/4fun_sd_high.m3u8
+
+#EXTINF:-1 tvg-id="AMCEurope.uk@Poland" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/AMC_logo_2019.svg/960px-AMC_logo_2019.svg.png" group-title="波兰",AMC Europe Poland (720p)
+http://edge01.cdn.omxx.net/live/pl/pl/unit/amc_hd/index.m3u8
 
 #EXTINF:-1 tvg-id="AXNBlack.pl" tvg-logo="https://i.imgur.com/Nqvx6nz.png" group-title="波兰",AXN Black (Poland) (576i)
 http://92.114.85.87:8014/play/a00h/index.m3u8
@@ -148,9 +151,6 @@ https://bd93cfed.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdX
 
 #EXTINF:-1 tvg-id="FightBox.nl" tvg-logo="https://i.imgur.com/mRsnztA.png" group-title="波兰",FightBox Poland (576i)
 http://92.114.85.87:8003/play/a00b/index.m3u8
-
-#EXTINF:-1 tvg-id="FilmMania.hu@Poland" tvg-logo="https://i.imgur.com/crhsomk.png" group-title="波兰",Film Mania Poland
-https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=3165750608
 
 #EXTINF:-1 tvg-id="FokusTV.pl" tvg-logo="https://i.imgur.com/emWWd5k.png" group-title="波兰",Fokus TV
 http://92.114.85.87:8018/play/a00i/index.m3u8

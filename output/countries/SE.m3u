@@ -1,7 +1,7 @@
 #EXTM3U
 #PLAYLIST: 瑞典 (SE) IPTV 直播源
-#生成时间: 2026-12-18 18:38:52
-#频道数: 67
+#生成时间: 2026-12-19 07:27:52
+#频道数: 68
 
 # ===== 瑞典 (SE) =====
 
@@ -73,6 +73,9 @@ https://jmp2.uk/plu-6380c428dd0f47000799907c.m3u8
 
 #EXTINF:-1 tvg-id="Kanal10.se" tvg-logo="https://i.imgur.com/vlh699v.png" group-title="瑞典",Kanal 10 Sverige
 https://rrr.sz.xlcdn.com/?account=cn_kanal10media&file=live_transcoded&type=live&service=wowza&protocol=https&output=playlist.m3u8
+
+#EXTINF:-1 tvg-id="Kanal5.se@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/d3/Kanal_5_%26_TV5_Logo_2024.svg" group-title="瑞典",Kanal 5 (Sweden) (720p)
+http://edge01.cdn.omxx.net/live/se/se/unit/kanal_5/index.m3u8
 
 #EXTINF:-1 tvg-id="Kunskapskanalen.se" tvg-logo="https://i.imgur.com/9YBxoGc.png" group-title="瑞典",Kunskapskanalen
 https://svt-live-channel.akamaized.net/l6/se/svtk/manifest.mpd?format=dash&defaultSubLang=1
@@ -152,6 +155,9 @@ https://svt-live-channel.akamaized.net/l6/se/svt2/manifest.mpd?format=dash&defau
 #EXTINF:-1 tvg-id="SVT24.se" tvg-logo="https://i.imgur.com/o9M7Tiq.png" group-title="瑞典",SVT 24
 https://svt-live-channel.akamaized.net/l6/se/svtb/manifest.mpd?format=dash&defaultSubLang=1
 
+#EXTINF:-1 tvg-id="SVT1.se@SD" tvg-logo="https://i.imgur.com/j6KusQX.png" group-title="瑞典",SVT1 (720p)
+http://edge01.cdn.omxx.net/live/se/se/unit/svt_1/index.m3u8
+
 #EXTINF:-1 tvg-id="SVT1.se@HD" tvg-logo="https://i.imgur.com/j6KusQX.png" group-title="瑞典",SVT1 HD (1080p) [Geo-blocked]
 https://svt-live-channel.akamaized.net/l4/se/svt1/master-fmp4.m3u8?defaultSubLang=1&format=hls
 
@@ -190,9 +196,6 @@ https://customer-ezarl905qqr949qs.cloudflarestream.com/856e914abd09e036ce9ce4fa6
 
 #EXTINF:-1 tvg-id="TV3LaPlata.co@SD" tvg-logo="https://i.imgur.com/uRMq5HC.jpeg" group-title="瑞典",TV3 La Plata (480p)
 https://live.amelbatv.co:81/teleopita/index.fmp4.m3u8
-
-#EXTINF:-1 tvg-id="TV3Plus.dk@SD" tvg-logo="https://i.imgur.com/pj9jZHP.png" group-title="瑞典",TV3+
-https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=3897746736
 
 #EXTINF:-1 tvg-id="TV4LaVall.es@SD" tvg-logo="https://i.imgur.com/NqjFVHp.png" group-title="瑞典",TV4 La Vall (1080p)
 https://valldeuxo.gestec-video.com/hls/lavall.m3u8
