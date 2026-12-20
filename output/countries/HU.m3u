@@ -1,7 +1,7 @@
 #EXTM3U
 #PLAYLIST: 匈牙利 (HU) IPTV 直播源
-#生成时间: 2026-12-19 18:06:12
-#频道数: 122
+#生成时间: 2026-12-20 07:36:48
+#频道数: 126
 
 # ===== 匈牙利 (HU) =====
 
@@ -20,6 +20,9 @@ http://141.94.193.53:80/ATV_HD/index.m3u8
 #EXTINF:-1 tvg-id="ATV.hu@SD" tvg-logo="https://i.imgur.com/85sIvrX.png" group-title="匈牙利",ATV (Hungary) (160p)
 https://streamservers.atv.hu/atvlive/atvstream_1_aac/playlist.m3u8
 
+#EXTINF:-1 tvg-logo="http://www.dealood.com/content/uploads/images/March2019/5c9721a07ea87-images-large.png" group-title="匈牙利",AlföldTV
+https://cloudfront41.lexanetwork.com:1344/relay01/livestream006.sdp/playlist.m3u8
+
 #EXTINF:-1 tvg-id="AnimalPlanet.hu@SD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/3/30/Animal_Planet_2018_II.svg/revision/latest?cb=20191206182106" group-title="匈牙利",Animal Planet (Hungary)
 http://88.212.7.14/live/animal_hun/index.m3u8
 
@@ -32,6 +35,9 @@ http://telekomsrbije.com:2095/play/lhpjmkfVyhON1JAiZCx7vgvje3t-Jiqa5d94ZBmKAqQgI
 #EXTINF:-1 tvg-id="BTV.hu@SD" tvg-logo="https://i.imgur.com/0PKqn3V.png" group-title="匈牙利",BTV (Hungary) (360p)
 https://cloudfront44.lexanetwork.com:1344/freerelay/babolnatv.sdp/playlist.m3u8
 
+#EXTINF:-1 tvg-id="BajaiTV.hu" tvg-logo="https://i.imgur.com/cyReGWh.png" group-title="匈牙利",Bajai TV
+https://cloudfront41.lexanetwork.com:1344/relay01/livestream002.sdp/playlist.m3u8
+
 #EXTINF:-1 tvg-id="BalatonTV.hu" tvg-logo="https://i.imgur.com/ip8L5Vt.jpg" group-title="匈牙利",Balaton TV
 https://stream.iptvservice.eu/hls/balatontv.m3u8
 
@@ -40,6 +46,9 @@ https://budapest-cache-1.antik.sk/live/bartok_radio/index.m3u8
 
 #EXTINF:-1 group-title="匈牙利",Berente TV
 https://stream.streaming4u.hu/BerenteTV/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/MGkvVQg.png" group-title="匈牙利",Budakalász
+https://www.youtube.com/tvbudakalasz/live
 
 #EXTINF:-1 group-title="匈牙利",Budapest Európa TV
 https://cloudfront44.lexanetwork.com:1344/freerelay/bpetv.sdp/playlist.m3u8
@@ -71,8 +80,8 @@ https://m1b2.worldcast.tv/dancetelevisionone/2/dancetelevisionone.m3u8
 #EXTINF:-1 tvg-id="DankoRadio.hu" tvg-logo="https://upload.wikimedia.org/wikipedia/hu/c/c4/Danko-radio-logo.png?utm_source=hu.wikipedia.org&utm_campaign=index&utm_content=original" group-title="匈牙利",Dankó Rádió
 https://icast.connectmedia.hu/4747/mr7.aac
 
-#EXTINF:-1 tvg-logo="TV.h" group-title="匈牙利",DikhTv
-http://88.212.7.14/live/dikh/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/34/Dikhtv.png" group-title="匈牙利",DikhTv
+https://www.youtube.com/c/DikhTvGipsyTv/live
 
 #EXTINF:-1 tvg-id="DunaTV.hu" tvg-logo="https://i.imgur.com/b4RXacY.png" group-title="匈牙利",Duna TV
 http://141.94.193.53:80/Duna_HD/index.m3u8
@@ -80,8 +89,8 @@ http://141.94.193.53:80/Duna_HD/index.m3u8
 #EXTINF:-1 tvg-id="DunaWorld.hu" tvg-logo="https://i.imgur.com/DciAdFF.png" group-title="匈牙利",Duna World / M4+ Sport
 http://141.94.193.53:80/Duna_World_M4_Sport+_HD/index.m3u8
 
-#EXTINF:-1 tvg-id="EsztergomTV.hu" group-title="匈牙利",ES TV (Esztergom)
-https://cloudfront44.lexanetwork.com:1344/relay44_1/HDE040.sdp/playlist.m3u8
+#EXTINF:-1 tvg-id="DunaWorld.hu@HD" tvg-logo="https://i.imgur.com/uOBQJZS.png" group-title="匈牙利",Duna World HD (1080p)
+http://edge01.cdn.omxx.net/live/hu/hu/unit/duna_world/index.m3u8
 
 #EXTINF:-1 tvg-id="BonumTV.hu" tvg-logo="https://katolikus.tv/wp-content/themes/bonum/img/ewtn-badge.jpg" group-title="匈牙利",EWTN TV
 https://hls.iptvservice.eu/hls/ewtn-hd.m3u8
@@ -137,6 +146,9 @@ https://cloudfront44.lexanetwork.com:1344/relay44_1/HDE043.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="HGTV.hu@SD" tvg-logo="https://i.imgur.com/KMcR9z9.png" group-title="匈牙利",HGTV (Hungary)
 http://88.212.7.14/live/hgtv_hun/index.m3u8
 
+#EXTINF:-1 tvg-logo="https://www.halomtv.hu/sites/all/themes/gfx_zen/logo.png" group-title="匈牙利",Halom TV
+http://212.92.13.108:8080/live/livestream1.m3u8
+
 #EXTINF:-1 tvg-id="HangulatTV.hu@SD" tvg-logo="https://play-lh.googleusercontent.com/uBasB1USS1zI0tdHUbhUg356TwmworMA5P_7UGnhvg3z6LXX6n1bEk7Qj3cE3-yuToA" group-title="匈牙利",Hangulat TV (720p)
 https://iptv01.eurocable.co.hu/EC-HANGULATTV/index.m3u8
 
@@ -161,9 +173,6 @@ http://141.94.193.53:80/Izaura_TV_HD/index.m3u8
 #EXTINF:-1 tvg-logo="https://myonlineradio.hu/public/uploads/radio_img/juventus-radio/play_250_250.webp" group-title="匈牙利",Juventus Rádió
 https://budapest-cache-1.antik.sk/live/juventus/index.m3u8
 
-#EXTINF:-1 group-title="匈牙利",Jászsági Térségi TV
-https://cloudfront44.lexanetwork.com:1344/relay01/broadcast007.sdp/playlist.m3u8
-
 #EXTINF:-1 group-title="匈牙利",Kanizsa TV
 https://cloudfront44.lexanetwork.com:1344/freerelay/kanizsavtv.sdp/playlist.m3u8
 
@@ -184,6 +193,9 @@ https://budapest-cache-1.antik.sk/live/kossuth_radio/index.m3u8
 
 #EXTINF:-1 group-title="匈牙利",Líceum TV
 http://193.225.32.62:8890/live.m3u8
+
+#EXTINF:-1 tvg-logo="https://kincsempark.hu/wp-content/uploads/2016/11/fejlec_logo_f-1.png" group-title="匈牙利",Lóverseny közvetítés
+https://cloudfront41.lexanetwork.com:1344/xrelay/loverseny2.sdp/playlist.m3u8
 
 #EXTINF:-1 tvg-id="M1.hu" tvg-logo="https://i.imgur.com/neddXUd.png" group-title="匈牙利",M1
 http://141.94.193.53:80/M1_HD/index.m3u8

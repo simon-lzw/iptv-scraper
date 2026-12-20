@@ -1618,7 +1618,7 @@
   },
   {
     "name": "AMC Latin America (1080p)",
-    "url": "http://15.204.246.24:8080/AMCHD/index.m3u8",
+    "url": "http://138.121.15.230:9002/AMC/index.m3u8",
     "group": "Movies",
     "country_code": "ZZ",
     "country_name_zh": "ZZ",
@@ -2069,7 +2069,7 @@
   },
   {
     "name": "ATN Bangla (720p)",
-    "url": "http://tvsen5.aynascope.net/atnbangla/index.m3u8",
+    "url": "https://tvsen5.aynaott.com/atnbangla/index.m3u8",
     "group": "General",
     "country_code": "ZZ",
     "country_name_zh": "ZZ",
@@ -2212,11 +2212,11 @@
   },
   {
     "name": "AYNI TV (1080p)",
-    "url": "http://15.204.246.24:8080/AyniTVHD/index.m3u8",
+    "url": "https://edge.enhdtv.com/aynitv/index.m3u8",
     "group": "General",
     "country_code": "ZZ",
     "country_name_zh": "ZZ",
-    "ip_version": "ipv4",
+    "ip_version": "domain",
     "score": 0.0,
     "source": "iptv-org all streams",
     "is_active": true
@@ -2465,7 +2465,7 @@
   },
   {
     "name": "Abya Yala TV (720p)",
-    "url": "http://15.204.246.24:8080/AbyaYalaTvHD/index.m3u8",
+    "url": "http://190.181.61.93:8000/play/a00m/index.m3u8",
     "group": "General",
     "country_code": "ZZ",
     "country_name_zh": "ZZ",
@@ -2514,17 +2514,6 @@
     "country_code": "ZZ",
     "country_name_zh": "ZZ",
     "ip_version": "domain",
-    "score": 0.0,
-    "source": "iptv-org all streams",
-    "is_active": true
-  },
-  {
-    "name": "Active Family HD (1080i)",
-    "url": "http://92.114.85.87:8010/play/a00p/index.m3u8",
-    "group": "Family",
-    "country_code": "ZZ",
-    "country_name_zh": "ZZ",
-    "ip_version": "ipv4",
     "score": 0.0,
     "source": "iptv-org all streams",
     "is_active": true
@@ -3267,6 +3256,17 @@
     "is_active": true
   },
   {
+    "name": "Al Mamlaka TV (720p)",
+    "url": "http://edge01.cdn.omxx.net/live/ar/jo/xx/almamlaka/index.m3u8",
+    "group": "News",
+    "country_code": "ZZ",
+    "country_name_zh": "ZZ",
+    "ip_version": "domain",
+    "score": 0.0,
+    "source": "iptv-org all streams",
+    "is_active": true
+  },
+  {
     "name": "Al Masar TV (576p)",
     "url": "https://starmenajo.com/hls/almasar/index.m3u8",
     "group": "News",
@@ -3718,14 +3718,14 @@
     "is_active": true
   },
   {
-    "name": "Alawla TV (1080p)",
+    "name": "Alawla TV",
     "url": "https://live.alawla.tv/hls/stream.m3u8",
-    "group": "General",
+    "group": "Iraq",
     "country_code": "ZZ",
     "country_name_zh": "ZZ",
     "ip_version": "domain",
     "score": 0.0,
-    "source": "iptv-org all streams",
+    "source": "Free-TV/IPTV (global)",
     "is_active": true
   },
   {
@@ -3864,17 +3864,6 @@
     "name": "Alfath Sonnah TV (1080p)",
     "url": "https://alfat7-q.com:5443/alsona/streams/096709129419176949609301.m3u8",
     "group": "Religious",
-    "country_code": "ZZ",
-    "country_name_zh": "ZZ",
-    "ip_version": "domain",
-    "score": 0.0,
-    "source": "iptv-org all streams",
-    "is_active": true
-  },
-  {
-    "name": "Alfold TV (1080p)",
-    "url": "https://cloudfront41.lexanetwork.com:1344/relay01/livestream006.sdp/playlist.m3u8",
-    "group": "Entertainment",
     "country_code": "ZZ",
     "country_name_zh": "ZZ",
     "ip_version": "domain",
@@ -4271,6 +4260,17 @@
     "name": "Alternativa TV (720p)",
     "url": "https://live20.bozztv.com/giatv/giatv-alternativatv/alternativatv/playlist.m3u8",
     "group": "Undefined",
+    "country_code": "ZZ",
+    "country_name_zh": "ZZ",
+    "ip_version": "domain",
+    "score": 0.0,
+    "source": "iptv-org all streams",
+    "is_active": true
+  },
+  {
+    "name": "Althania (1080p)",
+    "url": "https://live.kwikmotion.com/syriatv02live/syriatv02.smil/playlist.m3u8",
+    "group": "General",
     "country_code": "ZZ",
     "country_name_zh": "ZZ",
     "ip_version": "domain",
@@ -4875,28 +4875,6 @@
   {
     "name": "Apsua TV (1080p)",
     "url": "https://gcmx3v3owcj.a.trbcdn.net/livemaster/ba7pu_fgej0zelpw.smil/playlist.m3u8?blstid=null",
-    "group": "General",
-    "country_code": "ZZ",
-    "country_name_zh": "ZZ",
-    "ip_version": "domain",
-    "score": 0.0,
-    "source": "iptv-org all streams",
-    "is_active": true
-  },
-  {
-    "name": "Aqjaiyq (576p)",
-    "url": "https://stream.kaztrk.kz/regional/oraltv/index.m3u8",
-    "group": "General",
-    "country_code": "ZZ",
-    "country_name_zh": "ZZ",
-    "ip_version": "domain",
-    "score": 0.0,
-    "source": "iptv-org all streams",
-    "is_active": true
-  },
-  {
-    "name": "Aqtobe (576p)",
-    "url": "https://stream.kaztrk.kz/regional/aktobetv/index.m3u8",
     "group": "General",
     "country_code": "ZZ",
     "country_name_zh": "ZZ",
@@ -5566,8 +5544,8 @@
     "is_active": true
   },
   {
-    "name": "Atyray (720p)",
-    "url": "https://stream.kaztrk.kz/regional/atyrautv/index.m3u8",
+    "name": "Attessia TV (576p)",
+    "url": "http://edge01.cdn.omxx.net/live/ar/tn/xx/attessia/index.m3u8",
     "group": "General",
     "country_code": "ZZ",
     "country_name_zh": "ZZ",
@@ -6457,17 +6435,6 @@
     "is_active": true
   },
   {
-    "name": "Bajai TV (720p)",
-    "url": "https://cloudfront41.lexanetwork.com:1344/relay01/livestream002.sdp/playlist.m3u8",
-    "group": "General",
-    "country_code": "ZZ",
-    "country_name_zh": "ZZ",
-    "ip_version": "domain",
-    "score": 0.0,
-    "source": "iptv-org all streams",
-    "is_active": true
-  },
-  {
     "name": "Bajo Techo TV (1080p) [Not 24/7]",
     "url": "https://fox.hostlagarto.com:8081/bajotechotv/tracks-v1a1/mono.m3u8",
     "group": "Shop",
@@ -6606,6 +6573,17 @@
     "country_code": "ZZ",
     "country_name_zh": "ZZ",
     "ip_version": "ipv4",
+    "score": 0.0,
+    "source": "iptv-org all streams",
+    "is_active": true
+  },
+  {
+    "name": "Bang Bang (576p)",
+    "url": "http://edge01.cdn.omxx.net/live/al/al/unit/bang_bang/index.m3u8",
+    "group": "Kids",
+    "country_code": "ZZ",
+    "country_name_zh": "ZZ",
+    "ip_version": "domain",
     "score": 0.0,
     "source": "iptv-org all streams",
     "is_active": true
@@ -6999,6 +6977,17 @@
     "name": "Benin Web TV (720p)",
     "url": "https://stream.beninwebtv.bj/2/live/stream.m3u8",
     "group": "News",
+    "country_code": "ZZ",
+    "country_name_zh": "ZZ",
+    "ip_version": "domain",
+    "score": 0.0,
+    "source": "iptv-org all streams",
+    "is_active": true
+  },
+  {
+    "name": "Berbere TV (720p)",
+    "url": "http://edge01.cdn.omxx.net/live/fr/fr/unit/berbere_tv/index.m3u8",
+    "group": "Culture",
     "country_code": "ZZ",
     "country_name_zh": "ZZ",
     "ip_version": "domain",
@@ -7909,8 +7898,8 @@
     "is_active": true
   },
   {
-    "name": "C Star (720p)",
-    "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/cstar/live.livx/playlist.m3u8",
+    "name": "C Star (1080p)",
+    "url": "http://edge01.cdn.omxx.net/live/fr/fr/unit/c_star/index.m3u8",
     "group": "Entertainment",
     "country_code": "ZZ",
     "country_name_zh": "ZZ",
@@ -8548,7 +8537,7 @@
   },
   {
     "name": "CVC (1080p)",
-    "url": "http://15.204.246.24:8080/CVCHD/index.m3u8",
+    "url": "http://190.181.61.93:8000/play/a00p/index.m3u8",
     "group": "Religious",
     "country_code": "ZZ",
     "country_name_zh": "ZZ",
@@ -11572,6 +11561,28 @@
     "is_active": true
   },
   {
+    "name": "Cine+ Emotion (1080p)",
+    "url": "http://edge01.cdn.omxx.net/live/fr/fr/unit/cine_emotion_hd/index.m3u8",
+    "group": "Movies",
+    "country_code": "ZZ",
+    "country_name_zh": "ZZ",
+    "ip_version": "domain",
+    "score": 0.0,
+    "source": "iptv-org all streams",
+    "is_active": true
+  },
+  {
+    "name": "Cine+ Frisson (720p)",
+    "url": "http://edge01.cdn.omxx.net/live/fr/fr/unit/cine_frisson_hd/index.m3u8",
+    "group": "Movies",
+    "country_code": "ZZ",
+    "country_name_zh": "ZZ",
+    "ip_version": "domain",
+    "score": 0.0,
+    "source": "iptv-org all streams",
+    "is_active": true
+  },
+  {
     "name": "Cine.Ar (1080p)",
     "url": "http://200.50.155.180:8010/play/a0h12/index.m3u8",
     "group": "Movies",
@@ -12892,8 +12903,8 @@
     "is_active": true
   },
   {
-    "name": "Cufo",
-    "url": "https://digitalb-live.morescreens.com/DAL_1_005/playlist.m3u8?application_id=backoffice1&application_installation_id=1&authority_instance_id=spectar-prd-digitalb&detected_delivery_method=hls&id=DAL_1_005&playlist_template=nginx&profile_id=1&ps=94d0066599d8f74d1c090e93ac4617b6491d3629d2e2d770870fcef1f7effa25b204aa53b3821da5e9e65bee8e94331bcae2cb344d0739ca3a938b4ef2051cc8&subscriber_id=1&token=142cda7d50870275a9ca7988ff001b32ab30709b&uuid=backoffice1&vh=7ab82e63aae8510c6b37ea16da502e54e441a5a1a88bce0c8ed63da99bce948d86253d64ae00424dda8b9c8b6e2cd0f6cd79d8b0a56e10759210cdf4f6761d11&video_id=12498",
+    "name": "Cufo (576p)",
+    "url": "http://edge01.cdn.omxx.net/live/al/al/unit/cufo/index.m3u8",
     "group": "Kids",
     "country_code": "ZZ",
     "country_name_zh": "ZZ",
@@ -12994,17 +13005,6 @@
     "name": "DASDING 90.8 (720p)",
     "url": "https://swrdasdingvr-hls.akamaized.net/hls/live/2018681/dasdingvr/master.m3u8",
     "group": "Music",
-    "country_code": "ZZ",
-    "country_name_zh": "ZZ",
-    "ip_version": "domain",
-    "score": 0.0,
-    "source": "iptv-org all streams",
-    "is_active": true
-  },
-  {
-    "name": "DAZN F1",
-    "url": "https://tvorb.net/ZTV/6918-live.m3u8",
-    "group": "Sports",
     "country_code": "ZZ",
     "country_name_zh": "ZZ",
     "ip_version": "domain",
@@ -15752,6 +15752,17 @@
     "is_active": true
   },
   {
+    "name": "Elhiwar Ettounsi TV (720p)",
+    "url": "http://edge01.cdn.omxx.net/live/ar/tn/xx/elhiwar_ettounsi/index.m3u8",
+    "group": "General",
+    "country_code": "ZZ",
+    "country_name_zh": "ZZ",
+    "ip_version": "domain",
+    "score": 0.0,
+    "source": "iptv-org all streams",
+    "is_active": true
+  },
+  {
     "name": "Elias Pina TV (720p) [Not 24/7]",
     "url": "https://cloud2.streaminglivehd.com:1936/8078/8078/playlist.m3u8",
     "group": "General",
@@ -16137,17 +16148,6 @@
     "is_active": true
   },
   {
-    "name": "Ertis (1080p) [Not 24/7]",
-    "url": "https://stream.kaztrk.kz/regional/pavlodartv/index.m3u8",
-    "group": "General",
-    "country_code": "ZZ",
-    "country_name_zh": "ZZ",
-    "ip_version": "domain",
-    "score": 0.0,
-    "source": "iptv-org all streams",
-    "is_active": true
-  },
-  {
     "name": "Ertsulovneba (720p)",
     "url": "https://stream.sstv.ge/live/sstv/playlist.m3u8",
     "group": "Religious",
@@ -16396,17 +16396,6 @@
     "country_code": "ZZ",
     "country_name_zh": "ZZ",
     "ip_version": "domain",
-    "score": 0.0,
-    "source": "iptv-org all streams",
-    "is_active": true
-  },
-  {
-    "name": "European Racing Channel",
-    "url": "http://144.2.90.144:8001/1:0:19:1F0E:2E:55:300000:0:0:0",
-    "group": "Sports",
-    "country_code": "ZZ",
-    "country_name_zh": "ZZ",
-    "ip_version": "ipv4",
     "score": 0.0,
     "source": "iptv-org all streams",
     "is_active": true
@@ -16698,12 +16687,12 @@
     "is_active": true
   },
   {
-    "name": "F10 HD (720p)",
-    "url": "http://15.204.246.24:8080/F10HD/index.m3u8",
+    "name": "F10 HD (1080p) [Geo-blocked]",
+    "url": "https://tv2.bitstreaming.net:3235/multi_live/play.m3u8",
     "group": "General",
     "country_code": "ZZ",
     "country_name_zh": "ZZ",
-    "ip_version": "ipv4",
+    "ip_version": "domain",
     "score": 0.0,
     "source": "iptv-org all streams",
     "is_active": true
@@ -16734,6 +16723,17 @@
     "name": "FB TV (720p)",
     "url": "http://1hskrdto.rocketcdn.com/fenerbahcetv.smil/playlist.m3u8",
     "group": "Sports",
+    "country_code": "ZZ",
+    "country_name_zh": "ZZ",
+    "ip_version": "domain",
+    "score": 0.0,
+    "source": "iptv-org all streams",
+    "is_active": true
+  },
+  {
+    "name": "FEM (1080p)",
+    "url": "http://edge02.cdn.omxx.net/live/no/no/unit/fem/index.m3u8",
+    "group": "Lifestyle",
     "country_code": "ZZ",
     "country_name_zh": "ZZ",
     "ip_version": "domain",
@@ -16973,17 +16973,6 @@
     "is_active": true
   },
   {
-    "name": "FX (Turkiye) [Geo-blocked]",
-    "url": "https://saran-live.ercdn.net/fx/index.m3u8",
-    "group": "Undefined",
-    "country_code": "ZZ",
-    "country_name_zh": "ZZ",
-    "ip_version": "domain",
-    "score": 0.0,
-    "source": "iptv-org all streams",
-    "is_active": true
-  },
-  {
     "name": "FX 1",
     "url": "https://fxtvhls.wns.live/hls/stream.m3u8",
     "group": "Entertainment",
@@ -17012,6 +17001,17 @@
     "country_code": "ZZ",
     "country_name_zh": "ZZ",
     "ip_version": "ipv4",
+    "score": 0.0,
+    "source": "iptv-org all streams",
+    "is_active": true
+  },
+  {
+    "name": "FX [Geo-blocked]",
+    "url": "https://saran-live.ercdn.net/fx/index.m3u8",
+    "group": "Undefined",
+    "country_code": "ZZ",
+    "country_name_zh": "ZZ",
+    "ip_version": "domain",
     "score": 0.0,
     "source": "iptv-org all streams",
     "is_active": true
@@ -17392,7 +17392,7 @@
   },
   {
     "name": "Film & Arts (1080p)",
-    "url": "http://15.204.246.24:8080/FilmArtsHD/index.m3u8",
+    "url": "http://200.115.120.1:8000/play/ca131/index.m3u8",
     "group": "Movies",
     "country_code": "ZZ",
     "country_name_zh": "ZZ",
@@ -19492,6 +19492,17 @@
     "is_active": true
   },
   {
+    "name": "HCH (720p)",
+    "url": "https://streaming.onnethn.com/HCH/playlist.m3u8",
+    "group": "News",
+    "country_code": "ZZ",
+    "country_name_zh": "ZZ",
+    "ip_version": "domain",
+    "score": 0.0,
+    "source": "iptv-org all streams",
+    "is_active": true
+  },
+  {
     "name": "HD365 TV",
     "url": "https://s2.netstreaming.eu/hd365.m3u8",
     "group": "General",
@@ -19902,6 +19913,17 @@
     "name": "Handystar (404p) [Not 24/7]",
     "url": "https://sparhandytv.cdn.ses-ps.com/live/channel01/hls/index.m3u8",
     "group": "Shop",
+    "country_code": "ZZ",
+    "country_name_zh": "ZZ",
+    "ip_version": "domain",
+    "score": 0.0,
+    "source": "iptv-org all streams",
+    "is_active": true
+  },
+  {
+    "name": "Hannibal TV (720p)",
+    "url": "http://edge01.cdn.omxx.net/live/ar/tn/xx/hannibal/index.m3u8",
+    "group": "General",
     "country_code": "ZZ",
     "country_name_zh": "ZZ",
     "ip_version": "domain",
@@ -20449,6 +20471,17 @@
     "is_active": true
   },
   {
+    "name": "Hola! TV Latin America (720p)",
+    "url": "https://streaming.onnethn.com/HOLA_TV/playlist.m3u8",
+    "group": "Entertainment",
+    "country_code": "ZZ",
+    "country_name_zh": "ZZ",
+    "ip_version": "domain",
+    "score": 0.0,
+    "source": "iptv-org all streams",
+    "is_active": true
+  },
+  {
     "name": "Holvoet TV (720p) [Not 24/7]",
     "url": "https://unlimited1-us.dps.live/holvoettv/holvoettv.smil/playlist.m3u8",
     "group": "Culture",
@@ -20485,17 +20518,6 @@
     "name": "Home 4K",
     "url": "http://88.212.7.14/live/test_home_uhd_tizen/playlist.m3u8",
     "group": "Relax",
-    "country_code": "ZZ",
-    "country_name_zh": "ZZ",
-    "ip_version": "ipv4",
-    "score": 0.0,
-    "source": "iptv-org all streams",
-    "is_active": true
-  },
-  {
-    "name": "Home TV",
-    "url": "http://92.114.85.87:8010/play/a00h/index.m3u8",
-    "group": "Undefined",
     "country_code": "ZZ",
     "country_name_zh": "ZZ",
     "ip_version": "ipv4",
@@ -21079,6 +21101,17 @@
     "name": "IRIB 4 (576p)",
     "url": "http://edge01.cdn.omxx.net/live/ir/ir/unit/irib_4/index.m3u8",
     "group": "Culture",
+    "country_code": "ZZ",
+    "country_name_zh": "ZZ",
+    "ip_version": "domain",
+    "score": 0.0,
+    "source": "iptv-org all streams",
+    "is_active": true
+  },
+  {
+    "name": "IRIB Omid (1082p)",
+    "url": "http://edge01.cdn.omxx.net/live/ir/ir/unit/irib_omid/index.m3u8",
+    "group": "Kids",
     "country_code": "ZZ",
     "country_name_zh": "ZZ",
     "ip_version": "domain",
@@ -22297,17 +22330,6 @@
     "is_active": true
   },
   {
-    "name": "Jambyl (360p) [Not 24/7]",
-    "url": "https://stream.kaztrk.kz/regional/taraztv/index.m3u8",
-    "group": "General",
-    "country_code": "ZZ",
-    "country_name_zh": "ZZ",
-    "ip_version": "domain",
-    "score": 0.0,
-    "source": "iptv-org all streams",
-    "is_active": true
-  },
-  {
     "name": "Jan TV (576p)",
     "url": "https://d1msejlow1t3l4.cloudfront.net/fta/jantv/playlist.m3u8",
     "group": "General",
@@ -22322,6 +22344,17 @@
     "name": "Jantantra TV (576p)",
     "url": "https://d1msejlow1t3l4.cloudfront.net/fta/jantantratv/playlist.m3u8",
     "group": "News",
+    "country_code": "ZZ",
+    "country_name_zh": "ZZ",
+    "ip_version": "domain",
+    "score": 0.0,
+    "source": "iptv-org all streams",
+    "is_active": true
+  },
+  {
+    "name": "Jaszsagi Tersegi TV (440p)",
+    "url": "https://cloudfront44.lexanetwork.com:1344/relay01/broadcast007.sdp/playlist.m3u8",
+    "group": "General",
     "country_code": "ZZ",
     "country_name_zh": "ZZ",
     "ip_version": "domain",
@@ -24277,17 +24310,6 @@
     "is_active": true
   },
   {
-    "name": "Kokshe (720p) [Not 24/7]",
-    "url": "https://stream.kaztrk.kz/regional/kokshetautv/index.m3u8",
-    "group": "General",
-    "country_code": "ZZ",
-    "country_name_zh": "ZZ",
-    "ip_version": "domain",
-    "score": 0.0,
-    "source": "iptv-org all streams",
-    "is_active": true
-  },
-  {
     "name": "Kolalnas TV",
     "url": "https://htvint.mada.ps/kolalnas/index.m3u8",
     "group": "News",
@@ -25753,7 +25775,7 @@
   {
     "name": "Love Nature 4K (2160p) [Geo-blocked]",
     "url": "https://pb-ehs1glsha1juy.akamaized.net/Love_Nature_4K.m3u8",
-    "group": "Outdoor",
+    "group": "Documentary",
     "country_code": "ZZ",
     "country_name_zh": "ZZ",
     "ip_version": "domain",
@@ -25873,7 +25895,7 @@
   },
   {
     "name": "Luna TV Canal 53 (1080p) [Not 24/7]",
-    "url": "https://stream.lunatv.do/hls/prueba.m3u8",
+    "url": "https://streamtv.wnetwork.app/luzdivinatv.m3u8",
     "group": "General",
     "country_code": "ZZ",
     "country_name_zh": "ZZ",
@@ -25917,7 +25939,7 @@
   },
   {
     "name": "Luz Divina TV (1080p) [Not 24/7]",
-    "url": "https://streamtv.wnetwork.app/luzdivinatv.m3u8",
+    "url": "https://video.udwn.net:19360/luzdivinatv/luzdivinatv.m3u8",
     "group": "Religious",
     "country_code": "ZZ",
     "country_name_zh": "ZZ",
@@ -26775,7 +26797,7 @@
   },
   {
     "name": "Maasranga TV (720p)",
-    "url": "http://tvsen5.aynascope.net/maasrangatv/index.m3u8",
+    "url": "https://tvsen5.aynaott.com/maasrangatv/index.m3u8",
     "group": "Entertainment",
     "country_code": "ZZ",
     "country_name_zh": "ZZ",
@@ -26797,7 +26819,7 @@
   },
   {
     "name": "Madani Channel English (720p)",
-    "url": "http://tvsen7.aynascope.net/MadaniTV/index.m3u8",
+    "url": "https://streaming.madanichannel.tv/static/streaming-playlists/hls/c6a600b0-82cb-454a-8953-2bb2bb372edc/master.m3u8",
     "group": "Religious",
     "country_code": "ZZ",
     "country_name_zh": "ZZ",
@@ -27170,17 +27192,6 @@
     "is_active": true
   },
   {
-    "name": "Mangystay (540p) [Not 24/7]",
-    "url": "https://stream.kaztrk.kz/regional/mangystautv/index.m3u8",
-    "group": "General",
-    "country_code": "ZZ",
-    "country_name_zh": "ZZ",
-    "ip_version": "domain",
-    "score": 0.0,
-    "source": "iptv-org all streams",
-    "is_active": true
-  },
-  {
     "name": "Maniel TV (720p) [Not 24/7]",
     "url": "https://5790d294af2dc.streamlock.net/manieltv/manieltv/playlist.m3u8",
     "group": "General",
@@ -27227,17 +27238,6 @@
   {
     "name": "Manoranjan TV (720p)",
     "url": "https://cdn.pishow.tv/ott/live/1013/master.m3u8",
-    "group": "Entertainment",
-    "country_code": "ZZ",
-    "country_name_zh": "ZZ",
-    "ip_version": "domain",
-    "score": 0.0,
-    "source": "iptv-org all streams",
-    "is_active": true
-  },
-  {
-    "name": "Mansudae Television (1080i) [Not 24/7]",
-    "url": "https://live.koryocdn.org/mansudae/index.m3u8",
     "group": "Entertainment",
     "country_code": "ZZ",
     "country_name_zh": "ZZ",
@@ -28650,6 +28650,28 @@
     "country_code": "ZZ",
     "country_name_zh": "ZZ",
     "ip_version": "ipv4",
+    "score": 0.0,
+    "source": "iptv-org all streams",
+    "is_active": true
+  },
+  {
+    "name": "Mix Bel Araby (720p)",
+    "url": "http://edge01.cdn.omxx.net/live/ar/eg/xx/mix_bel_araby/index.m3u8",
+    "group": "Entertainment",
+    "country_code": "ZZ",
+    "country_name_zh": "ZZ",
+    "ip_version": "domain",
+    "score": 0.0,
+    "source": "iptv-org all streams",
+    "is_active": true
+  },
+  {
+    "name": "Mix One (576p)",
+    "url": "http://edge01.cdn.omxx.net/live/ar/eg/xx/mix_one/index.m3u8",
+    "group": "Entertainment",
+    "country_code": "ZZ",
+    "country_name_zh": "ZZ",
+    "ip_version": "domain",
     "score": 0.0,
     "source": "iptv-org all streams",
     "is_active": true
@@ -31394,6 +31416,17 @@
     "is_active": true
   },
   {
+    "name": "Novelas TV (504p)",
+    "url": "http://edge01.cdn.omxx.net/live/fr/fr/unit/novelas_tv_hd/index.m3u8",
+    "group": "Series",
+    "country_code": "ZZ",
+    "country_name_zh": "ZZ",
+    "ip_version": "domain",
+    "score": 0.0,
+    "source": "iptv-org all streams",
+    "is_active": true
+  },
+  {
     "name": "Novo Tempo (720p)",
     "url": "http://186.219.52.187/novo_tempo/index.m3u8",
     "group": "Religious",
@@ -32175,17 +32208,6 @@
     "is_active": true
   },
   {
-    "name": "OcioNews TV (1080p)",
-    "url": "https://stream.ocionews.com/ocionews/index.m3u8",
-    "group": "General;News",
-    "country_code": "ZZ",
-    "country_name_zh": "ZZ",
-    "ip_version": "domain",
-    "score": 0.0,
-    "source": "iptv-org all streams",
-    "is_active": true
-  },
-  {
     "name": "Ogun State TV (576p)",
     "url": "https://hls-live-media-gc.cdn01.net/mpegts/232076_1278310/gNLf8P8wQsQG5Xo6J_cBuA/1796195571/media_mpegts_0.m3u8",
     "group": "General",
@@ -32813,17 +32835,6 @@
     "is_active": true
   },
   {
-    "name": "Ontustik (360p)",
-    "url": "https://stream.kaztrk.kz/regional/shymkenttv/index.m3u8",
-    "group": "General",
-    "country_code": "ZZ",
-    "country_name_zh": "ZZ",
-    "ip_version": "domain",
-    "score": 0.0,
-    "source": "iptv-org all streams",
-    "is_active": true
-  },
-  {
     "name": "Onza TV (1080p)",
     "url": "https://streaming.hostpannel.lat/hls/video_156/index.m3u8",
     "group": "General",
@@ -32969,6 +32980,17 @@
   {
     "name": "Oviedo TV",
     "url": "https://video.wilohosting.com:19360/oviedotv/oviedotv.m3u8",
+    "group": "General",
+    "country_code": "ZZ",
+    "country_name_zh": "ZZ",
+    "ip_version": "domain",
+    "score": 0.0,
+    "source": "iptv-org all streams",
+    "is_active": true
+  },
+  {
+    "name": "OxiTV (720p) [Not 24/7]",
+    "url": "https://5790d294af2dc.streamlock.net/oxitv/live/playlist.m3u8",
     "group": "General",
     "country_code": "ZZ",
     "country_name_zh": "ZZ",
@@ -33331,7 +33353,7 @@
   },
   {
     "name": "Palenque TV (576p)",
-    "url": "http://15.204.246.24:8080/PalenqueTVSD/index.m3u8",
+    "url": "http://190.181.61.93:8000/play/a009/index.m3u8",
     "group": "General",
     "country_code": "ZZ",
     "country_name_zh": "ZZ",
@@ -34232,6 +34254,17 @@
     "is_active": true
   },
   {
+    "name": "Piwi+ (720p)",
+    "url": "http://edge01.cdn.omxx.net/live/fr/fr/unit/piwi_hd/index.m3u8",
+    "group": "Undefined",
+    "country_code": "ZZ",
+    "country_name_zh": "ZZ",
+    "ip_version": "domain",
+    "score": 0.0,
+    "source": "iptv-org all streams",
+    "is_active": true
+  },
+  {
     "name": "Planet 100.9 FM (1080p)",
     "url": "https://streamlov.alsolnet.com/planet1009fm/live/playlist.m3u8",
     "group": "Music",
@@ -34246,6 +34279,39 @@
     "name": "Planeta Channel [Not 24/7]",
     "url": "https://vs20.live.opencaster.com/planetachannel_089eff6d/index.m3u8",
     "group": "General",
+    "country_code": "ZZ",
+    "country_name_zh": "ZZ",
+    "ip_version": "domain",
+    "score": 0.0,
+    "source": "iptv-org all streams",
+    "is_active": true
+  },
+  {
+    "name": "Planete+ (1080p)",
+    "url": "http://edge01.cdn.omxx.net/live/fr/fr/unit/planete/index.m3u8",
+    "group": "Undefined",
+    "country_code": "ZZ",
+    "country_name_zh": "ZZ",
+    "ip_version": "domain",
+    "score": 0.0,
+    "source": "iptv-org all streams",
+    "is_active": true
+  },
+  {
+    "name": "Planete+ Aventure (1080p)",
+    "url": "http://edge01.cdn.omxx.net/live/fr/fr/unit/planete_a_e_hd/index.m3u8",
+    "group": "Undefined",
+    "country_code": "ZZ",
+    "country_name_zh": "ZZ",
+    "ip_version": "domain",
+    "score": 0.0,
+    "source": "iptv-org all streams",
+    "is_active": true
+  },
+  {
+    "name": "Planete+ Crime (504p)",
+    "url": "http://edge01.cdn.omxx.net/live/fr/fr/unit/plan_te_crime/index.m3u8",
+    "group": "Series",
     "country_code": "ZZ",
     "country_name_zh": "ZZ",
     "ip_version": "domain",
@@ -34431,7 +34497,7 @@
   },
   {
     "name": "Poder de Dios TV (1080p)",
-    "url": "http://15.204.246.24:8080/PoderdeDiosHD/index.m3u8",
+    "url": "http://186.33.57.100:8000/play/a2h1/index.m3u8",
     "group": "Religious",
     "country_code": "ZZ",
     "country_name_zh": "ZZ",
@@ -34510,6 +34576,17 @@
     "name": "Polimer TV (720p)",
     "url": "https://cdn.pishow.tv/ott/live/1241/master.m3u8",
     "group": "Entertainment",
+    "country_code": "ZZ",
+    "country_name_zh": "ZZ",
+    "ip_version": "domain",
+    "score": 0.0,
+    "source": "iptv-org all streams",
+    "is_active": true
+  },
+  {
+    "name": "Polonia 1 (576p)",
+    "url": "http://edge01.cdn.omxx.net/live/pl/pl/unit/polonia_1/index.m3u8",
+    "group": "Undefined",
     "country_code": "ZZ",
     "country_name_zh": "ZZ",
     "ip_version": "domain",
@@ -34729,7 +34806,7 @@
   {
     "name": "Prime Asia TV (1080p)",
     "url": "http://primeasia.selfip.net/Samsung/index.m3u8",
-    "group": "Undefined",
+    "group": "General",
     "country_code": "ZZ",
     "country_name_zh": "ZZ",
     "ip_version": "domain",
@@ -35310,17 +35387,6 @@
     "is_active": true
   },
   {
-    "name": "Qostanai (576p) [Not 24/7]",
-    "url": "https://stream.kaztrk.kz/regional/kostanaytv/index.m3u8",
-    "group": "Undefined",
-    "country_code": "ZZ",
-    "country_name_zh": "ZZ",
-    "ip_version": "domain",
-    "score": 0.0,
-    "source": "iptv-org all streams",
-    "is_active": true
-  },
-  {
     "name": "Quang Nam TV",
     "url": "https://freem3u.xyz/api/live/play.m3u8?vid=80",
     "group": "Undefined",
@@ -35423,28 +35489,6 @@
     "name": "Qwest TV Jazz & Beyond (1080p)",
     "url": "https://samsungau-qwestjazz-samsungtv-zw2jc.amagi.tv/playlist/samsungau-qwestjazz-samsungtv/playlist.m3u8",
     "group": "Music",
-    "country_code": "ZZ",
-    "country_name_zh": "ZZ",
-    "ip_version": "domain",
-    "score": 0.0,
-    "source": "iptv-org all streams",
-    "is_active": true
-  },
-  {
-    "name": "Qyzyljar (720p)",
-    "url": "https://stream.kaztrk.kz/regional/petropavltv/index.m3u8",
-    "group": "Undefined",
-    "country_code": "ZZ",
-    "country_name_zh": "ZZ",
-    "ip_version": "domain",
-    "score": 0.0,
-    "source": "iptv-org all streams",
-    "is_active": true
-  },
-  {
-    "name": "Qyzylorda (720p)",
-    "url": "https://stream.kaztrk.kz/regional/kyzylordatv/index.m3u8",
-    "group": "General",
     "country_code": "ZZ",
     "country_name_zh": "ZZ",
     "ip_version": "domain",
@@ -35695,6 +35739,17 @@
     "is_active": true
   },
   {
+    "name": "REY TV Canal 39 (720p)",
+    "url": "https://cloudvideo.servers10.com:8081/8064/index.m3u8",
+    "group": "General",
+    "country_code": "ZZ",
+    "country_name_zh": "ZZ",
+    "ip_version": "domain",
+    "score": 0.0,
+    "source": "iptv-org all streams",
+    "is_active": true
+  },
+  {
     "name": "RFH (1080p)",
     "url": "http://58bd5b7a98e04.streamlock.net/medienasa-live/RFH_high/playlist.m3u8",
     "group": "General",
@@ -35830,6 +35885,17 @@
     "name": "RMC Life (1080p)",
     "url": "https://d3dcdjv6dx07iz.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-eaaww2dyp3iih/RMC_Life_FR.m3u8",
     "group": "Entertainment;Interactive",
+    "country_code": "ZZ",
+    "country_name_zh": "ZZ",
+    "ip_version": "domain",
+    "score": 0.0,
+    "source": "iptv-org all streams",
+    "is_active": true
+  },
+  {
+    "name": "RMC Sport 1 (1080p)",
+    "url": "http://edge01.cdn.omxx.net/live/fr/fr/unit/rmc_sport_1/index.m3u8",
+    "group": "Sports",
     "country_code": "ZZ",
     "country_name_zh": "ZZ",
     "ip_version": "domain",
@@ -36028,6 +36094,28 @@
     "name": "RTI 1 (1080p)",
     "url": "https://video1.getstreamhosting.com:1936/8336/8336/playlist.m3u8",
     "group": "General",
+    "country_code": "ZZ",
+    "country_name_zh": "ZZ",
+    "ip_version": "domain",
+    "score": 0.0,
+    "source": "iptv-org all streams",
+    "is_active": true
+  },
+  {
+    "name": "RTK 1 (1080p)",
+    "url": "http://edge01.cdn.omxx.net/live/al/al/unit/rtk_1/index.m3u8",
+    "group": "Undefined",
+    "country_code": "ZZ",
+    "country_name_zh": "ZZ",
+    "ip_version": "domain",
+    "score": 0.0,
+    "source": "iptv-org all streams",
+    "is_active": true
+  },
+  {
+    "name": "RTK 2 (1080p)",
+    "url": "http://edge01.cdn.omxx.net/live/al/al/unit/rtk_2/index.m3u8",
+    "group": "Undefined",
     "country_code": "ZZ",
     "country_name_zh": "ZZ",
     "ip_version": "domain",
@@ -38027,17 +38115,6 @@
     "is_active": true
   },
   {
-    "name": "Red DTV (1080p)",
-    "url": "http://15.204.246.24:8080/DTVHD/index.m3u8",
-    "group": "General",
-    "country_code": "ZZ",
-    "country_name_zh": "ZZ",
-    "ip_version": "ipv4",
-    "score": 0.0,
-    "source": "iptv-org all streams",
-    "is_active": true
-  },
-  {
     "name": "Red Digital (1080p) [Not 24/7]",
     "url": "https://video.hostingcaaguazu.com:19360/reddigitalsanpedro/reddigitalsanpedro.m3u8",
     "group": "General",
@@ -38577,17 +38654,6 @@
     "is_active": true
   },
   {
-    "name": "Riah TV (720p)",
-    "url": "https://tv.riahstudio.com/live.m3u8",
-    "group": "Classic;Comedy;Movies",
-    "country_code": "ZZ",
-    "country_name_zh": "ZZ",
-    "ip_version": "domain",
-    "score": 0.0,
-    "source": "iptv-org all streams",
-    "is_active": true
-  },
-  {
     "name": "Rial TV (720p)",
     "url": "https://5eaccbab48461.streamlock.net:1936/8124/8124/playlist.m3u8",
     "group": "General",
@@ -39107,6 +39173,17 @@
   {
     "name": "SESC TV (1080p)",
     "url": "https://slbps-ml-sambatech.akamaized.net/samba-live/2472/7424/8a00fe7cc36ac263b2c3e9324497d5ff/video/93a9920d-1b24-4c5e-a7d2-63d5489f59b5_index.m3u8",
+    "group": "Undefined",
+    "country_code": "ZZ",
+    "country_name_zh": "ZZ",
+    "ip_version": "domain",
+    "score": 0.0,
+    "source": "iptv-org all streams",
+    "is_active": true
+  },
+  {
+    "name": "SF-kanalen (1080p)",
+    "url": "http://edge02.cdn.omxx.net/live/se/se/unit/sf_kanalen/index.m3u8",
     "group": "Undefined",
     "country_code": "ZZ",
     "country_name_zh": "ZZ",
@@ -40010,17 +40087,6 @@
     "name": "Sarv Dharm Sangam (576p)",
     "url": "https://d1msejlow1t3l4.cloudfront.net/fta/sarvdharmsangam/playlist.m3u8",
     "group": "Undefined",
-    "country_code": "ZZ",
-    "country_name_zh": "ZZ",
-    "ip_version": "domain",
-    "score": 0.0,
-    "source": "iptv-org all streams",
-    "is_active": true
-  },
-  {
-    "name": "Saryarqa (720p) [Not 24/7]",
-    "url": "https://stream.kaztrk.kz/regional/karagandytv/index.m3u8",
-    "group": "General",
     "country_code": "ZZ",
     "country_name_zh": "ZZ",
     "ip_version": "domain",
@@ -41074,6 +41140,17 @@
     "is_active": true
   },
   {
+    "name": "Sjuan (720p)",
+    "url": "http://edge02.cdn.omxx.net/live/se/se/unit/sjuan/index.m3u8",
+    "group": "Undefined",
+    "country_code": "ZZ",
+    "country_name_zh": "ZZ",
+    "ip_version": "domain",
+    "score": 0.0,
+    "source": "iptv-org all streams",
+    "is_active": true
+  },
+  {
     "name": "SkyShowtime 1",
     "url": "https://rundle.tv/proxy5.php?src=https%3A%2F%2Fthor1.syndula001.cfd%2Fschi1%2Fusergendxn430rnd-got.htm",
     "group": "Movies",
@@ -41432,6 +41509,17 @@
     "country_code": "ZZ",
     "country_name_zh": "ZZ",
     "ip_version": "ipv4",
+    "score": 0.0,
+    "source": "iptv-org all streams",
+    "is_active": true
+  },
+  {
+    "name": "Space Alternate (1080p)",
+    "url": "https://cdnbarinas.tvzamora.com/space/index.m3u8",
+    "group": "Undefined",
+    "country_code": "ZZ",
+    "country_name_zh": "ZZ",
+    "ip_version": "domain",
     "score": 0.0,
     "source": "iptv-org all streams",
     "is_active": true
@@ -42768,17 +42856,6 @@
     "is_active": true
   },
   {
-    "name": "Szlagier TV",
-    "url": "http://92.114.85.87:8010/play/a00l/index.m3u8",
-    "group": "General",
-    "country_code": "ZZ",
-    "country_name_zh": "ZZ",
-    "ip_version": "ipv4",
-    "score": 0.0,
-    "source": "iptv-org all streams",
-    "is_active": true
-  },
-  {
     "name": "Szolnok TV (1080p)",
     "url": "https://cloudfront44.lexanetwork.com:1344/relay01/livestream004.sdp/playlist.m3u8",
     "group": "General",
@@ -43681,28 +43758,6 @@
     "is_active": true
   },
   {
-    "name": "TV Alsace (1080p)",
-    "url": "https://tvs.kasumay.international/hls/radioalsace.m3u8",
-    "group": "General",
-    "country_code": "ZZ",
-    "country_name_zh": "ZZ",
-    "ip_version": "domain",
-    "score": 0.0,
-    "source": "iptv-org all streams",
-    "is_active": true
-  },
-  {
-    "name": "TV Alsace International (1080p)",
-    "url": "https://tvs.kasumay.international/hls/radioalsaceintl.m3u8",
-    "group": "General",
-    "country_code": "ZZ",
-    "country_name_zh": "ZZ",
-    "ip_version": "domain",
-    "score": 0.0,
-    "source": "iptv-org all streams",
-    "is_active": true
-  },
-  {
     "name": "TV Andes (720p) [Not 24/7]",
     "url": "https://vcp3.myplaytv.com/tvandes/tvandes/playlist.m3u8",
     "group": "General",
@@ -44101,17 +44156,6 @@
   {
     "name": "TV Cultura (720p)",
     "url": "http://45.177.114.115/TV_CULTURA/index.m3u8",
-    "group": "Undefined",
-    "country_code": "ZZ",
-    "country_name_zh": "ZZ",
-    "ip_version": "ipv4",
-    "score": 0.0,
-    "source": "iptv-org all streams",
-    "is_active": true
-  },
-  {
-    "name": "TV Culturas (576p)",
-    "url": "http://15.204.246.24:8080/TVCulturasSD/index.m3u8",
     "group": "Undefined",
     "country_code": "ZZ",
     "country_name_zh": "ZZ",
@@ -44794,17 +44838,6 @@
   {
     "name": "TV Montana Canal 10 (720p) [Not 24/7]",
     "url": "https://183.giatvcdn.com/ssh101/ssh101/tvmontana10tv/playlist.m3u8",
-    "group": "General",
-    "country_code": "ZZ",
-    "country_name_zh": "ZZ",
-    "ip_version": "domain",
-    "score": 0.0,
-    "source": "iptv-org all streams",
-    "is_active": true
-  },
-  {
-    "name": "TV Mulhouse (1080p)",
-    "url": "https://tvs.kasumay.international/hls/radiomulhouse.m3u8",
     "group": "General",
     "country_code": "ZZ",
     "country_name_zh": "ZZ",
@@ -45540,17 +45573,6 @@
     "is_active": true
   },
   {
-    "name": "TV Warehouse (720p)",
-    "url": "https://tvwarehouse.r.worldssl.net/mystream.m3u8",
-    "group": "Undefined",
-    "country_code": "ZZ",
-    "country_name_zh": "ZZ",
-    "ip_version": "domain",
-    "score": 0.0,
-    "source": "iptv-org all streams",
-    "is_active": true
-  },
-  {
     "name": "TV West (720p)",
     "url": "https://stream.hydeinnovations.com/tvwest-flussonic/index.m3u8",
     "group": "General",
@@ -45964,17 +45986,6 @@
     "country_code": "ZZ",
     "country_name_zh": "ZZ",
     "ip_version": "domain",
-    "score": 0.0,
-    "source": "iptv-org all streams",
-    "is_active": true
-  },
-  {
-    "name": "TVC Super",
-    "url": "http://92.114.85.87:8010/play/a00n/index.m3u8",
-    "group": "Undefined",
-    "country_code": "ZZ",
-    "country_name_zh": "ZZ",
-    "ip_version": "ipv4",
     "score": 0.0,
     "source": "iptv-org all streams",
     "is_active": true
@@ -46442,6 +46453,17 @@
     "is_active": true
   },
   {
+    "name": "TVNorge (1080p)",
+    "url": "http://edge02.cdn.omxx.net/live/no/no/unit/tv_norge_hd/index.m3u8",
+    "group": "Undefined",
+    "country_code": "ZZ",
+    "country_name_zh": "ZZ",
+    "ip_version": "domain",
+    "score": 0.0,
+    "source": "iptv-org all streams",
+    "is_active": true
+  },
+  {
     "name": "TVO (720p) [Not 24/7]",
     "url": "https://videoserver.tmcreativos.com:19360/gkemzxrrmr/gkemzxrrmr.m3u8",
     "group": "General",
@@ -46786,6 +46808,17 @@
     "name": "Tamadon TV (720p)",
     "url": "https://hls.tamadon.live/hls/stream.m3u8",
     "group": "Undefined",
+    "country_code": "ZZ",
+    "country_name_zh": "ZZ",
+    "ip_version": "domain",
+    "score": 0.0,
+    "source": "iptv-org all streams",
+    "is_active": true
+  },
+  {
+    "name": "Tamasha (1082p)",
+    "url": "http://edge01.cdn.omxx.net/live/ir/ir/unit/irib_tamasha/index.m3u8",
+    "group": "Movies",
     "country_code": "ZZ",
     "country_name_zh": "ZZ",
     "ip_version": "domain",
@@ -47861,6 +47894,17 @@
     "is_active": true
   },
   {
+    "name": "Telemedios Canal 8 (720p) [Not 24/7]",
+    "url": "https://canalesdominicanos.live/s.php?c=008&f=stream.m3u8",
+    "group": "General",
+    "country_code": "ZZ",
+    "country_name_zh": "ZZ",
+    "ip_version": "domain",
+    "score": 0.0,
+    "source": "iptv-org all streams",
+    "is_active": true
+  },
+  {
     "name": "Telemetro (720p)",
     "url": "http://181.78.121.15:8000/play/a001/index.m3u8",
     "group": "General",
@@ -48114,6 +48158,17 @@
     "is_active": true
   },
   {
+    "name": "Telesantodomingo (720p) [Not 24/7]",
+    "url": "https://vdopanel.jlahozconsulting.com:3769/live/santodomingolive.m3u8",
+    "group": "General",
+    "country_code": "ZZ",
+    "country_name_zh": "ZZ",
+    "ip_version": "domain",
+    "score": 0.0,
+    "source": "iptv-org all streams",
+    "is_active": true
+  },
+  {
     "name": "Telesistema 11 (1080p) [Not 24/7]",
     "url": "https://cdn4.wind.do/streams/telesistema/telesistema_master.m3u8",
     "group": "General",
@@ -48183,6 +48238,17 @@
     "name": "Telesur HD (1080p)",
     "url": "https://mblesmain01.telesur.ultrabase.net/mbliveMain/hd/playlist.m3u8",
     "group": "News",
+    "country_code": "ZZ",
+    "country_name_zh": "ZZ",
+    "ip_version": "domain",
+    "score": 0.0,
+    "source": "iptv-org all streams",
+    "is_active": true
+  },
+  {
+    "name": "Teletoon+",
+    "url": "http://edge01.cdn.omxx.net/live/fr/fr/unit/teletoon/index.m3u8",
+    "group": "Animation;Kids",
     "country_code": "ZZ",
     "country_name_zh": "ZZ",
     "ip_version": "domain",
@@ -48447,6 +48513,17 @@
     "name": "Telugu One (1080p)",
     "url": "https://teluguone-yupptv.vgcdn.net/v1/019be9e3f04d1ea55784338b5c3e89/019be9e4474415fc60e93459e1e808/teluguone_2500k.m3u8",
     "group": "Entertainment",
+    "country_code": "ZZ",
+    "country_name_zh": "ZZ",
+    "ip_version": "domain",
+    "score": 0.0,
+    "source": "iptv-org all streams",
+    "is_active": true
+  },
+  {
+    "name": "Telvza TV (720p)",
+    "url": "http://edge01.cdn.omxx.net/live/ar/tn/xx/telvza/index.m3u8",
+    "group": "General",
     "country_code": "ZZ",
     "country_name_zh": "ZZ",
     "ip_version": "domain",
@@ -49324,28 +49401,6 @@
     "is_active": true
   },
   {
-    "name": "Totalmusic Concerts (720p)",
-    "url": "https://cdn.global.elektamedia.com/live/c7eds/Totalmusic_Concerts/SA_LIVE_hls_enc/master.m3u8",
-    "group": "Music",
-    "country_code": "ZZ",
-    "country_name_zh": "ZZ",
-    "ip_version": "domain",
-    "score": 0.0,
-    "source": "iptv-org all streams",
-    "is_active": true
-  },
-  {
-    "name": "Totalmusic Dance (720p)",
-    "url": "https://cdn.global.elektamedia.com/live/c7eds/Totalmusic_Dance/SA_LIVE_hls_enc/master.m3u8",
-    "group": "Music",
-    "country_code": "ZZ",
-    "country_name_zh": "ZZ",
-    "ip_version": "domain",
-    "score": 0.0,
-    "source": "iptv-org all streams",
-    "is_active": true
-  },
-  {
     "name": "Totovision",
     "url": "https://cdn.streamhispanatv.net:3652/live/totovisiongtlive.m3u8",
     "group": "Music",
@@ -49577,6 +49632,17 @@
     "is_active": true
   },
   {
+    "name": "Tring Tring (720p)",
+    "url": "http://edge01.cdn.omxx.net/live/al/al/unit/tring_tring/index.m3u8",
+    "group": "Kids",
+    "country_code": "ZZ",
+    "country_name_zh": "ZZ",
+    "ip_version": "domain",
+    "score": 0.0,
+    "source": "iptv-org all streams",
+    "is_active": true
+  },
+  {
     "name": "Trinity TV (480p) [Not 24/7]",
     "url": "https://5d00db0e0fcd5.streamlock.net/7410/7410/playlist.m3u8",
     "group": "Religious",
@@ -49745,6 +49811,17 @@
     "name": "Tunevision (1080p) [Not 24/7]",
     "url": "https://cdn.streamhispanatv.net:3852/live/tunevisionlive.m3u8",
     "group": "Undefined",
+    "country_code": "ZZ",
+    "country_name_zh": "ZZ",
+    "ip_version": "domain",
+    "score": 0.0,
+    "source": "iptv-org all streams",
+    "is_active": true
+  },
+  {
+    "name": "Tunisna TV (576p)",
+    "url": "http://edge01.cdn.omxx.net/live/ar/tn/xx/tunisna/index.m3u8",
+    "group": "General",
     "country_code": "ZZ",
     "country_name_zh": "ZZ",
     "ip_version": "domain",
@@ -50655,6 +50732,39 @@
     "is_active": true
   },
   {
+    "name": "V Film Hits (1080p)",
+    "url": "http://edge02.cdn.omxx.net/live/se/se/unit/v_film_hits/index.m3u8",
+    "group": "Movies",
+    "country_code": "ZZ",
+    "country_name_zh": "ZZ",
+    "ip_version": "domain",
+    "score": 0.0,
+    "source": "iptv-org all streams",
+    "is_active": true
+  },
+  {
+    "name": "V Film Premiere (540p)",
+    "url": "http://edge02.cdn.omxx.net/live/se/se/unit/v_film_premiere/index.m3u8",
+    "group": "Movies",
+    "country_code": "ZZ",
+    "country_name_zh": "ZZ",
+    "ip_version": "domain",
+    "score": 0.0,
+    "source": "iptv-org all streams",
+    "is_active": true
+  },
+  {
+    "name": "V Series (1080p)",
+    "url": "http://edge02.cdn.omxx.net/live/se/se/unit/v_series/index.m3u8",
+    "group": "Series",
+    "country_code": "ZZ",
+    "country_name_zh": "ZZ",
+    "ip_version": "domain",
+    "score": 0.0,
+    "source": "iptv-org all streams",
+    "is_active": true
+  },
+  {
     "name": "V Sport Golf (540p)",
     "url": "http://edge01.cdn.omxx.net/live/se/se/unit/v_sport_golf/index.m3u8",
     "group": "Sports",
@@ -51420,17 +51530,6 @@
     "country_code": "ZZ",
     "country_name_zh": "ZZ",
     "ip_version": "domain",
-    "score": 0.0,
-    "source": "iptv-org all streams",
-    "is_active": true
-  },
-  {
-    "name": "Viasat True Crime",
-    "url": "http://92.114.85.87:8010/play/a00a/index.m3u8",
-    "group": "Undefined",
-    "country_code": "ZZ",
-    "country_name_zh": "ZZ",
-    "ip_version": "ipv4",
     "score": 0.0,
     "source": "iptv-org all streams",
     "is_active": true
@@ -52206,17 +52305,6 @@
     "is_active": true
   },
   {
-    "name": "WP TV (576i)",
-    "url": "http://92.114.85.87:8002/play/a008/index.m3u8",
-    "group": "Undefined",
-    "country_code": "ZZ",
-    "country_name_zh": "ZZ",
-    "ip_version": "ipv4",
-    "score": 0.0,
-    "source": "iptv-org all streams",
-    "is_active": true
-  },
-  {
     "name": "WTV Canal 20 (1080p)",
     "url": "https://cootv.cootel.com.ni:8095/Canal40_WTV/playlist.m3u8",
     "group": "Entertainment",
@@ -52450,7 +52538,7 @@
   {
     "name": "Wild TV (1080p)",
     "url": "https://dfhsahpa45kk2.cloudfront.net/scheduler/scheduleMaster/476.m3u8",
-    "group": "Undefined",
+    "group": "Outdoor",
     "country_code": "ZZ",
     "country_name_zh": "ZZ",
     "ip_version": "domain",
@@ -53716,6 +53804,17 @@
     "name": "Zodiak TV (1080p)",
     "url": "https://ranacable.duckdns.org/ZodiakTv/index.m3u8",
     "group": "Entertainment",
+    "country_code": "ZZ",
+    "country_name_zh": "ZZ",
+    "ip_version": "domain",
+    "score": 0.0,
+    "source": "iptv-org all streams",
+    "is_active": true
+  },
+  {
+    "name": "Zona DAZN (1080p)",
+    "url": "http://edge02.cdn.omxx.net/live/it/it/dazn/dazn-1/index.m3u8",
+    "group": "Sports",
     "country_code": "ZZ",
     "country_name_zh": "ZZ",
     "ip_version": "domain",
@@ -57728,17 +57827,6 @@
     "is_active": true
   },
   {
-    "name": "萧山综合",
-    "url": "http://l.cztvcloud.com/channels/lantian/SXxiaoshan1/720p.m3u8",
-    "group": "地方频道",
-    "country_code": "ZZ",
-    "country_name_zh": "ZZ",
-    "ip_version": "domain",
-    "score": 0.0,
-    "source": "zhi35 aggregated",
-    "is_active": true
-  },
-  {
     "name": "蓬安新闻综合",
     "url": "http://palive.patv123.com:8091/live/xwpd_800K.m3u8",
     "group": "☘️四川频道",
@@ -57989,17 +58077,6 @@
     "ip_version": "domain",
     "score": 0.0,
     "source": "Guovin/iptv-api (combined)",
-    "is_active": true
-  },
-  {
-    "name": "长子综合",
-    "url": "https://www.wxhcgbds.com:8081/channelTv/WXTV_1.m3u8?zshanxd",
-    "group": "地方频道",
-    "country_code": "ZZ",
-    "country_name_zh": "ZZ",
-    "ip_version": "domain",
-    "score": 0.0,
-    "source": "zhi35 aggregated",
     "is_active": true
   },
   {
@@ -60699,7 +60776,7 @@
   },
   {
     "name": "RTV (Bangladesh) (720p)",
-    "url": "http://tvsen5.aynascope.net/RtvHD/index.m3u8",
+    "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/rtv-sg.stream/index.m3u8",
     "group": "General",
     "country_code": "BD",
     "country_name_zh": "孟加拉国",
@@ -63142,7 +63219,7 @@
   {
     "name": "CBC Television CBAT-DT (720p) [Geo-blocked]",
     "url": "https://cbcrclinear-tor.akamaized.net/hls/live/2042757/CBCRCLINEAR_TOR_3/master5.m3u8",
-    "group": "Undefined",
+    "group": "General",
     "country_code": "CA",
     "country_name_zh": "加拿大",
     "ip_version": "domain",
@@ -63153,7 +63230,7 @@
   {
     "name": "CBC Television CBCT-DT (720p) [Geo-blocked]",
     "url": "https://cbcrclinear-tor.akamaized.net/hls/live/2042756/CBCRCLINEAR_TOR_2/master5.m3u8",
-    "group": "Undefined",
+    "group": "General",
     "country_code": "CA",
     "country_name_zh": "加拿大",
     "ip_version": "domain",
@@ -63164,7 +63241,7 @@
   {
     "name": "CBC Television CBET-DT (720p) [Geo-blocked]",
     "url": "https://cbcrclinear-tor.akamaized.net/hls/live/2042759/CBCRCLINEAR_TOR_5/master5.m3u8",
-    "group": "Undefined",
+    "group": "General",
     "country_code": "CA",
     "country_name_zh": "加拿大",
     "ip_version": "domain",
@@ -63175,7 +63252,7 @@
   {
     "name": "CBC Television CBHT-DT (720p) [Geo-blocked]",
     "url": "https://cbcrclinear-tor.akamaized.net/hls/live/2042758/CBCRCLINEAR_TOR_4/master5.m3u8",
-    "group": "Undefined",
+    "group": "General",
     "country_code": "CA",
     "country_name_zh": "加拿大",
     "ip_version": "domain",
@@ -63186,7 +63263,7 @@
   {
     "name": "CBC Television CBKT-DT (720p) [Geo-blocked]",
     "url": "https://cbcrclinear-tor.akamaized.net/hls/live/2042764/CBCRCLINEAR_TOR_10/master5.m3u8",
-    "group": "Undefined",
+    "group": "General",
     "country_code": "CA",
     "country_name_zh": "加拿大",
     "ip_version": "domain",
@@ -63197,7 +63274,7 @@
   {
     "name": "CBC Television CBMT-DT (720p) [Geo-blocked]",
     "url": "https://cbcrclinear-tor.akamaized.net/hls/live/2042761/CBCRCLINEAR_TOR_7/master5.m3u8",
-    "group": "Undefined",
+    "group": "General",
     "country_code": "CA",
     "country_name_zh": "加拿大",
     "ip_version": "domain",
@@ -63208,7 +63285,7 @@
   {
     "name": "CBC Television CBNT-DT (720p) [Geo-blocked]",
     "url": "https://cbcrclinear-tor.akamaized.net/hls/live/2042755/CBCRCLINEAR_TOR_1/master5.m3u8",
-    "group": "Undefined",
+    "group": "General",
     "country_code": "CA",
     "country_name_zh": "加拿大",
     "ip_version": "domain",
@@ -63219,7 +63296,7 @@
   {
     "name": "CBC Television CBOT-DT (720p) [Geo-blocked]",
     "url": "https://cbcrclinear-tor.akamaized.net/hls/live/2042762/CBCRCLINEAR_TOR_8/master5.m3u8",
-    "group": "Undefined",
+    "group": "General",
     "country_code": "CA",
     "country_name_zh": "加拿大",
     "ip_version": "domain",
@@ -63230,7 +63307,7 @@
   {
     "name": "CBC Television CBRT-DT (720p) [Geo-blocked]",
     "url": "https://cbcrclinear-tor.akamaized.net/hls/live/2042763/CBCRCLINEAR_TOR_9/master5.m3u8",
-    "group": "Undefined",
+    "group": "General",
     "country_code": "CA",
     "country_name_zh": "加拿大",
     "ip_version": "domain",
@@ -63241,7 +63318,7 @@
   {
     "name": "CBC Television CBUT-DT (720p) [Geo-blocked]",
     "url": "https://cbcrclinear-tor.akamaized.net/hls/live/2042768/CBCRCLINEAR_TOR_14/master5.m3u8",
-    "group": "Undefined",
+    "group": "General",
     "country_code": "CA",
     "country_name_zh": "加拿大",
     "ip_version": "domain",
@@ -63252,7 +63329,7 @@
   {
     "name": "CBC Television CBWT-DT (720p) [Geo-blocked]",
     "url": "https://cbcrclinear-tor.akamaized.net/hls/live/2042767/CBCRCLINEAR_TOR_13/master5.m3u8",
-    "group": "Undefined",
+    "group": "General",
     "country_code": "CA",
     "country_name_zh": "加拿大",
     "ip_version": "domain",
@@ -63263,7 +63340,7 @@
   {
     "name": "CBC Television CBXT-DT (720p) [Geo-blocked]",
     "url": "https://cbcrclinear-tor.akamaized.net/hls/live/2042765/CBCRCLINEAR_TOR_11/master5.m3u8",
-    "group": "Undefined",
+    "group": "General",
     "country_code": "CA",
     "country_name_zh": "加拿大",
     "ip_version": "domain",
@@ -63274,7 +63351,7 @@
   {
     "name": "CBC Television CFYK-DT (720p) [Geo-blocked]",
     "url": "https://cbcrclinear-tor.akamaized.net/hls/live/2042766/CBCRCLINEAR_TOR_12/master5.m3u8",
-    "group": "Undefined",
+    "group": "General",
     "country_code": "CA",
     "country_name_zh": "加拿大",
     "ip_version": "domain",
@@ -63350,7 +63427,7 @@
   },
   {
     "name": "CTV (Bolivia) (1080p)",
-    "url": "http://15.204.246.24:8080/CTVHD/index.m3u8",
+    "url": "http://190.181.61.93:8000/play/a005/index.m3u8",
     "group": "General",
     "country_code": "CA",
     "country_name_zh": "加拿大",
@@ -63593,7 +63670,7 @@
   {
     "name": "Ici Radio-Canada Tele CBAFT-DT [Geo-blocked]",
     "url": "https://rcavlive.akamaized.net/hls/live/704014/cancbaft/master.m3u8",
-    "group": "Undefined",
+    "group": "General",
     "country_code": "CA",
     "country_name_zh": "加拿大",
     "ip_version": "domain",
@@ -63604,7 +63681,7 @@
   {
     "name": "Ici Radio-Canada Tele CBFT-DT (1080p) [Geo-blocked]",
     "url": "https://rcavlive-dai.akamaized.net/hls/live/696614/cancbftprem/master.m3u8",
-    "group": "Undefined",
+    "group": "General",
     "country_code": "CA",
     "country_name_zh": "加拿大",
     "ip_version": "domain",
@@ -63615,7 +63692,7 @@
   {
     "name": "Ici Radio-Canada Tele CBKFT-DT [Geo-blocked]",
     "url": "https://rcavlive.akamaized.net/hls/live/704019/cancbkft/master.m3u8",
-    "group": "Undefined",
+    "group": "General",
     "country_code": "CA",
     "country_name_zh": "加拿大",
     "ip_version": "domain",
@@ -63626,7 +63703,7 @@
   {
     "name": "Ici Radio-Canada Tele CBLFT-DT [Geo-blocked]",
     "url": "https://rcavlive.akamaized.net/hls/live/704022/cancblft/master.m3u8",
-    "group": "Undefined",
+    "group": "General",
     "country_code": "CA",
     "country_name_zh": "加拿大",
     "ip_version": "domain",
@@ -63637,7 +63714,7 @@
   {
     "name": "Ici Radio-Canada Tele CBOFT-DT [Geo-blocked]",
     "url": "https://rcavlive.akamaized.net/hls/live/664046/cancboft/master.m3u8",
-    "group": "Undefined",
+    "group": "General",
     "country_code": "CA",
     "country_name_zh": "加拿大",
     "ip_version": "domain",
@@ -63648,7 +63725,7 @@
   {
     "name": "Ici Radio-Canada Tele CBUFT-DT [Geo-blocked]",
     "url": "https://rcavlive.akamaized.net/hls/live/704017/cancbuft/master.m3u8",
-    "group": "Undefined",
+    "group": "General",
     "country_code": "CA",
     "country_name_zh": "加拿大",
     "ip_version": "domain",
@@ -63659,7 +63736,7 @@
   {
     "name": "Ici Radio-Canada Tele CBVT-DT [Geo-blocked]",
     "url": "https://rcavlive.akamaized.net/hls/live/664045/cancbvt/master.m3u8",
-    "group": "Undefined",
+    "group": "General",
     "country_code": "CA",
     "country_name_zh": "加拿大",
     "ip_version": "domain",
@@ -63670,7 +63747,7 @@
   {
     "name": "Ici Radio-Canada Tele CBWFT-DT [Geo-blocked]",
     "url": "https://rcavlive.akamaized.net/hls/live/704018/cancbwft/master.m3u8",
-    "group": "Undefined",
+    "group": "General",
     "country_code": "CA",
     "country_name_zh": "加拿大",
     "ip_version": "domain",
@@ -63681,7 +63758,7 @@
   {
     "name": "Ici Radio-Canada Tele CBXFT-DT [Geo-blocked]",
     "url": "https://rcavlive.akamaized.net/hls/live/704020/cancbxft/master.m3u8",
-    "group": "Undefined",
+    "group": "General",
     "country_code": "CA",
     "country_name_zh": "加拿大",
     "ip_version": "domain",
@@ -63692,7 +63769,7 @@
   {
     "name": "Ici Radio-Canada Tele CJBR-DT [Geo-blocked]",
     "url": "https://rcavlive.akamaized.net/hls/live/704024/cancjbr/master.m3u8",
-    "group": "Undefined",
+    "group": "General",
     "country_code": "CA",
     "country_name_zh": "加拿大",
     "ip_version": "domain",
@@ -63703,7 +63780,7 @@
   {
     "name": "Ici Radio-Canada Tele CKSH-DT [Geo-blocked]",
     "url": "https://rcavlive.akamaized.net/hls/live/704016/cancksh/master.m3u8",
-    "group": "Undefined",
+    "group": "General",
     "country_code": "CA",
     "country_name_zh": "加拿大",
     "ip_version": "domain",
@@ -63714,7 +63791,7 @@
   {
     "name": "Ici Radio-Canada Tele CKTM-DT [Geo-blocked]",
     "url": "https://rcavlive.akamaized.net/hls/live/704021/cancktm/master.m3u8",
-    "group": "Undefined",
+    "group": "General",
     "country_code": "CA",
     "country_name_zh": "加拿大",
     "ip_version": "domain",
@@ -63725,7 +63802,7 @@
   {
     "name": "Ici Radio-Canada Tele CKTV-DT [Geo-blocked]",
     "url": "https://rcavlive.akamaized.net/hls/live/704023/cancktv/master.m3u8",
-    "group": "Undefined",
+    "group": "General",
     "country_code": "CA",
     "country_name_zh": "加拿大",
     "ip_version": "domain",
@@ -63846,7 +63923,7 @@
   {
     "name": "Planete+ Canada",
     "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=902110",
-    "group": "Undefined",
+    "group": "Documentary",
     "country_code": "CA",
     "country_name_zh": "加拿大",
     "ip_version": "domain",
@@ -63956,7 +64033,7 @@
   {
     "name": "TV5 Quebec Canada (1080p)",
     "url": "http://23.133.220.149/TV5/index.m3u8",
-    "group": "Undefined",
+    "group": "Culture;General",
     "country_code": "CA",
     "country_name_zh": "加拿大",
     "ip_version": "ipv4",
@@ -64000,7 +64077,7 @@
   {
     "name": "The Cowboy Channel Canada (1080p)",
     "url": "https://amg17292-amg17292c1-distrotv-us-4170.playouts.now.amagi.tv/playlist/amg17292-tetonridgellc-tetonridgefast-distrotvus/playlist.m3u8",
-    "group": "Undefined",
+    "group": "Sports",
     "country_code": "CA",
     "country_name_zh": "加拿大",
     "ip_version": "domain",
@@ -65989,6 +66066,17 @@
     "is_active": true
   },
   {
+    "name": "AMC音乐",
+    "url": "https://AMChls.wns.live/hls/stream.m3u8",
+    "group": "音乐频道",
+    "country_code": "CN",
+    "country_name_zh": "中国",
+    "ip_version": "domain",
+    "score": 0.0,
+    "source": "vbskycn/iptv (ipv4)",
+    "is_active": true
+  },
+  {
     "name": "Angel TV Indo-China (720p)",
     "url": "https://janya-digimix.akamaized.net/vglive-sk-703035/indochina/ngrp:angelindochina_all/playlist.m3u8",
     "group": "Religious",
@@ -67826,6 +67914,17 @@
     "is_active": true
   },
   {
+    "name": "人间卫视",
+    "url": "https://5ddce30eb4b55.streamlock.net/bltvhd/bltv1/chunklist_w511254805.m3u8",
+    "group": "卫视频道",
+    "country_code": "CN",
+    "country_name_zh": "中国",
+    "ip_version": "domain",
+    "score": 0.0,
+    "source": "vbskycn/iptv (ipv4)",
+    "is_active": true
+  },
+  {
     "name": "任丘文娱",
     "url": "https://jwcdnqx.hebyun.com.cn/live/rqtv2/1500k/tzwj_video.m3u8",
     "group": "☘️河北频道",
@@ -68212,8 +68311,8 @@
   },
   {
     "name": "南国都市",
-    "url": "http://tencentplay.gztv.com/live/nanguodushi.m3u8?txSecret=140110ae3d6c936a77f94c4f4d85b0d3&txTime=18d57929bd4",
-    "group": "地方频道",
+    "url": "https://tencentplay.gztv.com/live/nanguodushi.m3u8?txSecret=550af55c0ea34ce492748481415b6dfa&txTime=1903e7b17de",
+    "group": "数字频道",
     "country_code": "CN",
     "country_name_zh": "中国",
     "ip_version": "domain",
@@ -68384,6 +68483,17 @@
     "ip_version": "ipv4",
     "score": 0.0,
     "source": "YueChan/Live",
+    "is_active": true
+  },
+  {
+    "name": "周星驰电影",
+    "url": "https://live.metshop.top/huya/11342412",
+    "group": "电影频道",
+    "country_code": "CN",
+    "country_name_zh": "中国",
+    "ip_version": "domain",
+    "score": 0.0,
+    "source": "vbskycn/iptv (ipv4)",
     "is_active": true
   },
   {
@@ -70136,17 +70246,6 @@
     "is_active": true
   },
   {
-    "name": "津南一套",
-    "url": "http://play.jinnantv.top/live/JNTV1.m3u8?ztianjd",
-    "group": "地方频道",
-    "country_code": "CN",
-    "country_name_zh": "中国",
-    "ip_version": "domain",
-    "score": 0.0,
-    "source": "vbskycn/iptv (ipv4)",
-    "is_active": true
-  },
-  {
     "name": "济源电视一套",
     "url": "http://tvpull.dxhmt.cn:9081/tv/19001-1.m3u8",
     "group": "☘️河南频道",
@@ -71276,7 +71375,7 @@
     "country_name_zh": "中国",
     "ip_version": "domain",
     "score": 0.0,
-    "source": "zhi35 aggregated",
+    "source": "vbskycn/iptv (ipv4)",
     "is_active": true
   },
   {
@@ -71629,6 +71728,17 @@
     "ip_version": "domain",
     "score": 0.0,
     "source": "Guovin/iptv-api (combined)",
+    "is_active": true
+  },
+  {
+    "name": "萧山综合",
+    "url": "http://l.cztvcloud.com/channels/lantian/SXxiaoshan1/720p.m3u8",
+    "group": "地方频道",
+    "country_code": "CN",
+    "country_name_zh": "中国",
+    "ip_version": "domain",
+    "score": 0.0,
+    "source": "vbskycn/iptv (ipv4)",
     "is_active": true
   },
   {
@@ -72160,8 +72270,8 @@
     "is_active": true
   },
   {
-    "name": "长影频道",
-    "url": "http://tpc.x3322.net:9901/tsfile/live/1010_1.m3u8",
+    "name": "长子综合",
+    "url": "https://www.wxhcgbds.com:8081/channelTv/WXTV_1.m3u8?zshanxd",
     "group": "地方频道",
     "country_code": "CN",
     "country_name_zh": "中国",
@@ -72309,6 +72419,28 @@
     "country_code": "CN",
     "country_name_zh": "中国",
     "ip_version": "domain",
+    "score": 0.0,
+    "source": "vbskycn/iptv (ipv4)",
+    "is_active": true
+  },
+  {
+    "name": "韩国EBS少儿",
+    "url": "http://ebsonairios.ebs.co.kr/ebsutablet500k/tablet500k/playlist.m3u8",
+    "group": "儿童频道",
+    "country_code": "CN",
+    "country_name_zh": "中国",
+    "ip_version": "domain",
+    "score": 0.0,
+    "source": "vbskycn/iptv (ipv4)",
+    "is_active": true
+  },
+  {
+    "name": "音乐欣赏",
+    "url": "http://61.221.215.25:8800/hls/49/index.m3u8",
+    "group": "音乐频道",
+    "country_code": "CN",
+    "country_name_zh": "中国",
+    "ip_version": "ipv4",
     "score": 0.0,
     "source": "vbskycn/iptv (ipv4)",
     "is_active": true
@@ -73240,7 +73372,7 @@
   {
     "name": "Love Nature 4K Czechia",
     "url": "http://88.212.15.50/live/test_love_nature_uhd_atktv/playlist.m3u8",
-    "group": "Outdoor",
+    "group": "Documentary",
     "country_code": "CZ",
     "country_name_zh": "捷克",
     "ip_version": "ipv4",
@@ -73251,7 +73383,7 @@
   {
     "name": "Love Nature Czechia",
     "url": "http://88.212.15.50/live/test_lovenature/playlist.m3u8",
-    "group": "Outdoor",
+    "group": "Documentary",
     "country_code": "CZ",
     "country_name_zh": "捷克",
     "ip_version": "ipv4",
@@ -76934,6 +77066,17 @@
     "is_active": true
   },
   {
+    "name": "OcioNews TV",
+    "url": "https://stream.ocionews.com/ocionews/index.m3u8",
+    "group": "Spain",
+    "country_code": "ES",
+    "country_name_zh": "西班牙",
+    "ip_version": "domain",
+    "score": 0.0,
+    "source": "Free-TV/IPTV (global)",
+    "is_active": true
+  },
+  {
     "name": "Onda Algeciras (576p)",
     "url": "https://cloudtv.provideo.es/live/algecirastv-livestream.m3u8",
     "group": "General",
@@ -77880,8 +78023,8 @@
     "is_active": true
   },
   {
-    "name": "Yle TV1 (1080p) [Not 24/7]",
-    "url": "https://yletvworld.akamaized.net/hls/live/622540/yletv1w/index.m3u8",
+    "name": "Yle TV1 (720p)",
+    "url": "http://edge02.cdn.omxx.net/live/fi/fi/unit/yle_tv1_hd/index.m3u8",
     "group": "Undefined",
     "country_code": "FI",
     "country_name_zh": "芬兰",
@@ -77902,8 +78045,8 @@
     "is_active": true
   },
   {
-    "name": "Yle Teema & Fem (1080p) [Not 24/7]",
-    "url": "https://yletvworld.akamaized.net/hls/live/622547/yletvteemafemw/index.m3u8",
+    "name": "Yle Teema & Fem (1080p)",
+    "url": "http://edge01.cdn.omxx.net/live/fi/fi/unit/yle_teema_fem_hd/index.m3u8",
     "group": "Undefined",
     "country_code": "FI",
     "country_name_zh": "芬兰",
@@ -77976,6 +78119,17 @@
     "ip_version": "domain",
     "score": 0.0,
     "source": "Free-TV/IPTV (global)",
+    "is_active": true
+  },
+  {
+    "name": "AnimationVideoPhoto WebTV (720p)",
+    "url": "https://direct.animationvideophoto.fr/avptv/auto/index.m3u8",
+    "group": "Culture;Entertainment;Movies;Music",
+    "country_code": "FR",
+    "country_name_zh": "法国",
+    "ip_version": "domain",
+    "score": 0.0,
+    "source": "iptv-org all streams",
     "is_active": true
   },
   {
@@ -78056,12 +78210,56 @@
     "is_active": true
   },
   {
+    "name": "Canal+ (720p)",
+    "url": "http://edge01.cdn.omxx.net/live/fr/fr/unit/canal/index.m3u8",
+    "group": "Entertainment",
+    "country_code": "FR",
+    "country_name_zh": "法国",
+    "ip_version": "domain",
+    "score": 0.0,
+    "source": "iptv-org all streams",
+    "is_active": true
+  },
+  {
     "name": "Canal+ Action Europe Slovakia (720p)",
     "url": "http://151.80.18.177:86/Canal+_Family_HD/index.m3u8",
     "group": "Movies",
     "country_code": "FR",
     "country_name_zh": "法国",
     "ip_version": "ipv4",
+    "score": 0.0,
+    "source": "iptv-org all streams",
+    "is_active": true
+  },
+  {
+    "name": "Canal+ Box Office (720p)",
+    "url": "http://edge01.cdn.omxx.net/live/fr/fr/unit/canal_box_office/index.m3u8",
+    "group": "Movies",
+    "country_code": "FR",
+    "country_name_zh": "法国",
+    "ip_version": "domain",
+    "score": 0.0,
+    "source": "iptv-org all streams",
+    "is_active": true
+  },
+  {
+    "name": "Canal+ Docs (720p)",
+    "url": "http://edge01.cdn.omxx.net/live/fr/fr/unit/canala_docs_hd/index.m3u8",
+    "group": "Documentary",
+    "country_code": "FR",
+    "country_name_zh": "法国",
+    "ip_version": "domain",
+    "score": 0.0,
+    "source": "iptv-org all streams",
+    "is_active": true
+  },
+  {
+    "name": "Canal+ Foot",
+    "url": "http://edge01.cdn.omxx.net/live/fr/fr/unit/foot/index.m3u8",
+    "group": "Sports",
+    "country_code": "FR",
+    "country_name_zh": "法国",
+    "ip_version": "domain",
     "score": 0.0,
     "source": "iptv-org all streams",
     "is_active": true
@@ -78419,17 +78617,6 @@
     "is_active": true
   },
   {
-    "name": "Golf + (1080p) [Geo-blocked]",
-    "url": "http://tv.streambox.fr/live/testlivestream/testlivestream/49.m3u8",
-    "group": "Sports",
-    "country_code": "FR",
-    "country_name_zh": "法国",
-    "ip_version": "domain",
-    "score": 0.0,
-    "source": "iptv-org all streams",
-    "is_active": true
-  },
-  {
     "name": "Gulli",
     "url": "http://99.27.51.147:8080/Gulli/index.m3u8",
     "group": "France",
@@ -78738,34 +78925,34 @@
     "is_active": true
   },
   {
-    "name": "TMC HD (1080p) [Geo-blocked]",
-    "url": "http://tv.streambox.fr/live/testlivestream/testlivestream/13.m3u8",
-    "group": "General",
+    "name": "TV Alsace",
+    "url": "https://tvs.kasumay.international/hls/radioalsace.m3u8",
+    "group": "France",
     "country_code": "FR",
     "country_name_zh": "法国",
     "ip_version": "domain",
     "score": 0.0,
-    "source": "iptv-org all streams",
+    "source": "Free-TV/IPTV (global)",
     "is_active": true
   },
   {
-    "name": "TV Alsace",
-    "url": "http://194.163.157.137:8080/hls/radioalsace.m3u8",
+    "name": "TV Alsace International",
+    "url": "https://tvs.kasumay.international/hls/radioalsaceintl.m3u8",
     "group": "France",
     "country_code": "FR",
     "country_name_zh": "法国",
-    "ip_version": "ipv4",
+    "ip_version": "domain",
     "score": 0.0,
     "source": "Free-TV/IPTV (global)",
     "is_active": true
   },
   {
     "name": "TV Mulhouse",
-    "url": "http://194.163.157.137:8080/hls/radiomulhouse.m3u8",
+    "url": "https://tvs.kasumay.international/hls/radiomulhouse.m3u8",
     "group": "France",
     "country_code": "FR",
     "country_name_zh": "法国",
-    "ip_version": "ipv4",
+    "ip_version": "domain",
     "score": 0.0,
     "source": "Free-TV/IPTV (global)",
     "is_active": true
@@ -78829,6 +79016,17 @@
     "name": "TeleGohelle",
     "url": "https://videas.agglo-lenslievin.fr/index.m3u8",
     "group": "General",
+    "country_code": "FR",
+    "country_name_zh": "法国",
+    "ip_version": "domain",
+    "score": 0.0,
+    "source": "iptv-org all streams",
+    "is_active": true
+  },
+  {
+    "name": "TiJi (France)",
+    "url": "http://edge01.cdn.omxx.net/live/fr/fr/unit/tiji/index.m3u8",
+    "group": "Kids",
     "country_code": "FR",
     "country_name_zh": "法国",
     "ip_version": "domain",
@@ -79299,12 +79497,12 @@
     "is_active": true
   },
   {
-    "name": "BBC News Europe (576p)",
-    "url": "http://46.32.176.50/bbcworld/index.m3u8",
+    "name": "BBC News Europe",
+    "url": "https://dash2.antik.sk/live/test_bbc_world/playlist.m3u8",
     "group": "News",
     "country_code": "GB",
     "country_name_zh": "英国",
-    "ip_version": "ipv4",
+    "ip_version": "domain",
     "score": 0.0,
     "source": "iptv-org all streams",
     "is_active": true
@@ -82172,7 +82370,7 @@
   {
     "name": "Love Nature (720p)",
     "url": "https://jmp2.uk/plu-66df8a29b25d2b0008fc5fe0.m3u8",
-    "group": "Outdoor",
+    "group": "Documentary",
     "country_code": "GB",
     "country_name_zh": "英国",
     "ip_version": "domain",
@@ -86471,6 +86669,17 @@
     "is_active": true
   },
   {
+    "name": "Sky Primafila 18 (1080p)",
+    "url": "http://edge01.cdn.omxx.net/live/it/it/unit/sky-primafila-18/index.m3u8",
+    "group": "Movies",
+    "country_code": "GB",
+    "country_name_zh": "英国",
+    "ip_version": "domain",
+    "score": 0.0,
+    "source": "iptv-org all streams",
+    "is_active": true
+  },
+  {
     "name": "Sky Primafila 2 (1080p)",
     "url": "http://edge01.cdn.omxx.net/live/it/it/unit/sky-primafila-2/index.m3u8",
     "group": "Movies",
@@ -86550,6 +86759,17 @@
   {
     "name": "Sky Sport Moto GP (1080p)",
     "url": "http://edge01.cdn.omxx.net/live/it/it/unit/sky-sport-moto-gp/index.m3u8",
+    "group": "Sports",
+    "country_code": "GB",
+    "country_name_zh": "英国",
+    "ip_version": "domain",
+    "score": 0.0,
+    "source": "iptv-org all streams",
+    "is_active": true
+  },
+  {
+    "name": "Sky Sport Uno (1080p)",
+    "url": "http://edge01.cdn.omxx.net/live/it/it/unit/sky-sport-uno/index.m3u8",
     "group": "Sports",
     "country_code": "GB",
     "country_name_zh": "英国",
@@ -89683,6 +89903,17 @@
     "is_active": true
   },
   {
+    "name": "AlföldTV",
+    "url": "https://cloudfront41.lexanetwork.com:1344/relay01/livestream006.sdp/playlist.m3u8",
+    "group": "Hungary",
+    "country_code": "HU",
+    "country_name_zh": "匈牙利",
+    "ip_version": "domain",
+    "score": 0.0,
+    "source": "Free-TV/IPTV (global)",
+    "is_active": true
+  },
+  {
     "name": "Animal Planet (Hungary)",
     "url": "http://88.212.7.14/live/animal_hun/index.m3u8",
     "group": "Undefined",
@@ -89727,6 +89958,17 @@
     "is_active": true
   },
   {
+    "name": "Bajai TV",
+    "url": "https://cloudfront41.lexanetwork.com:1344/relay01/livestream002.sdp/playlist.m3u8",
+    "group": "Hungary",
+    "country_code": "HU",
+    "country_name_zh": "匈牙利",
+    "ip_version": "domain",
+    "score": 0.0,
+    "source": "Free-TV/IPTV (global)",
+    "is_active": true
+  },
+  {
     "name": "Balaton TV",
     "url": "https://stream.iptvservice.eu/hls/balatontv.m3u8",
     "group": "Hungary",
@@ -89751,6 +89993,17 @@
   {
     "name": "Berente TV",
     "url": "https://stream.streaming4u.hu/BerenteTV/index.m3u8",
+    "group": "Hungary",
+    "country_code": "HU",
+    "country_name_zh": "匈牙利",
+    "ip_version": "domain",
+    "score": 0.0,
+    "source": "Free-TV/IPTV (global)",
+    "is_active": true
+  },
+  {
+    "name": "Budakalász",
+    "url": "https://www.youtube.com/tvbudakalasz/live",
     "group": "Hungary",
     "country_code": "HU",
     "country_name_zh": "匈牙利",
@@ -89871,11 +90124,11 @@
   },
   {
     "name": "DikhTv",
-    "url": "http://88.212.7.14/live/dikh/playlist.m3u8",
+    "url": "https://www.youtube.com/c/DikhTvGipsyTv/live",
     "group": "Hungary",
     "country_code": "HU",
     "country_name_zh": "匈牙利",
-    "ip_version": "ipv4",
+    "ip_version": "domain",
     "score": 0.0,
     "source": "Free-TV/IPTV (global)",
     "is_active": true
@@ -89903,14 +90156,14 @@
     "is_active": true
   },
   {
-    "name": "ES TV (Esztergom)",
-    "url": "https://cloudfront44.lexanetwork.com:1344/relay44_1/HDE040.sdp/playlist.m3u8",
-    "group": "Hungary",
+    "name": "Duna World HD (1080p)",
+    "url": "http://edge01.cdn.omxx.net/live/hu/hu/unit/duna_world/index.m3u8",
+    "group": "General",
     "country_code": "HU",
     "country_name_zh": "匈牙利",
     "ip_version": "domain",
     "score": 0.0,
-    "source": "Free-TV/IPTV (global)",
+    "source": "iptv-org all streams",
     "is_active": true
   },
   {
@@ -90112,6 +90365,17 @@
     "is_active": true
   },
   {
+    "name": "Halom TV",
+    "url": "http://212.92.13.108:8080/live/livestream1.m3u8",
+    "group": "Hungary",
+    "country_code": "HU",
+    "country_name_zh": "匈牙利",
+    "ip_version": "ipv4",
+    "score": 0.0,
+    "source": "Free-TV/IPTV (global)",
+    "is_active": true
+  },
+  {
     "name": "Hangulat TV (720p)",
     "url": "https://iptv01.eurocable.co.hu/EC-HANGULATTV/index.m3u8",
     "group": "Lifestyle",
@@ -90200,17 +90464,6 @@
     "is_active": true
   },
   {
-    "name": "Jászsági Térségi TV",
-    "url": "https://cloudfront44.lexanetwork.com:1344/relay01/broadcast007.sdp/playlist.m3u8",
-    "group": "Hungary",
-    "country_code": "HU",
-    "country_name_zh": "匈牙利",
-    "ip_version": "domain",
-    "score": 0.0,
-    "source": "Free-TV/IPTV (global)",
-    "is_active": true
-  },
-  {
     "name": "Kanizsa TV",
     "url": "https://cloudfront44.lexanetwork.com:1344/freerelay/kanizsavtv.sdp/playlist.m3u8",
     "group": "Hungary",
@@ -90283,6 +90536,17 @@
     "country_code": "HU",
     "country_name_zh": "匈牙利",
     "ip_version": "ipv4",
+    "score": 0.0,
+    "source": "Free-TV/IPTV (global)",
+    "is_active": true
+  },
+  {
+    "name": "Lóverseny közvetítés",
+    "url": "https://cloudfront41.lexanetwork.com:1344/xrelay/loverseny2.sdp/playlist.m3u8",
+    "group": "Hungary",
+    "country_code": "HU",
+    "country_name_zh": "匈牙利",
+    "ip_version": "domain",
     "score": 0.0,
     "source": "Free-TV/IPTV (global)",
     "is_active": true
@@ -93634,7 +93898,7 @@
   {
     "name": "Love Nature HD (1080p)",
     "url": "https://mumbai-edge.smartplaytv.in/LoveNature/index.m3u8",
-    "group": "Outdoor",
+    "group": "Documentary",
     "country_code": "IN",
     "country_name_zh": "印度",
     "ip_version": "domain",
@@ -94292,6 +94556,39 @@
     "is_active": true
   },
   {
+    "name": "News18 Bangla",
+    "url": "https://nw18live.cdn.jio.com/bpk-tv/News18_Bangla_NW18_MOB/output01/index.m3u8",
+    "group": "India",
+    "country_code": "IN",
+    "country_name_zh": "印度",
+    "ip_version": "domain",
+    "score": 0.0,
+    "source": "Free-TV/IPTV (global)",
+    "is_active": true
+  },
+  {
+    "name": "News18 Bihar Jharkhand",
+    "url": "https://nw18live.cdn.jio.com/bpk-tv/News18_Bihar_Jharkhand_NW18_MOB/output01/index.m3u8",
+    "group": "India",
+    "country_code": "IN",
+    "country_name_zh": "印度",
+    "ip_version": "domain",
+    "score": 0.0,
+    "source": "Free-TV/IPTV (global)",
+    "is_active": true
+  },
+  {
+    "name": "News18 Gujarati",
+    "url": "https://nw18live.cdn.jio.com/bpk-tv/News18_Gujarati_NW18_MOB/output01/index.m3u8",
+    "group": "India",
+    "country_code": "IN",
+    "country_name_zh": "印度",
+    "ip_version": "domain",
+    "score": 0.0,
+    "source": "Free-TV/IPTV (global)",
+    "is_active": true
+  },
+  {
     "name": "News18 India",
     "url": "https://nw18live.cdn.jio.com/bpk-tv/News18_India_NW18_MOB/output01/index.m3u8",
     "group": "India",
@@ -94325,6 +94622,17 @@
     "is_active": true
   },
   {
+    "name": "News18 Kerala",
+    "url": "https://nw18live.cdn.jio.com/bpk-tv/News18_Kerala_NW18_MOB/output01/index.m3u8",
+    "group": "India",
+    "country_code": "IN",
+    "country_name_zh": "印度",
+    "ip_version": "domain",
+    "score": 0.0,
+    "source": "Free-TV/IPTV (global)",
+    "is_active": true
+  },
+  {
     "name": "News18 Lokmat",
     "url": "https://nw18live.cdn.jio.com/bpk-tv/News18_Lokmat_NW18_MOB/output01/index.m3u8",
     "group": "India",
@@ -94347,6 +94655,28 @@
     "is_active": true
   },
   {
+    "name": "News18 Odia",
+    "url": "https://nw18live.cdn.jio.com/bpk-tv/News18_Odia_NW18_MOB/output01/index.m3u8",
+    "group": "India",
+    "country_code": "IN",
+    "country_name_zh": "印度",
+    "ip_version": "domain",
+    "score": 0.0,
+    "source": "Free-TV/IPTV (global)",
+    "is_active": true
+  },
+  {
+    "name": "News18 Rajasthan",
+    "url": "https://nw18live.cdn.jio.com/bpk-tv/News18_Rajasthan_NW18_MOB/output01/index.m3u8",
+    "group": "India",
+    "country_code": "IN",
+    "country_name_zh": "印度",
+    "ip_version": "domain",
+    "score": 0.0,
+    "source": "Free-TV/IPTV (global)",
+    "is_active": true
+  },
+  {
     "name": "News18 Telugu",
     "url": "https://www.youtube.com/@News18Telugu/live",
     "group": "India",
@@ -94359,7 +94689,7 @@
   },
   {
     "name": "News18 UP Uttarakhand",
-    "url": "https://www.youtube.com/@News18UPUttarakhand/live",
+    "url": "https://nw18live.cdn.jio.com/bpk-tv/News18_UP_Uttarakhand_NW18_MOB/output01/index.m3u8",
     "group": "India",
     "country_code": "IN",
     "country_name_zh": "印度",
@@ -95966,6 +96296,17 @@
   {
     "name": "Eshragh Network (1080p)",
     "url": "https://ncdn.telewebion.ir/eshragh/live/playlist.m3u8",
+    "group": "General",
+    "country_code": "IR",
+    "country_name_zh": "伊朗",
+    "ip_version": "domain",
+    "score": 0.0,
+    "source": "iptv-org all streams",
+    "is_active": true
+  },
+  {
+    "name": "Fajer TV 1 (1080p)",
+    "url": "https://balance.footballii.ir/hls2/ozfest.m3u8",
     "group": "General",
     "country_code": "IR",
     "country_name_zh": "伊朗",
@@ -101387,6 +101728,17 @@
     "is_active": true
   },
   {
+    "name": "Sky Sport Tennis (Italy) (1080p)",
+    "url": "http://edge01.cdn.omxx.net/live/it/it/unit/sky-sport-nba/index.m3u8",
+    "group": "Sports",
+    "country_code": "IT",
+    "country_name_zh": "意大利",
+    "ip_version": "domain",
+    "score": 0.0,
+    "source": "iptv-org all streams",
+    "is_active": true
+  },
+  {
     "name": "Sky TG24",
     "url": "https://hlslive-web-gcdn-skycdn-it.akamaized.net/TACT/12221/web/master.m3u8?hdnts=st=1764666351~exp=1829466206~acl=/*~hmac=b0e9165b6c55027903ad103c8219f363d8765eb300c0d9a339e9767fc3509556",
     "group": "Italy",
@@ -105314,17 +105666,6 @@
     "is_active": true
   },
   {
-    "name": "MBC (1080p)",
-    "url": "https://cdn8.fntvchannel.com/v1/master/02eeb1726c343dc9c30c32e93dee82013e157021/FNTV-CHANNEL_CDN77/index.m3u8",
-    "group": "Undefined",
-    "country_code": "KR",
-    "country_name_zh": "韩国",
-    "ip_version": "domain",
-    "score": 0.0,
-    "source": "iptv-org all streams",
-    "is_active": true
-  },
-  {
     "name": "MBC 3 (1080p)",
     "url": "http://edge01.cdn.omxx.net/live/ar/sa/mbc/mbc_3/index.m3u8",
     "group": "Kids",
@@ -107118,6 +107459,17 @@
     "is_active": true
   },
   {
+    "name": "Cartoonito Latin America Mexico (720p)",
+    "url": "https://streaming.onnethn.com/CARTOONITO/playlist.m3u8",
+    "group": "Animation;Kids",
+    "country_code": "MX",
+    "country_name_zh": "墨西哥",
+    "ip_version": "domain",
+    "score": 0.0,
+    "source": "iptv-org all streams",
+    "is_active": true
+  },
+  {
     "name": "E! Latin America Mexico (720p)",
     "url": "http://72.1.184.5:8089/play/a05d/index.m3u8",
     "group": "Entertainment;News",
@@ -107148,6 +107500,17 @@
     "ip_version": "domain",
     "score": 0.0,
     "source": "Free-TV/IPTV (global)",
+    "is_active": true
+  },
+  {
+    "name": "History (Mexico) (720p)",
+    "url": "https://streaming.onnethn.com/HISTORY_HD/playlist.m3u8",
+    "group": "Documentary",
+    "country_code": "MX",
+    "country_name_zh": "墨西哥",
+    "ip_version": "domain",
+    "score": 0.0,
+    "source": "iptv-org all streams",
     "is_active": true
   },
   {
@@ -107360,6 +107723,17 @@
     "is_active": true
   },
   {
+    "name": "TLC Latin America Mexico (720p)",
+    "url": "https://streaming.onnethn.com/TLC/playlist.m3u8",
+    "group": "Lifestyle",
+    "country_code": "MX",
+    "country_name_zh": "墨西哥",
+    "ip_version": "domain",
+    "score": 0.0,
+    "source": "iptv-org all streams",
+    "is_active": true
+  },
+  {
     "name": "TUDN (Mexico) (1080p)",
     "url": "https://streaming.alwaysdata.net/tudn.php",
     "group": "Sports",
@@ -107429,6 +107803,17 @@
     "name": "Unison TV (1080p) [Not 24/7]",
     "url": "https://stream.unison.mx/hls/unisontvatem.m3u8",
     "group": "Education",
+    "country_code": "MX",
+    "country_name_zh": "墨西哥",
+    "ip_version": "domain",
+    "score": 0.0,
+    "source": "iptv-org all streams",
+    "is_active": true
+  },
+  {
+    "name": "Universal TV Latin America Mexico (720p)",
+    "url": "https://streaming.onnethn.com/UNIVERSAL_HD/playlist.m3u8",
+    "group": "Undefined",
     "country_code": "MX",
     "country_name_zh": "墨西哥",
     "ip_version": "domain",
@@ -108526,8 +108911,8 @@
     "is_active": true
   },
   {
-    "name": "Yle TV2 (1080p) [Not 24/7]",
-    "url": "https://yletvworld.akamaized.net/hls/live/622541/yletv2w/index.m3u8",
+    "name": "Yle TV2 (720p)",
+    "url": "http://edge01.cdn.omxx.net/live/fi/fi/unit/yle_tv2_hd/index.m3u8",
     "group": "Undefined",
     "country_code": "NO",
     "country_name_zh": "挪威",
@@ -110022,6 +110407,17 @@
     "is_active": true
   },
   {
+    "name": "TV5 Monde (1080p)",
+    "url": "http://edge01.cdn.omxx.net/live/fr/fr/unit/tv5_monde/index.m3u8",
+    "group": "Undefined",
+    "country_code": "PH",
+    "country_name_zh": "菲律宾",
+    "ip_version": "domain",
+    "score": 0.0,
+    "source": "iptv-org all streams",
+    "is_active": true
+  },
+  {
     "name": "TV5 News (576p)",
     "url": "https://cdn.pishow.tv/ott/live/387/master.m3u8",
     "group": "News",
@@ -110035,7 +110431,7 @@
   {
     "name": "TV5 Unis",
     "url": "http://23.133.220.149/Unis_TV/index.m3u8",
-    "group": "Undefined",
+    "group": "General",
     "country_code": "PH",
     "country_name_zh": "菲律宾",
     "ip_version": "ipv4",
@@ -110451,6 +110847,17 @@
     "is_active": true
   },
   {
+    "name": "CBeebies (Poland) (360p)",
+    "url": "https://gist.githubusercontent.com/xykt-fix/e01ce187bbad74d0a0c5a86e0fc1b885/raw/eb00491161b819c2321733e929a27aeb2972b416/cbeeb-stream.m3u8",
+    "group": "Kids",
+    "country_code": "PL",
+    "country_name_zh": "波兰",
+    "ip_version": "domain",
+    "score": 0.0,
+    "source": "iptv-org all streams",
+    "is_active": true
+  },
+  {
     "name": "CBeebies (Poland) (576p)",
     "url": "http://92.114.85.87:8017/play/a004/index.m3u8",
     "group": "Poland",
@@ -110512,17 +110919,6 @@
     "country_code": "PL",
     "country_name_zh": "波兰",
     "ip_version": "domain",
-    "score": 0.0,
-    "source": "iptv-org all streams",
-    "is_active": true
-  },
-  {
-    "name": "Cartoonito CEE Poland (1080p)",
-    "url": "http://92.114.85.87:8007/play/a008",
-    "group": "Kids",
-    "country_code": "PL",
-    "country_name_zh": "波兰",
-    "ip_version": "ipv4",
     "score": 0.0,
     "source": "iptv-org all streams",
     "is_active": true
@@ -111133,17 +111529,6 @@
     "is_active": true
   },
   {
-    "name": "Polsat JimJam (576i)",
-    "url": "http://92.114.85.87:8014/play/a00d/index.m3u8",
-    "group": "Kids",
-    "country_code": "PL",
-    "country_name_zh": "波兰",
-    "ip_version": "ipv4",
-    "score": 0.0,
-    "source": "iptv-org all streams",
-    "is_active": true
-  },
-  {
     "name": "Polsat JimJam (576p)",
     "url": "http://185.227.34.179:8080/jimjam/index.m3u8",
     "group": "Poland",
@@ -111268,17 +111653,6 @@
     "name": "Polsat Sport 3 (1080p)",
     "url": "http://57.128.210.196:8080/192/index.m3u8",
     "group": "Undefined",
-    "country_code": "PL",
-    "country_name_zh": "波兰",
-    "ip_version": "ipv4",
-    "score": 0.0,
-    "source": "iptv-org all streams",
-    "is_active": true
-  },
-  {
-    "name": "Polsat Sport Fight",
-    "url": "http://92.114.85.87:8016/play/a00b/index.m3u8",
-    "group": "Sports",
     "country_code": "PL",
     "country_name_zh": "波兰",
     "ip_version": "ipv4",
@@ -111614,6 +111988,17 @@
     "ip_version": "domain",
     "score": 0.0,
     "source": "Free-TV/IPTV (global)",
+    "is_active": true
+  },
+  {
+    "name": "TV Okazje (1080p) [Geo-blocked]",
+    "url": "https://lb2-e3-20.pluscdn.pl/ch/1523532/366/dash/2cf383bb/live.mpd",
+    "group": "Undefined",
+    "country_code": "PL",
+    "country_name_zh": "波兰",
+    "ip_version": "domain",
+    "score": 0.0,
+    "source": "iptv-org all streams",
     "is_active": true
   },
   {
@@ -111953,17 +112338,6 @@
     "country_code": "PL",
     "country_name_zh": "波兰",
     "ip_version": "domain",
-    "score": 0.0,
-    "source": "iptv-org all streams",
-    "is_active": true
-  },
-  {
-    "name": "TeenNick (Poland) (576i)",
-    "url": "http://92.114.85.87:8010/play/a009/index.m3u8",
-    "group": "Kids",
-    "country_code": "PL",
-    "country_name_zh": "波兰",
-    "ip_version": "ipv4",
     "score": 0.0,
     "source": "iptv-org all streams",
     "is_active": true
@@ -117040,7 +117414,7 @@
     "is_active": true
   },
   {
-    "name": "TiJi (576p)",
+    "name": "TiJi (Russia) (576p)",
     "url": "http://flussonic.linkintel.ru/tiji/index.m3u8",
     "group": "Kids",
     "country_code": "RU",
@@ -118833,9 +119207,97 @@
     "is_active": true
   },
   {
+    "name": "TV4 (Sweden) (720p)",
+    "url": "http://edge02.cdn.omxx.net/live/se/se/unit/tv4/index.m3u8",
+    "group": "Undefined",
+    "country_code": "SE",
+    "country_name_zh": "瑞典",
+    "ip_version": "domain",
+    "score": 0.0,
+    "source": "iptv-org all streams",
+    "is_active": true
+  },
+  {
+    "name": "TV4 Fakta (1080p)",
+    "url": "http://edge02.cdn.omxx.net/live/se/se/unit/tv4_fakta/index.m3u8",
+    "group": "Documentary",
+    "country_code": "SE",
+    "country_name_zh": "瑞典",
+    "ip_version": "domain",
+    "score": 0.0,
+    "source": "iptv-org all streams",
+    "is_active": true
+  },
+  {
+    "name": "TV4 Film (720p)",
+    "url": "http://edge02.cdn.omxx.net/live/se/se/unit/tv4_film/index.m3u8",
+    "group": "Movies",
+    "country_code": "SE",
+    "country_name_zh": "瑞典",
+    "ip_version": "domain",
+    "score": 0.0,
+    "source": "iptv-org all streams",
+    "is_active": true
+  },
+  {
+    "name": "TV4 Guld (720p)",
+    "url": "http://edge02.cdn.omxx.net/live/se/se/unit/tv4_guld/index.m3u8",
+    "group": "Classic",
+    "country_code": "SE",
+    "country_name_zh": "瑞典",
+    "ip_version": "domain",
+    "score": 0.0,
+    "source": "iptv-org all streams",
+    "is_active": true
+  },
+  {
+    "name": "TV4 Hockey (720p)",
+    "url": "http://edge02.cdn.omxx.net/live/se/se/unit/v_sport_hockey/index.m3u8",
+    "group": "Sports",
+    "country_code": "SE",
+    "country_name_zh": "瑞典",
+    "ip_version": "domain",
+    "score": 0.0,
+    "source": "iptv-org all streams",
+    "is_active": true
+  },
+  {
     "name": "TV4 La Vall (1080p)",
     "url": "https://valldeuxo.gestec-video.com/hls/lavall.m3u8",
     "group": "General",
+    "country_code": "SE",
+    "country_name_zh": "瑞典",
+    "ip_version": "domain",
+    "score": 0.0,
+    "source": "iptv-org all streams",
+    "is_active": true
+  },
+  {
+    "name": "TV4 Motor (720p)",
+    "url": "http://edge02.cdn.omxx.net/live/se/se/unit/tv4_motor/index.m3u8",
+    "group": "Sports",
+    "country_code": "SE",
+    "country_name_zh": "瑞典",
+    "ip_version": "domain",
+    "score": 0.0,
+    "source": "iptv-org all streams",
+    "is_active": true
+  },
+  {
+    "name": "TV4 Sportkanalen",
+    "url": "http://edge02.cdn.omxx.net/live/se/se/unit/tv4_sportkanalen/index.m3u8",
+    "group": "Sports",
+    "country_code": "SE",
+    "country_name_zh": "瑞典",
+    "ip_version": "domain",
+    "score": 0.0,
+    "source": "iptv-org all streams",
+    "is_active": true
+  },
+  {
+    "name": "TV4 Tennis (1080p)",
+    "url": "http://edge02.cdn.omxx.net/live/se/se/unit/tv4_tennis/index.m3u8",
+    "group": "Sports",
     "country_code": "SE",
     "country_name_zh": "瑞典",
     "ip_version": "domain",
@@ -123508,6 +123970,17 @@
     "is_active": true
   },
   {
+    "name": "ACC Network (1080p)",
+    "url": "http://23.237.104.106:8080/USA_ACCN/index.m3u8",
+    "group": "Sports",
+    "country_code": "US",
+    "country_name_zh": "美国",
+    "ip_version": "ipv4",
+    "score": 0.0,
+    "source": "iptv-org United States",
+    "is_active": true
+  },
+  {
     "name": "ACE Country Radio KPVM-LD (480p)",
     "url": "https://2-fss-1.streamhoster.com/pl_122/206858-4412960-1/playlist.m3u8",
     "group": "Music",
@@ -124878,6 +125351,17 @@
     "country_code": "US",
     "country_name_zh": "美国",
     "ip_version": "domain",
+    "score": 0.0,
+    "source": "iptv-org United States",
+    "is_active": true
+  },
+  {
+    "name": "BBC America (1080p)",
+    "url": "http://23.237.104.106:8080/USA_BBC_AMERICA/index.m3u8",
+    "group": "Entertainment",
+    "country_code": "US",
+    "country_name_zh": "美国",
+    "ip_version": "ipv4",
     "score": 0.0,
     "source": "iptv-org United States",
     "is_active": true
@@ -127171,17 +127655,6 @@
     "is_active": true
   },
   {
-    "name": "Cartoon Network CEE Poland",
-    "url": "http://92.114.85.87:8007/play/a009",
-    "group": "Animation;Kids",
-    "country_code": "US",
-    "country_name_zh": "美国",
-    "ip_version": "ipv4",
-    "score": 0.0,
-    "source": "iptv-org all streams",
-    "is_active": true
-  },
-  {
     "name": "Cartoon Network CEE Ukraine (576p)",
     "url": "http://45.132.87.69:8080/cartoon_network/index.m3u8",
     "group": "Animation;Kids",
@@ -127817,17 +128290,6 @@
     "ip_version": "domain",
     "score": 0.0,
     "source": "iptv-org United States",
-    "is_active": true
-  },
-  {
-    "name": "Clubland TV (576i)",
-    "url": "http://xu3echurojl5ncfywtv3g6bmzi.srv.us/play/a001",
-    "group": "Music",
-    "country_code": "US",
-    "country_name_zh": "美国",
-    "ip_version": "domain",
-    "score": 0.0,
-    "source": "iptv-org all streams",
     "is_active": true
   },
   {
@@ -128535,6 +128997,17 @@
     "is_active": true
   },
   {
+    "name": "Discovery Channel (France)",
+    "url": "http://edge01.cdn.omxx.net/live/fr/fr/discovery/discovery_world/index.m3u8",
+    "group": "Entertainment",
+    "country_code": "US",
+    "country_name_zh": "美国",
+    "ip_version": "domain",
+    "score": 0.0,
+    "source": "iptv-org all streams",
+    "is_active": true
+  },
+  {
     "name": "Discovery Channel (Hungary)",
     "url": "http://88.212.7.14/live/discovery_hungary/index.m3u8",
     "group": "Entertainment",
@@ -128552,6 +129025,17 @@
     "country_code": "US",
     "country_name_zh": "美国",
     "ip_version": "ipv4",
+    "score": 0.0,
+    "source": "iptv-org all streams",
+    "is_active": true
+  },
+  {
+    "name": "Discovery Channel (Norway) (1080p)",
+    "url": "http://edge02.cdn.omxx.net/live/no/no/discovery/discovery_channel_hd/index.m3u8",
+    "group": "Entertainment",
+    "country_code": "US",
+    "country_name_zh": "美国",
+    "ip_version": "domain",
     "score": 0.0,
     "source": "iptv-org all streams",
     "is_active": true
@@ -128697,6 +129181,28 @@
     "ip_version": "ipv4",
     "score": 0.0,
     "source": "iptv-org all streams",
+    "is_active": true
+  },
+  {
+    "name": "Discovery Science (India) (576p)",
+    "url": "http://edge01.cdn.omxx.net/live/in/in/discovery/discovery_science/index.m3u8",
+    "group": "Science",
+    "country_code": "US",
+    "country_name_zh": "美国",
+    "ip_version": "domain",
+    "score": 0.0,
+    "source": "iptv-org all streams",
+    "is_active": true
+  },
+  {
+    "name": "Discovery Science (United States) (1080p)",
+    "url": "http://23.237.104.106:8080/USA_SCIENCE/index.m3u8",
+    "group": "Science",
+    "country_code": "US",
+    "country_name_zh": "美国",
+    "ip_version": "ipv4",
+    "score": 0.0,
+    "source": "iptv-org United States",
     "is_active": true
   },
   {
@@ -128964,8 +129470,8 @@
     "is_active": true
   },
   {
-    "name": "Disney Junior (United States) (480p)",
-    "url": "http://tvsen5.aynascope.net/disney/index.m3u8",
+    "name": "Disney Junior (United States) (720p) [Not 24/7]",
+    "url": "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiI2NTIiLCJjaGFpbiI6InIyIiwidHMiOjE3OTQ4Njc4ODI0MDR9",
     "group": "Kids",
     "country_code": "US",
     "country_name_zh": "美国",
@@ -128983,17 +129489,6 @@
     "ip_version": "domain",
     "score": 0.0,
     "source": "iptv-org all streams",
-    "is_active": true
-  },
-  {
-    "name": "Disney XD (United States) (720p)",
-    "url": "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIzMTQiLCJjaGFpbiI6ImNhc3QiLCJlZ3Jlc3NJZCI6ImIybWlycm9yIiwidHMiOjE3OTY5MjgzNDQ3OTB9",
-    "group": "Kids",
-    "country_code": "US",
-    "country_name_zh": "美国",
-    "ip_version": "domain",
-    "score": 0.0,
-    "source": "iptv-org United States",
     "is_active": true
   },
   {
@@ -129250,12 +129745,12 @@
     "is_active": true
   },
   {
-    "name": "ESPN (United States) (432p)",
-    "url": "http://tvsen7.aynascope.net/espn/index.m3u8",
+    "name": "ESPN (United States) (720p) [Geo-blocked]",
+    "url": "http://212.5.144.156:8080/espn/index.m3u8",
     "group": "Sports",
     "country_code": "US",
     "country_name_zh": "美国",
-    "ip_version": "domain",
+    "ip_version": "ipv4",
     "score": 0.0,
     "source": "iptv-org United States",
     "is_active": true
@@ -129360,8 +129855,8 @@
     "is_active": true
   },
   {
-    "name": "ESPN Deportes HD (720p)",
-    "url": "http://168.228.44.241:9998/play/a0dz/index.m3u8",
+    "name": "ESPN Deportes (1080p)",
+    "url": "http://168.228.194.242:48002/play/a0of/index.m3u8",
     "group": "Sports",
     "country_code": "US",
     "country_name_zh": "美国",
@@ -129800,17 +130295,6 @@
     "is_active": true
   },
   {
-    "name": "FX (United States) (720p)",
-    "url": "https://tvsen7.aynascope.net/fx/index.m3u8",
-    "group": "Entertainment",
-    "country_code": "US",
-    "country_name_zh": "美国",
-    "ip_version": "domain",
-    "score": 0.0,
-    "source": "iptv-org United States",
-    "is_active": true
-  },
-  {
     "name": "FXX (1080p)",
     "url": "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIyOTgiLCJjaGFpbiI6InIyIiwiZWdyZXNzSWQiOiIxOTVfNjNfMTlfMjUwXzEzMzkiLCJ0cyI6MTc5NjkzMzAxOTc3NH0",
     "group": "Entertainment",
@@ -129863,17 +130347,6 @@
     "ip_version": "domain",
     "score": 0.0,
     "source": "iptv-org United States",
-    "is_active": true
-  },
-  {
-    "name": "Fajer TV 1 (1080p)",
-    "url": "https://e.siar.us/live/ozfest.m3u8",
-    "group": "General",
-    "country_code": "US",
-    "country_name_zh": "美国",
-    "ip_version": "domain",
-    "score": 0.0,
-    "source": "iptv-org all streams",
     "is_active": true
   },
   {
@@ -130064,325 +130537,6 @@
     "is_active": true
   },
   {
-    "name": "Fox (United States) KBSI (720p) [Not 24/7]",
-    "url": "https://live.field59.com/kbsi/kbsi1/playlist.m3u8",
-    "group": "General",
-    "country_code": "US",
-    "country_name_zh": "美国",
-    "ip_version": "domain",
-    "score": 0.0,
-    "source": "iptv-org United States",
-    "is_active": true
-  },
-  {
-    "name": "Fox (United States) KCPQ (1080p)",
-    "url": "https://amg00488-foxdigital-fox13seattlekcpq-vizious-a31ok.amagi.tv/playlist/amg00488-foxdigital-fox13seattlekcpq-vizious/playlist.m3u8",
-    "group": "General",
-    "country_code": "US",
-    "country_name_zh": "美国",
-    "ip_version": "domain",
-    "score": 0.0,
-    "source": "iptv-org United States",
-    "is_active": true
-  },
-  {
-    "name": "Fox (United States) KDFW (1080p)",
-    "url": "https://amg00488-foxdigital-fox4dallaskdfw-vizious-g5zvc.amagi.tv/playlist/amg00488-foxdigital-fox4dallaskdfw-vizious/playlist.m3u8",
-    "group": "General",
-    "country_code": "US",
-    "country_name_zh": "美国",
-    "ip_version": "domain",
-    "score": 0.0,
-    "source": "iptv-org United States",
-    "is_active": true
-  },
-  {
-    "name": "Fox (United States) KMSP-TV (1080p) [Geo-blocked]",
-    "url": "https://amg00488-foxdigital-amg00488c8-vizio-us-904.playouts.now.amagi.tv/playlist/amg00488-foxdigitalfast-fox9minneapoliskmsp-vizious/playlist.m3u8",
-    "group": "General",
-    "country_code": "US",
-    "country_name_zh": "美国",
-    "ip_version": "domain",
-    "score": 0.0,
-    "source": "iptv-org United States",
-    "is_active": true
-  },
-  {
-    "name": "Fox (United States) KRIV (1080p)",
-    "url": "https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00488-foxdigital-kriv-lgus/playlist.m3u8",
-    "group": "General",
-    "country_code": "US",
-    "country_name_zh": "美国",
-    "ip_version": "domain",
-    "score": 0.0,
-    "source": "iptv-org United States",
-    "is_active": true
-  },
-  {
-    "name": "Fox (United States) KSAZ-TV (1080p)",
-    "url": "https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00488-foxdigital-ksaz-lgus/playlist.m3u8",
-    "group": "General",
-    "country_code": "US",
-    "country_name_zh": "美国",
-    "ip_version": "domain",
-    "score": 0.0,
-    "source": "iptv-org United States",
-    "is_active": true
-  },
-  {
-    "name": "Fox (United States) KSTU (1080p)",
-    "url": "https://amg01438-amg01438c10-vizio-us-10896.playouts.now.amagi.tv/playlist.m3u8",
-    "group": "General",
-    "country_code": "US",
-    "country_name_zh": "美国",
-    "ip_version": "domain",
-    "score": 0.0,
-    "source": "iptv-org United States",
-    "is_active": true
-  },
-  {
-    "name": "Fox (United States) KTBC (1080p)",
-    "url": "https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00488-foxdigital-ktbc-lgus/playlist.m3u8",
-    "group": "General",
-    "country_code": "US",
-    "country_name_zh": "美国",
-    "ip_version": "domain",
-    "score": 0.0,
-    "source": "iptv-org United States",
-    "is_active": true
-  },
-  {
-    "name": "Fox (United States) KTTV (1080p)",
-    "url": "https://amg00488-foxdigital-fox11losangeleskttv-vizious-a7b8z.amagi.tv/playlist/amg00488-foxdigital-fox11losangeleskttv-vizious/playlist.m3u8",
-    "group": "General",
-    "country_code": "US",
-    "country_name_zh": "美国",
-    "ip_version": "domain",
-    "score": 0.0,
-    "source": "iptv-org United States",
-    "is_active": true
-  },
-  {
-    "name": "Fox (United States) KVVU-TV (1080p) [Geo-blocked]",
-    "url": "https://amg00312-amg00312c57-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c57-amgplt0022/playlist.m3u8",
-    "group": "General",
-    "country_code": "US",
-    "country_name_zh": "美国",
-    "ip_version": "domain",
-    "score": 0.0,
-    "source": "iptv-org United States",
-    "is_active": true
-  },
-  {
-    "name": "Fox (United States) WAGA-TV (1080p)",
-    "url": "https://amg00488-foxdigital-fox5atlantawaga-vizious-3m41r.amagi.tv/playlist/amg00488-foxdigital-fox5atlantawaga-vizious/playlist.m3u8",
-    "group": "General",
-    "country_code": "US",
-    "country_name_zh": "美国",
-    "ip_version": "domain",
-    "score": 0.0,
-    "source": "iptv-org United States",
-    "is_active": true
-  },
-  {
-    "name": "Fox (United States) WALA-TV (1080p) [Geo-blocked]",
-    "url": "https://amg00312-amg00312c36-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c36-amgplt0022/playlist.m3u8",
-    "group": "General",
-    "country_code": "US",
-    "country_name_zh": "美国",
-    "ip_version": "domain",
-    "score": 0.0,
-    "source": "iptv-org United States",
-    "is_active": true
-  },
-  {
-    "name": "Fox (United States) WBRC (1080p) [Geo-blocked]",
-    "url": "https://amg00312-amg00312c32-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c32-amgplt0022/playlist.m3u8",
-    "group": "General",
-    "country_code": "US",
-    "country_name_zh": "美国",
-    "ip_version": "domain",
-    "score": 0.0,
-    "source": "iptv-org United States",
-    "is_active": true
-  },
-  {
-    "name": "Fox (United States) WDRB (1080p)",
-    "url": "https://amg00312-amg00312c33-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c33-amgplt0022/playlist.m3u8",
-    "group": "General",
-    "country_code": "US",
-    "country_name_zh": "美国",
-    "ip_version": "domain",
-    "score": 0.0,
-    "source": "iptv-org United States",
-    "is_active": true
-  },
-  {
-    "name": "Fox (United States) WFTX-TV (720p)",
-    "url": "https://content.uplynk.com/channel/8975f81e6efd4e609873c3e8e25c7756.m3u8",
-    "group": "General",
-    "country_code": "US",
-    "country_name_zh": "美国",
-    "ip_version": "domain",
-    "score": 0.0,
-    "source": "iptv-org United States",
-    "is_active": true
-  },
-  {
-    "name": "Fox (United States) WFXT (1080p) [Geo-blocked]",
-    "url": "https://pubads.g.doubleclick.net/ssai/event/1kItNgwtQUe54NjjBiiTGg/master.m3u8",
-    "group": "General",
-    "country_code": "US",
-    "country_name_zh": "美国",
-    "ip_version": "domain",
-    "score": 0.0,
-    "source": "iptv-org United States",
-    "is_active": true
-  },
-  {
-    "name": "Fox (United States) WHBQ-TV (1080p)",
-    "url": "https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg02104-imagicommcommun-whbqbreaking-ono/playlist.m3u8",
-    "group": "General",
-    "country_code": "US",
-    "country_name_zh": "美国",
-    "ip_version": "domain",
-    "score": 0.0,
-    "source": "iptv-org United States",
-    "is_active": true
-  },
-  {
-    "name": "Fox (United States) WHNS (1080p) [Geo-blocked]",
-    "url": "https://amg00312-amg00312c31-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c31-amgplt0022/playlist.m3u8",
-    "group": "General",
-    "country_code": "US",
-    "country_name_zh": "美国",
-    "ip_version": "domain",
-    "score": 0.0,
-    "source": "iptv-org United States",
-    "is_active": true
-  },
-  {
-    "name": "Fox (United States) WITI (1080p)",
-    "url": "https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00488-foxdigital-witi-lgus/playlist.m3u8",
-    "group": "General",
-    "country_code": "US",
-    "country_name_zh": "美国",
-    "ip_version": "domain",
-    "score": 0.0,
-    "source": "iptv-org United States",
-    "is_active": true
-  },
-  {
-    "name": "Fox (United States) WJBK (1080p)",
-    "url": "https://amg00488-foxdigital-fox2detroitwjbk-vizious-v1gln.amagi.tv/playlist/amg00488-foxdigital-fox2detroitwjbk-vizious/playlist.m3u8",
-    "group": "General",
-    "country_code": "US",
-    "country_name_zh": "美国",
-    "ip_version": "domain",
-    "score": 0.0,
-    "source": "iptv-org United States",
-    "is_active": true
-  },
-  {
-    "name": "Fox (United States) WNYW (1080p)",
-    "url": "https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00488-foxdigital-wnyw-lgus/playlist.m3u8",
-    "group": "General",
-    "country_code": "US",
-    "country_name_zh": "美国",
-    "ip_version": "domain",
-    "score": 0.0,
-    "source": "iptv-org United States",
-    "is_active": true
-  },
-  {
-    "name": "Fox (United States) WTTG (1080p)",
-    "url": "https://amg00488-foxdigital-fox5dcwttg-vizious-c0eh0.amagi.tv/playlist/amg00488-foxdigital-fox5dcwttg-vizious/playlist.m3u8",
-    "group": "General",
-    "country_code": "US",
-    "country_name_zh": "美国",
-    "ip_version": "domain",
-    "score": 0.0,
-    "source": "iptv-org United States",
-    "is_active": true
-  },
-  {
-    "name": "Fox (United States) WTVT (1080p)",
-    "url": "https://amg00488-foxdigital-fox13tampabaywtvt-vizious-xr5q9.amagi.tv/playlist/amg00488-foxdigital-fox13tampabaywtvt-vizious/playlist.m3u8",
-    "group": "General",
-    "country_code": "US",
-    "country_name_zh": "美国",
-    "ip_version": "domain",
-    "score": 0.0,
-    "source": "iptv-org United States",
-    "is_active": true
-  },
-  {
-    "name": "Fox (United States) WTXF-TV (1080p)",
-    "url": "https://amg00488-foxdigital-fox29philadelphiawtx-vizious-x0v1b.amagi.tv/playlist/amg00488-foxdigital-fox29philadelphiawtx-vizious/playlist.m3u8",
-    "group": "General",
-    "country_code": "US",
-    "country_name_zh": "美国",
-    "ip_version": "domain",
-    "score": 0.0,
-    "source": "iptv-org United States",
-    "is_active": true
-  },
-  {
-    "name": "Fox (United States) WVUE-DT (1080p) [Geo-blocked]",
-    "url": "https://amg00312-amg00312c34-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c34-amgplt0022/playlist.m3u8",
-    "group": "General",
-    "country_code": "US",
-    "country_name_zh": "美国",
-    "ip_version": "domain",
-    "score": 0.0,
-    "source": "iptv-org United States",
-    "is_active": true
-  },
-  {
-    "name": "Fox (United States) WXIX-TV (1080p) [Geo-blocked]",
-    "url": "https://amg00312-amg00312c56-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c56-amgplt0022/playlist.m3u8",
-    "group": "General",
-    "country_code": "US",
-    "country_name_zh": "美国",
-    "ip_version": "domain",
-    "score": 0.0,
-    "source": "iptv-org United States",
-    "is_active": true
-  },
-  {
-    "name": "Fox (United States) WXMI (1080p)",
-    "url": "https://amg01438-amg01438c37-vizio-us-10912.playouts.now.amagi.tv/playlist.m3u8",
-    "group": "General",
-    "country_code": "US",
-    "country_name_zh": "美国",
-    "ip_version": "domain",
-    "score": 0.0,
-    "source": "iptv-org United States",
-    "is_active": true
-  },
-  {
-    "name": "Fox (United States) WXXV-TV (720p)",
-    "url": "https://townnews.g-mana.live/media/c8c354e0-672f-4368-a17d-a862ee98af4a/main.m3u8",
-    "group": "General",
-    "country_code": "US",
-    "country_name_zh": "美国",
-    "ip_version": "domain",
-    "score": 0.0,
-    "source": "iptv-org United States",
-    "is_active": true
-  },
-  {
-    "name": "Fox (United States) West (720p)",
-    "url": "http://stream.cammonitorplus.net/1799/index.m3u8",
-    "group": "General",
-    "country_code": "US",
-    "country_name_zh": "美国",
-    "ip_version": "domain",
-    "score": 0.0,
-    "source": "iptv-org United States",
-    "is_active": true
-  },
-  {
     "name": "Fox Business Network (576p)",
     "url": "https://tvsen6.aynaott.com/foxbusiness/index.m3u8",
     "group": "Business",
@@ -130397,6 +130551,116 @@
     "name": "Fox Deportes (720p)",
     "url": "https://live-manifest.production-public.tubi.io/live/d906efca-1302-4e29-b0d9-9a1d7a305d69/playlist.m3u8",
     "group": "Sports",
+    "country_code": "US",
+    "country_name_zh": "美国",
+    "ip_version": "domain",
+    "score": 0.0,
+    "source": "iptv-org United States",
+    "is_active": true
+  },
+  {
+    "name": "Fox KBSI (720p) [Not 24/7]",
+    "url": "https://live.field59.com/kbsi/kbsi1/playlist.m3u8",
+    "group": "General",
+    "country_code": "US",
+    "country_name_zh": "美国",
+    "ip_version": "domain",
+    "score": 0.0,
+    "source": "iptv-org United States",
+    "is_active": true
+  },
+  {
+    "name": "Fox KCPQ (1080p)",
+    "url": "https://amg00488-foxdigital-fox13seattlekcpq-vizious-a31ok.amagi.tv/playlist/amg00488-foxdigital-fox13seattlekcpq-vizious/playlist.m3u8",
+    "group": "General",
+    "country_code": "US",
+    "country_name_zh": "美国",
+    "ip_version": "domain",
+    "score": 0.0,
+    "source": "iptv-org United States",
+    "is_active": true
+  },
+  {
+    "name": "Fox KDFW (1080p)",
+    "url": "https://amg00488-foxdigital-fox4dallaskdfw-vizious-g5zvc.amagi.tv/playlist/amg00488-foxdigital-fox4dallaskdfw-vizious/playlist.m3u8",
+    "group": "General",
+    "country_code": "US",
+    "country_name_zh": "美国",
+    "ip_version": "domain",
+    "score": 0.0,
+    "source": "iptv-org United States",
+    "is_active": true
+  },
+  {
+    "name": "Fox KMSP-TV (1080p) [Geo-blocked]",
+    "url": "https://amg00488-foxdigital-amg00488c8-vizio-us-904.playouts.now.amagi.tv/playlist/amg00488-foxdigitalfast-fox9minneapoliskmsp-vizious/playlist.m3u8",
+    "group": "General",
+    "country_code": "US",
+    "country_name_zh": "美国",
+    "ip_version": "domain",
+    "score": 0.0,
+    "source": "iptv-org United States",
+    "is_active": true
+  },
+  {
+    "name": "Fox KRIV (1080p)",
+    "url": "https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00488-foxdigital-kriv-lgus/playlist.m3u8",
+    "group": "General",
+    "country_code": "US",
+    "country_name_zh": "美国",
+    "ip_version": "domain",
+    "score": 0.0,
+    "source": "iptv-org United States",
+    "is_active": true
+  },
+  {
+    "name": "Fox KSAZ-TV (1080p)",
+    "url": "https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00488-foxdigital-ksaz-lgus/playlist.m3u8",
+    "group": "General",
+    "country_code": "US",
+    "country_name_zh": "美国",
+    "ip_version": "domain",
+    "score": 0.0,
+    "source": "iptv-org United States",
+    "is_active": true
+  },
+  {
+    "name": "Fox KSTU (1080p)",
+    "url": "https://amg01438-amg01438c10-vizio-us-10896.playouts.now.amagi.tv/playlist.m3u8",
+    "group": "General",
+    "country_code": "US",
+    "country_name_zh": "美国",
+    "ip_version": "domain",
+    "score": 0.0,
+    "source": "iptv-org United States",
+    "is_active": true
+  },
+  {
+    "name": "Fox KTBC (1080p)",
+    "url": "https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00488-foxdigital-ktbc-lgus/playlist.m3u8",
+    "group": "General",
+    "country_code": "US",
+    "country_name_zh": "美国",
+    "ip_version": "domain",
+    "score": 0.0,
+    "source": "iptv-org United States",
+    "is_active": true
+  },
+  {
+    "name": "Fox KTTV (1080p)",
+    "url": "https://amg00488-foxdigital-fox11losangeleskttv-vizious-a7b8z.amagi.tv/playlist/amg00488-foxdigital-fox11losangeleskttv-vizious/playlist.m3u8",
+    "group": "General",
+    "country_code": "US",
+    "country_name_zh": "美国",
+    "ip_version": "domain",
+    "score": 0.0,
+    "source": "iptv-org United States",
+    "is_active": true
+  },
+  {
+    "name": "Fox KVVU-TV (1080p) [Geo-blocked]",
+    "url": "https://amg00312-amg00312c57-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c57-amgplt0022/playlist.m3u8",
+    "group": "General",
     "country_code": "US",
     "country_name_zh": "美国",
     "ip_version": "domain",
@@ -130460,17 +130724,6 @@
     "is_active": true
   },
   {
-    "name": "Fox Sports 2 (720p)",
-    "url": "https://tvsen7.aynascope.net/foxsports2/index.m3u8",
-    "group": "Sports",
-    "country_code": "US",
-    "country_name_zh": "美国",
-    "ip_version": "domain",
-    "score": 0.0,
-    "source": "iptv-org United States",
-    "is_active": true
-  },
-  {
     "name": "Fox Sports HD",
     "url": "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/1552.m3u8",
     "group": "Sports",
@@ -130490,6 +130743,204 @@
     "ip_version": "domain",
     "score": 0.0,
     "source": "iptv-org all streams",
+    "is_active": true
+  },
+  {
+    "name": "Fox WAGA-TV (1080p)",
+    "url": "https://amg00488-foxdigital-fox5atlantawaga-vizious-3m41r.amagi.tv/playlist/amg00488-foxdigital-fox5atlantawaga-vizious/playlist.m3u8",
+    "group": "General",
+    "country_code": "US",
+    "country_name_zh": "美国",
+    "ip_version": "domain",
+    "score": 0.0,
+    "source": "iptv-org United States",
+    "is_active": true
+  },
+  {
+    "name": "Fox WALA-TV (1080p) [Geo-blocked]",
+    "url": "https://amg00312-amg00312c36-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c36-amgplt0022/playlist.m3u8",
+    "group": "General",
+    "country_code": "US",
+    "country_name_zh": "美国",
+    "ip_version": "domain",
+    "score": 0.0,
+    "source": "iptv-org United States",
+    "is_active": true
+  },
+  {
+    "name": "Fox WBRC (1080p) [Geo-blocked]",
+    "url": "https://amg00312-amg00312c32-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c32-amgplt0022/playlist.m3u8",
+    "group": "General",
+    "country_code": "US",
+    "country_name_zh": "美国",
+    "ip_version": "domain",
+    "score": 0.0,
+    "source": "iptv-org United States",
+    "is_active": true
+  },
+  {
+    "name": "Fox WDRB (1080p)",
+    "url": "https://amg00312-amg00312c33-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c33-amgplt0022/playlist.m3u8",
+    "group": "General",
+    "country_code": "US",
+    "country_name_zh": "美国",
+    "ip_version": "domain",
+    "score": 0.0,
+    "source": "iptv-org United States",
+    "is_active": true
+  },
+  {
+    "name": "Fox WFTX-TV (720p)",
+    "url": "https://content.uplynk.com/channel/8975f81e6efd4e609873c3e8e25c7756.m3u8",
+    "group": "General",
+    "country_code": "US",
+    "country_name_zh": "美国",
+    "ip_version": "domain",
+    "score": 0.0,
+    "source": "iptv-org United States",
+    "is_active": true
+  },
+  {
+    "name": "Fox WFXT (1080p) [Geo-blocked]",
+    "url": "https://pubads.g.doubleclick.net/ssai/event/1kItNgwtQUe54NjjBiiTGg/master.m3u8",
+    "group": "General",
+    "country_code": "US",
+    "country_name_zh": "美国",
+    "ip_version": "domain",
+    "score": 0.0,
+    "source": "iptv-org United States",
+    "is_active": true
+  },
+  {
+    "name": "Fox WHBQ-TV (1080p)",
+    "url": "https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg02104-imagicommcommun-whbqbreaking-ono/playlist.m3u8",
+    "group": "General",
+    "country_code": "US",
+    "country_name_zh": "美国",
+    "ip_version": "domain",
+    "score": 0.0,
+    "source": "iptv-org United States",
+    "is_active": true
+  },
+  {
+    "name": "Fox WHNS (1080p) [Geo-blocked]",
+    "url": "https://amg00312-amg00312c31-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c31-amgplt0022/playlist.m3u8",
+    "group": "General",
+    "country_code": "US",
+    "country_name_zh": "美国",
+    "ip_version": "domain",
+    "score": 0.0,
+    "source": "iptv-org United States",
+    "is_active": true
+  },
+  {
+    "name": "Fox WITI (1080p)",
+    "url": "https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00488-foxdigital-witi-lgus/playlist.m3u8",
+    "group": "General",
+    "country_code": "US",
+    "country_name_zh": "美国",
+    "ip_version": "domain",
+    "score": 0.0,
+    "source": "iptv-org United States",
+    "is_active": true
+  },
+  {
+    "name": "Fox WJBK (1080p)",
+    "url": "https://amg00488-foxdigital-fox2detroitwjbk-vizious-v1gln.amagi.tv/playlist/amg00488-foxdigital-fox2detroitwjbk-vizious/playlist.m3u8",
+    "group": "General",
+    "country_code": "US",
+    "country_name_zh": "美国",
+    "ip_version": "domain",
+    "score": 0.0,
+    "source": "iptv-org United States",
+    "is_active": true
+  },
+  {
+    "name": "Fox WNYW (1080p)",
+    "url": "https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00488-foxdigital-wnyw-lgus/playlist.m3u8",
+    "group": "General",
+    "country_code": "US",
+    "country_name_zh": "美国",
+    "ip_version": "domain",
+    "score": 0.0,
+    "source": "iptv-org United States",
+    "is_active": true
+  },
+  {
+    "name": "Fox WTTG (1080p)",
+    "url": "https://amg00488-foxdigital-fox5dcwttg-vizious-c0eh0.amagi.tv/playlist/amg00488-foxdigital-fox5dcwttg-vizious/playlist.m3u8",
+    "group": "General",
+    "country_code": "US",
+    "country_name_zh": "美国",
+    "ip_version": "domain",
+    "score": 0.0,
+    "source": "iptv-org United States",
+    "is_active": true
+  },
+  {
+    "name": "Fox WTVT (1080p)",
+    "url": "https://amg00488-foxdigital-fox13tampabaywtvt-vizious-xr5q9.amagi.tv/playlist/amg00488-foxdigital-fox13tampabaywtvt-vizious/playlist.m3u8",
+    "group": "General",
+    "country_code": "US",
+    "country_name_zh": "美国",
+    "ip_version": "domain",
+    "score": 0.0,
+    "source": "iptv-org United States",
+    "is_active": true
+  },
+  {
+    "name": "Fox WTXF-TV (1080p)",
+    "url": "https://amg00488-foxdigital-fox29philadelphiawtx-vizious-x0v1b.amagi.tv/playlist/amg00488-foxdigital-fox29philadelphiawtx-vizious/playlist.m3u8",
+    "group": "General",
+    "country_code": "US",
+    "country_name_zh": "美国",
+    "ip_version": "domain",
+    "score": 0.0,
+    "source": "iptv-org United States",
+    "is_active": true
+  },
+  {
+    "name": "Fox WVUE-DT (1080p) [Geo-blocked]",
+    "url": "https://amg00312-amg00312c34-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c34-amgplt0022/playlist.m3u8",
+    "group": "General",
+    "country_code": "US",
+    "country_name_zh": "美国",
+    "ip_version": "domain",
+    "score": 0.0,
+    "source": "iptv-org United States",
+    "is_active": true
+  },
+  {
+    "name": "Fox WXIX-TV (1080p) [Geo-blocked]",
+    "url": "https://amg00312-amg00312c56-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c56-amgplt0022/playlist.m3u8",
+    "group": "General",
+    "country_code": "US",
+    "country_name_zh": "美国",
+    "ip_version": "domain",
+    "score": 0.0,
+    "source": "iptv-org United States",
+    "is_active": true
+  },
+  {
+    "name": "Fox WXMI (1080p)",
+    "url": "https://amg01438-amg01438c37-vizio-us-10912.playouts.now.amagi.tv/playlist.m3u8",
+    "group": "General",
+    "country_code": "US",
+    "country_name_zh": "美国",
+    "ip_version": "domain",
+    "score": 0.0,
+    "source": "iptv-org United States",
+    "is_active": true
+  },
+  {
+    "name": "Fox WXXV-TV (720p)",
+    "url": "https://townnews.g-mana.live/media/c8c354e0-672f-4368-a17d-a862ee98af4a/main.m3u8",
+    "group": "General",
+    "country_code": "US",
+    "country_name_zh": "美国",
+    "ip_version": "domain",
+    "score": 0.0,
+    "source": "iptv-org United States",
     "is_active": true
   },
   {
@@ -130540,6 +130991,17 @@
     "name": "Fox Weather WOFL (1080p)",
     "url": "https://amg00488-foxdigital-fox35orlandowofl-vizious-i7zzw.amagi.tv/playlist/amg00488-foxdigital-fox35orlandowofl-vizious/playlist.m3u8",
     "group": "Weather",
+    "country_code": "US",
+    "country_name_zh": "美国",
+    "ip_version": "domain",
+    "score": 0.0,
+    "source": "iptv-org United States",
+    "is_active": true
+  },
+  {
+    "name": "Fox West (720p)",
+    "url": "http://stream.cammonitorplus.net/1799/index.m3u8",
+    "group": "General",
     "country_code": "US",
     "country_name_zh": "美国",
     "ip_version": "domain",
@@ -131131,17 +131593,6 @@
     "is_active": true
   },
   {
-    "name": "HBO (United States) (720p)",
-    "url": "http://tvsen7.aynascope.net/hbo/index.m3u8",
-    "group": "Movies;Series",
-    "country_code": "US",
-    "country_name_zh": "美国",
-    "ip_version": "domain",
-    "score": 0.0,
-    "source": "iptv-org United States",
-    "is_active": true
-  },
-  {
     "name": "HBO 2 Central Europe HD (1080p) [Geo-blocked]",
     "url": "http://141.94.193.53/HBO2_HD/index.m3u8",
     "group": "Movies;Series",
@@ -131241,17 +131692,6 @@
     "is_active": true
   },
   {
-    "name": "HBO Hits (720p)",
-    "url": "http://tvsen7.aynascope.net/hbo2/index.m3u8",
-    "group": "Movies;Series",
-    "country_code": "US",
-    "country_name_zh": "美国",
-    "ip_version": "domain",
-    "score": 0.0,
-    "source": "iptv-org United States",
-    "is_active": true
-  },
-  {
     "name": "HBO Mundi (720p)",
     "url": "https://streaming.sattvgo.com.br/HBO_MUNDI_HD/playlist.m3u8",
     "group": "Movies",
@@ -131332,17 +131772,6 @@
     "name": "HCTV Public Access Channel",
     "url": "https://reflect-hudsonctv.cablecast.tv/live-26/live/stream-5/live.m3u8",
     "group": "General",
-    "country_code": "US",
-    "country_name_zh": "美国",
-    "ip_version": "domain",
-    "score": 0.0,
-    "source": "iptv-org United States",
-    "is_active": true
-  },
-  {
-    "name": "HGTV (United States) (720p)",
-    "url": "http://tvsen7.aynascope.net/hgtv/index.m3u8",
-    "group": "Lifestyle",
     "country_code": "US",
     "country_name_zh": "美国",
     "ip_version": "domain",
@@ -132616,17 +133045,6 @@
     "is_active": true
   },
   {
-    "name": "KidOO (1080p) [Geo-blocked]",
-    "url": "http://15.204.246.24:8080/KidooHD/index.m3u8",
-    "group": "Animation;Kids",
-    "country_code": "US",
-    "country_name_zh": "美国",
-    "ip_version": "ipv4",
-    "score": 0.0,
-    "source": "iptv-org United States",
-    "is_active": true
-  },
-  {
     "name": "Kids Movie Club",
     "url": "https://jmp2.uk/plu-5db0ad56edc89300090d2ebb.m3u8",
     "group": "Kids;Movies",
@@ -132848,7 +133266,7 @@
   },
   {
     "name": "Laff (576p)",
-    "url": "http://tvsen7.aynascope.net/laff/index.m3u8",
+    "url": "https://tvsen3.aynaott.com/UC6a8nsf/index.m3u8",
     "group": "Comedy",
     "country_code": "US",
     "country_name_zh": "美国",
@@ -132982,17 +133400,6 @@
     "name": "Lex TV (720p)",
     "url": "https://cdn3.wowza.com/5/M0lyamVmM2JWcjhQ/lfucg/G0264_005/playlist.m3u8",
     "group": "Legislative",
-    "country_code": "US",
-    "country_name_zh": "美国",
-    "ip_version": "domain",
-    "score": 0.0,
-    "source": "iptv-org United States",
-    "is_active": true
-  },
-  {
-    "name": "Lifetime",
-    "url": "https://tvsen7.aynascope.net/lifetime/index.m3u8",
-    "group": "Entertainment",
     "country_code": "US",
     "country_name_zh": "美国",
     "ip_version": "domain",
@@ -135454,6 +135861,17 @@
     "is_active": true
   },
   {
+    "name": "National Geographic (Sweden) (1080p)",
+    "url": "http://edge02.cdn.omxx.net/live/se/se/nat_geo/nat_geo/index.m3u8",
+    "group": "Documentary",
+    "country_code": "US",
+    "country_name_zh": "美国",
+    "ip_version": "domain",
+    "score": 0.0,
+    "source": "iptv-org all streams",
+    "is_active": true
+  },
+  {
     "name": "National Geographic (United States) (720p)",
     "url": "http://212.5.144.156:8080/natgeo/index.m3u8",
     "group": "Documentary",
@@ -135482,17 +135900,6 @@
     "country_code": "US",
     "country_name_zh": "美国",
     "ip_version": "domain",
-    "score": 0.0,
-    "source": "iptv-org all streams",
-    "is_active": true
-  },
-  {
-    "name": "National Geographic Wild (Poland) (576i)",
-    "url": "http://92.114.85.87:8010/play/a005/index.m3u8",
-    "group": "Documentary",
-    "country_code": "US",
-    "country_name_zh": "美国",
-    "ip_version": "ipv4",
     "score": 0.0,
     "source": "iptv-org all streams",
     "is_active": true
@@ -135894,6 +136301,17 @@
     "is_active": true
   },
   {
+    "name": "Nickelodeon (Italy) (720p)",
+    "url": "http://edge01.cdn.omxx.net/live/it/it/unit/nickelodeon/index.m3u8",
+    "group": "Kids",
+    "country_code": "US",
+    "country_name_zh": "美国",
+    "ip_version": "domain",
+    "score": 0.0,
+    "source": "iptv-org all streams",
+    "is_active": true
+  },
+  {
     "name": "Nickelodeon (Netherlands)",
     "url": "http://185.77.12.179:9981/stream/channelid/788918401?profile=pass",
     "group": "Kids",
@@ -135935,6 +136353,17 @@
     "ip_version": "domain",
     "score": 0.0,
     "source": "iptv-org all streams",
+    "is_active": true
+  },
+  {
+    "name": "Nickelodeon (United States) (1080p)",
+    "url": "http://23.237.104.27:8080/USA_NICKELODEON/index.m3u8",
+    "group": "Kids",
+    "country_code": "US",
+    "country_name_zh": "美国",
+    "ip_version": "ipv4",
+    "score": 0.0,
+    "source": "iptv-org United States",
     "is_active": true
   },
   {
@@ -137842,7 +138271,7 @@
   },
   {
     "name": "RT en Espanol (1080p)",
-    "url": "http://15.204.246.24:8080/RTHD/index.m3u8",
+    "url": "http://168.196.127.137:6001/play/a0a9/index.m3u8",
     "group": "News",
     "country_code": "US",
     "country_name_zh": "美国",
@@ -138344,6 +138773,17 @@
     "ip_version": "domain",
     "score": 0.0,
     "source": "iptv-org United States",
+    "is_active": true
+  },
+  {
+    "name": "Riah TV",
+    "url": "https://tv.riahstudio.com/live.m3u8",
+    "group": "USA",
+    "country_code": "US",
+    "country_name_zh": "美国",
+    "ip_version": "domain",
+    "score": 0.0,
+    "source": "Free-TV/IPTV (global)",
     "is_active": true
   },
   {
@@ -139592,7 +140032,7 @@
   {
     "name": "TLN KQSL (720p)",
     "url": "https://uni01rtmp.tulix.tv/kqsltv/kqsltv/playlist.m3u8",
-    "group": "Undefined",
+    "group": "General",
     "country_code": "US",
     "country_name_zh": "美国",
     "ip_version": "domain",
@@ -140319,17 +140759,6 @@
     "name": "Teen Mom",
     "url": "https://jmp2.uk/plu-6127e12ed140e900077e7b6f.m3u8",
     "group": "Documentary",
-    "country_code": "US",
-    "country_name_zh": "美国",
-    "ip_version": "domain",
-    "score": 0.0,
-    "source": "iptv-org United States",
-    "is_active": true
-  },
-  {
-    "name": "TeenNick (United States) (432p)",
-    "url": "http://tvsen7.aynascope.net/teennick/index.m3u8",
-    "group": "Kids",
     "country_code": "US",
     "country_name_zh": "美国",
     "ip_version": "domain",
@@ -141416,17 +141845,6 @@
     "is_active": true
   },
   {
-    "name": "VH010 (1080p)",
-    "url": "https://hls.botflix.tv/vh010/index.m3u8",
-    "group": "Music",
-    "country_code": "US",
-    "country_name_zh": "美国",
-    "ip_version": "domain",
-    "score": 0.0,
-    "source": "iptv-org United States",
-    "is_active": true
-  },
-  {
     "name": "VH1 (1080p)",
     "url": "http://23.237.104.106:8080/USA_VH1/index.m3u8",
     "group": "Music",
@@ -142121,7 +142539,7 @@
   },
   {
     "name": "Willow (720p)",
-    "url": "http://tvsen5.aynascope.net/willowhd/index.m3u8",
+    "url": "https://tvsen5.aynaott.com/willowhd/index.m3u8",
     "group": "Sports",
     "country_code": "US",
     "country_name_zh": "美国",
@@ -142824,8 +143242,8 @@
     "is_active": true
   },
   {
-    "name": "Da Vinci Asia Vietnam (1080p)",
-    "url": "https://vmttv.dpdns.org/tv360?id=davinci-hd",
+    "name": "Da Vinci Asia Vietnam",
+    "url": "https://freem3u.xyz/api/live/play.m3u8?vid=214",
     "group": "Education",
     "country_code": "VN",
     "country_name_zh": "越南",
@@ -143099,8 +143517,8 @@
     "is_active": true
   },
   {
-    "name": "VTV (Honduras) (480p) [Not 24/7]",
-    "url": "https://d3q93l5bumjyoq.cloudfront.net/index.m3u8",
+    "name": "VTV (Honduras) (720p)",
+    "url": "https://streaming.onnethn.com/VTV/playlist.m3u8",
     "group": "General",
     "country_code": "VN",
     "country_name_zh": "越南",
