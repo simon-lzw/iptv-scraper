@@ -1,7 +1,7 @@
 #EXTM3U
 #PLAYLIST: 阿根廷 (AR) IPTV 直播源
-#生成时间: 2026-12-20 07:36:48
-#频道数: 77
+#生成时间: 2026-12-20 18:09:00
+#频道数: 78
 
 # ===== 阿根廷 (AR) =====
 
@@ -37,6 +37,9 @@ https://videostream.shockmedia.com.ar:19360/beatsradio/beatsradio.m3u8
 
 #EXTINF:-1 tvg-id="C5N.ar" tvg-logo="https://i.imgur.com/E3pamA5.png" group-title="阿根廷",C5N
 https://www.youtube.com/c/c5n/live
+
+#EXTINF:-1 tvg-id="C5N.ar@SD" tvg-logo="https://i.imgur.com/5ZNZYjO.png" group-title="阿根廷",C5N (1080p)
+http://200.50.155.180:8010/play/a0h22/index.m3u8
 
 #EXTINF:-1 tvg-id="CableImagenArmstrong.ar@SD" tvg-logo="https://i.imgur.com/U9NuJQC.png" group-title="阿根廷",Cable Imagen Armstrong (540p) [Not 24/7]
 https://stream.arcast.com.ar/casse/casse/playlist.m3u8
