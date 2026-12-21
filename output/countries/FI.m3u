@@ -1,7 +1,7 @@
 #EXTM3U
 #PLAYLIST: 芬兰 (FI) IPTV 直播源
-#生成时间: 2026-12-20 18:09:00
-#频道数: 35
+#生成时间: 2026-12-21 08:23:32
+#频道数: 36
 
 # ===== 芬兰 (FI) =====
 
@@ -43,6 +43,9 @@ https://live.streaming.a2d.tv/content/channels/uutiset/cmaf.m3u8
 
 #EXTINF:-1 tvg-id="MTV3.fi" tvg-logo="https://i.imgur.com/kNbmc8n.png" group-title="芬兰",MTV3
 https://live-fi.tvkaista.net/mtv3/live.m3u8?src=freetv
+
+#EXTINF:-1 tvg-id="MTV3.fi@HD" tvg-logo="https://i.imgur.com/C5rQbBM.png" group-title="芬兰",MTV3 (720p)
+https://live-fi.tvkaista.net/mtv3/live.m3u8
 
 #EXTINF:-1 tvg-id="NationalGeographicFinland.fi" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/500px-Natgeologo.svg.png" group-title="芬兰",National Geographic Finland
 https://live-fi.tvkaista.net/national-geographic/live.m3u8?src=freetv

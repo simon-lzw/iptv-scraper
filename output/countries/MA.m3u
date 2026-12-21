@@ -1,12 +1,15 @@
 #EXTM3U
 #PLAYLIST: 摩洛哥 (MA) IPTV 直播源
-#生成时间: 2026-12-20 18:09:00
-#频道数: 3
+#生成时间: 2026-12-21 08:23:32
+#频道数: 4
 
 # ===== 摩洛哥 (MA) =====
 
 #EXTINF:-1 tvg-id="2M.ma@SD" tvg-logo="https://i.imgur.com/PJYTfHi.png" group-title="摩洛哥",2M (576p)
 http://185.9.2.18/chid_218/index.m3u8
+
+#EXTINF:-1 tvg-id="2MMENA.ma@SD" tvg-logo="https://i.imgur.com/PJYTfHi.png" group-title="摩洛哥",2M MENA (576p)
+http://edge02.cdn.omxx.net/live/ar/ma/xx/2m/index.m3u8
 
 #EXTINF:-1 tvg-id="2MMonde.ma@Plus1" tvg-logo="https://i.imgur.com/MvpntzA.png" group-title="摩洛哥",2M Monde +1 (1080p)
 https://d2qh3gh0k5vp3v.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-n6pess5lwbghr/2M_ES.m3u8
