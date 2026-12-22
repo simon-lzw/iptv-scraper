@@ -1,7 +1,7 @@
 #EXTM3U
 #PLAYLIST: 塞尔维亚 (RS) IPTV 直播源
-#生成时间: 2026-12-22 08:28:32
-#频道数: 14
+#生成时间: 2026-12-22 20:12:53
+#频道数: 10
 
 # ===== 塞尔维亚 (RS) =====
 
@@ -11,14 +11,8 @@ https://edge-rs-06.maksnet.tv/blictv-secure/smil:blictv-secure.smil/playlist.m3u
 #EXTINF:-1 tvg-id="IDJTV.rs" tvg-logo="https://i.imgur.com/btvyrzr.png" group-title="塞尔维亚",IDJ TV
 https://best-str.umn.cdn.united.cloud/stream?stream=hp1400&sp=idjtv&u=idjtv&p=In$trum300na765ta&channel=idjhd&player=m3u8
 
-#EXTINF:-1 tvg-id="KTV.rs@SD" tvg-logo="https://www.ktv.rs/wp-content/uploads/2024/03/KTV-LOGO-ZA-SAJT.png" group-title="塞尔维亚",KTV (Serbia) (1080p)
-https://ktvuzivo.rs/memfs/aa5f6ceb-b0e8-46a1-becf-348613489702.m3u8
-
 #EXTINF:-1 tvg-id="KurirTV.rs" tvg-logo="https://i.imgur.com/HBPnUD5.png" group-title="塞尔维亚",Kurir TV
 https://static.am.mediaoutcast.com/storage/nQJnjJkO/nQJnjJkO/stream/O68x4o8g/720p/720p.m3u8
-
-#EXTINF:-1 tvg-id="Nova.rs@SD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/2/2c/Nova_RS_2023.svg/revision/latest" group-title="塞尔维亚",Nova (Serbia) (1080p)
-https://best-str.umn.cdn.united.cloud/stream?channel=novashd&p=n0v43!23t001&player=m3u8&sp=novas&stream=hp7000&u=novas
 
 #EXTINF:-1 tvg-id="RTS1.rs" tvg-logo="https://i.imgur.com/S1pKHSR.png" group-title="塞尔维亚",RTS 1
 https://webtvstream.bhtelecom.ba/rts1.m3u8
@@ -29,9 +23,6 @@ https://webtvstream.bhtelecom.ba/rts2.m3u8
 #EXTINF:-1 tvg-id="RTSSvet.rs" tvg-logo="https://i.imgur.com/LjunOdy.png" group-title="塞尔维亚",RTS Svet
 https://webtvstream.bhtelecom.ba/rts_svet.m3u8
 
-#EXTINF:-1 tvg-id="RTV1.rs@SD" tvg-logo="https://i.imgur.com/CG44YT3.png" group-title="塞尔维亚",RTV 1 (Serbia) (1080p)
-http://212.200.230.50:1935/RTV/rtv1/playlist.m3u8
-
 #EXTINF:-1 tvg-id="RTVNoviPazar.rs@SD" tvg-logo="https://i.imgur.com/NpyRVyC.png" group-title="塞尔维亚",RTV Novi Pazar (1080p)
 https://tv.rtvnp.rs/stream.m3u8
 
@@ -40,9 +31,6 @@ https://edge8.pink.rs/redtv/index.m3u8
 
 #EXTINF:-1 tvg-id="SandzakTV.rs@SD" tvg-logo="https://i.imgur.com/lm9Fgsp.png" group-title="塞尔维亚",Sandzak TV (576p)
 https://streaming.iptv.nextfiber.rs/nxt004/master.m3u8
-
-#EXTINF:-1 tvg-id="TVAS.rs@SD" tvg-logo="https://i.imgur.com/LIUtEgD.png" group-title="塞尔维亚",TV AS (Serbia) (576p)
-https://stream.toobimedia.org/public/assabac.m3u8
 
 #EXTINF:-1 tvg-id="TVPiKanal.rs@SD" tvg-logo="https://i.imgur.com/8ugnFa3.png" group-title="塞尔维亚",TV Pi Kanal (576p) [Not 24/7]
 https://stream.pikanal.rs/pikanal/pgm.m3u8

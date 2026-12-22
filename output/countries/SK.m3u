@@ -1,6 +1,6 @@
 #EXTM3U
 #PLAYLIST: 斯洛伐克 (SK) IPTV 直播源
-#生成时间: 2026-12-22 08:28:32
+#生成时间: 2026-12-22 20:12:53
 #频道数: 61
 
 # ===== 斯洛伐克 (SK) =====
@@ -49,6 +49,9 @@ https://dash2.antik.sk/live/test_film_life_atktv/playlist.m3u8
 
 #EXTINF:-1 tvg-id="FilmUADrama.ua@SD" tvg-logo="https://i.imgur.com/Hnwsh5d.png" group-title="斯洛伐克",FilmUADrama
 https://dash2.antik.sk/live/test_film_drama_atktv/playlist.m3u8
+
+#EXTINF:-1 tvg-id="GolfChannel.cz@SD" tvg-logo="https://www.sms.cz/kategorie/televize/bmp/loga/velka/golfchannel.png" group-title="斯洛伐克",Golf Channel
+https://dash4.antik.sk/live/test_golf_channel/playlist.m3u8
 
 #EXTINF:-1 tvg-id="HAHATV.sk@SD" tvg-logo="https://web02.antik.sk/assets/img/channels/b4297a00f6ff2fcb10b7274078550272.svg" group-title="斯洛伐克",HAHA TV
 https://dash3.antik.sk/live/test_haha_tv/playlist.m3u8
@@ -128,7 +131,7 @@ https://sktv.mxnticek.eu/new/stream.php?ch=TA3
 #EXTINF:-1 tvg-id="TVLocAll.sk@SD" tvg-logo="https://i.imgur.com/xN1CJol.png" group-title="斯洛伐克",TV LocAll (406p)
 http://tv.geniusnet.sk:8081/localltv/pl.m3u8
 
-#EXTINF:-1 tvg-id="TVLux.sk@SD" tvg-logo="https://i.imgur.com/mAMyTkq.png" group-title="斯洛伐克",TV Lux (Slovakia) (720p) [Not 24/7]
+#EXTINF:-1 tvg-id="TVLux.sk@SD" tvg-logo="https://i.imgur.com/mAMyTkq.png" group-title="斯洛伐克",TV Lux (720p) [Not 24/7]
 https://stream.tvlux.sk/lux/ngrp:lux.stream_all/playlist.m3u8
 
 #EXTINF:-1 tvg-id="TVMistral.sk@SD" tvg-logo="https://i.imgur.com/IOJ6rcb.jpeg" group-title="斯洛伐克",TV Mistral
@@ -154,9 +157,6 @@ https://dash2.antik.sk/live/test_slo2_tizen/playlist.m3u8
 
 #EXTINF:-1 tvg-id="TVVita.sk@SD" tvg-logo="https://i.imgur.com/Cx1GLbo.png" group-title="斯洛伐克",TV Vita
 https://dash3.antik.sk/live/test_vita/playlist.m3u8
-
-#EXTINF:-1 tvg-id="TV9.sk@SD" tvg-logo="https://i.imgur.com/Sco4x8t.png" group-title="斯洛伐克",TV9 (Slovakia)
-https://dash4.antik.sk/live/test_tv9/playlist.m3u8
 
 #EXTINF:-1 tvg-id="TurboTV.sk@SD" tvg-logo="https://i.imgur.com/HI7bCHq.png" group-title="斯洛伐克",Turbo TV (1080p)
 https://dash3.antik.sk/live/turbo_tv_avc_25p/playlist.m3u8
