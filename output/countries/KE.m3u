@@ -1,9 +1,12 @@
 #EXTM3U
 #PLAYLIST: 肯尼亚 (KE) IPTV 直播源
-#生成时间: 2026-12-22 20:12:53
-#频道数: 11
+#生成时间: 2026-12-23 08:19:39
+#频道数: 13
 
 # ===== 肯尼亚 (KE) =====
+
+#EXTINF:-1 tvg-id="BTLTV.ke@SD" tvg-logo="https://i.imgur.com/4r09woD.jpg" group-title="肯尼亚",BTL TV (Kenya) (720p) [Not 24/7]
+https://goliveafrica.media:9998/live/638da5440743c/index.m3u8
 
 #EXTINF:-1 tvg-id="CMTvKenya.ke@SD" tvg-logo="https://i.imgur.com/ewHBokK.jpg" group-title="肯尼亚",CMTv Kenya (576p) [Not 24/7]
 https://goliveafrica.media:9998/live/64ede813cfe1a/index.m3u8
@@ -37,4 +40,7 @@ https://www.youtube.com/c/NTVKenyaOnline/live
 
 #EXTINF:-1 tvg-id="NiceTVKenya.ke@SD" tvg-logo="https://i.imgur.com/UawxLTW.jpg" group-title="肯尼亚",Nice TV Kenya (720p) [Not 24/7]
 https://goliveafrica.media:9998/live/64ada04aa7678/index.m3u8
+
+#EXTINF:-1 tvg-id="UTV.ke@SD" tvg-logo="https://i.imgur.com/yN4e2up.png" group-title="肯尼亚",UTV (Kenya) (240p) [Not 24/7]
+https://goliveafrica.media:9998/live/62580d78ac508/index.m3u8
 

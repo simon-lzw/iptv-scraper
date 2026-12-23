@@ -1,7 +1,7 @@
 #EXTM3U
 #PLAYLIST: 澳大利亚 (AU) IPTV 直播源
-#生成时间: 2026-12-22 20:12:53
-#频道数: 45
+#生成时间: 2026-12-23 08:19:39
+#频道数: 50
 
 # ===== 澳大利亚 (AU) =====
 
@@ -50,14 +50,14 @@ https://c.mjh.nz/abc-me.m3u8
 #EXTINF:-1 tvg-id="ABCNews.au" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/d/df/ABC_News_Channel.svg/500px-ABC_News_Channel.svg.png" group-title="澳大利亚",ABC News
 https://c.mjh.nz/abc-news.m3u8
 
-#EXTINF:-1 tvg-id="ABCNews.in@SD" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/ABC_News.png" group-title="澳大利亚",ABC News (1080p)
-https://stream.ottlive.co.in/abcnews/index.m3u8
-
-#EXTINF:-1 tvg-id="ABCNews.au@Sydney" tvg-logo="https://i.imgur.com/BrW7gk8.png" group-title="澳大利亚",ABC News (720p)
-https://abc-news-dmd-streams-1.akamaized.net/out/v1/701126012d044971b3fa89406a440133/index.m3u8
-
 #EXTINF:-1 tvg-id="ABCNews.au" tvg-logo="https://i.imgur.com/BrW7gk8.png" group-title="澳大利亚",ABC News (AU)
 https://www.youtube.com/@abcnewsaustralia/live
+
+#EXTINF:-1 tvg-id="ABCNews.au@Sydney" tvg-logo="https://i.imgur.com/BrW7gk8.png" group-title="澳大利亚",ABC News (Australia) (720p)
+https://abc-news-dmd-streams-1.akamaized.net/out/v1/701126012d044971b3fa89406a440133/index.m3u8
+
+#EXTINF:-1 tvg-id="ABCNews.in@SD" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/ABC_News.png" group-title="澳大利亚",ABC News (India) (1080p)
+https://stream.ottlive.co.in/abcnews/index.m3u8
 
 #EXTINF:-1 tvg-id="ABCNewsAlbania.al" tvg-logo="https://i.imgur.com/aObcudw.png" group-title="澳大利亚",ABC News Albania
 https://www.twitch.tv/abcnewsal
@@ -66,13 +66,13 @@ https://www.twitch.tv/abcnewsal
 https://jmp2.uk/plu-6508be683a0d700008c534e4.m3u8
 
 #EXTINF:-1 tvg-id="AlkassNine.qa@SD" tvg-logo="https://i.imgur.com/HZmyKrS.png" group-title="澳大利亚",Alkass Nine (1080p)
-http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_9/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_9/index.m3u8
 
 #EXTINF:-1 tvg-id="AlkassSeven.qa@SD" tvg-logo="https://i.imgur.com/3eyHP3S.png" group-title="澳大利亚",Alkass Seven (1080p)
-http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_7/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_7/index.m3u8
 
 #EXTINF:-1 tvg-id="AlkassTen.qa@SD" tvg-logo="https://i.imgur.com/zbWYks3.png" group-title="澳大利亚",Alkass Ten (1080p)
-http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_10/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_10/index.m3u8
 
 #EXTINF:-1 tvg-id="AngelTV.in@Australia" tvg-logo="https://i.imgur.com/qKLEGU7.png" group-title="澳大利亚",Angel TV Australia (720p)
 https://janya-digimix.akamaized.net/vglive-sk-310787/australia/ngrp:angelaustralia_all/playlist.m3u8
@@ -88,6 +88,18 @@ https://live.ctbperth.net.au/hls/0/stream.m3u8
 
 #EXTINF:-1 tvg-id="CTBPerthMoviesChannel.au@SD" tvg-logo="https://i.imgur.com/VB8gtCy.jpeg" group-title="澳大利亚",CTB Perth Movies Channel (720p)
 https://movies.ctbperth.net.au/hls/stream.m3u8
+
+#EXTINF:-1 tvg-id="Channel9.au@Sydney" tvg-logo="https://www.nineforbrands.com.au/wp-content/uploads/2025/06/9_BLUE.png" group-title="澳大利亚",Channel 9 (Australia) (720p) [Geo-blocked]
+https://9now-livestreams-fhd-t.akamaized.net/u/prod/simulcast/syd/ch9/hls/r1/index.m3u8
+
+#EXTINF:-1 tvg-id="Channel9.au@Adelaide" tvg-logo="https://www.nineforbrands.com.au/wp-content/uploads/2025/06/9_BLUE.png" group-title="澳大利亚",Channel 9 (Australia) Adelaide (720p) [Geo-blocked]
+https://9now-livestreams-fhd-t.akamaized.net/u/prod/simulcast/adl/ch9/hls/r1/index.m3u8
+
+#EXTINF:-1 tvg-id="Channel9.au@Brisbane" tvg-logo="https://www.nineforbrands.com.au/wp-content/uploads/2025/06/9_BLUE.png" group-title="澳大利亚",Channel 9 (Australia) Brisbane (720p) [Geo-blocked]
+https://9now-livestreams-fhd-t.akamaized.net/u/prod/simulcast/bne/ch9/hls/r1/index.m3u8
+
+#EXTINF:-1 tvg-id="Channel9.au@Perth" tvg-logo="https://www.nineforbrands.com.au/wp-content/uploads/2025/06/9_BLUE.png" group-title="澳大利亚",Channel 9 (Australia) Perth (720p) [Geo-blocked]
+https://9now-livestreams-fhd-t.akamaized.net/u/prod/simulcast/per/ch9/hls/r1/index.m3u8
 
 #EXTINF:-1 tvg-id="HopeChannelAustralia.au@SD" tvg-logo="https://i.imgur.com/8Zs7rDm.png" group-title="澳大利亚",Hope Channel Australia (1080p)
 https://videodelivery.net/9fb3596948ddf463fde0ec4b85625b24/manifest/video.m3u8
@@ -139,4 +151,7 @@ https://tvsnhlslivetest.akamaized.net/hls/live/2034711/EXPO-MSL4/master.m3u8
 
 #EXTINF:-1 tvg-id="ThePetCollective.us@Australia" tvg-logo="https://i.imgur.com/yH7n2dF.png" group-title="澳大利亚",The Pet Collective Australia (720p)
 https://the-pet-collective-international-au.samsung.wurl.tv/playlist.m3u8
+
+#EXTINF:-1 tvg-id="WeatherSpy.au@SD" tvg-logo="https://i.imgur.com/GTxN2nH.png" group-title="澳大利亚",WeatherSpy (Australia) (720p)
+https://jukin-weatherspy-2-au.samsung.wurl.tv/playlist.m3u8
 

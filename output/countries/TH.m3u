@@ -1,7 +1,7 @@
 #EXTM3U
 #PLAYLIST: 泰国 (TH) IPTV 直播源
-#生成时间: 2026-12-22 20:12:53
-#频道数: 32
+#生成时间: 2026-12-23 08:19:39
+#频道数: 33
 
 # ===== 泰国 (TH) =====
 
@@ -58,6 +58,9 @@ https://cdn-live.dltv.ac.th/dltv08.m3u8
 
 #EXTINF:-1 tvg-id="DLTV9.th@SD" tvg-logo="https://i.imgur.com/yPeSAry.png" group-title="泰国",DLTV 9 (1080p)
 https://cdn-live.dltv.ac.th/dltv09.m3u8
+
+#EXTINF:-1 tvg-id="ETV.th@SD" tvg-logo="https://i.imgur.com/HTnQGcs.png" group-title="泰国",ETV (Thailand) (1080p)
+http://150.95.66.20:1935/live/livestream/playlist.m3u8
 
 #EXTINF:-1 tvg-id="LaoThaiTV.us@SD" tvg-logo="https://i.imgur.com/q6cQzbv.png" group-title="泰国",Lao-Thai TV (720p)
 https://livefta.malimarcdn.com/ftaedge00/laothaius.sdp/playlist.m3u8

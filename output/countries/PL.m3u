@@ -1,7 +1,7 @@
 #EXTM3U
 #PLAYLIST: 波兰 (PL) IPTV 直播源
-#生成时间: 2026-12-22 20:12:53
-#频道数: 176
+#生成时间: 2026-12-23 08:19:39
+#频道数: 179
 
 # ===== 波兰 (PL) =====
 
@@ -15,7 +15,7 @@ https://stream.4fun.tv:8889/hls/4fk.m3u8
 https://stream.4fun.tv:8888/sd/4fun_sd_high.m3u8
 
 #EXTINF:-1 tvg-id="AMCEurope.uk@Poland" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/AMC_logo_2019.svg/960px-AMC_logo_2019.svg.png" group-title="波兰",AMC Europe Poland (720p)
-http://edge01.cdn.omxx.net/live/pl/pl/unit/amc_hd/index.m3u8
+http://edge02.cdn.omxx.net/live/pl/pl/unit/amc_hd/index.m3u8
 
 #EXTINF:-1 tvg-id="AXNBlack.pl" tvg-logo="https://i.imgur.com/Nqvx6nz.png" group-title="波兰",AXN Black (Poland) (576i)
 http://92.114.85.87:8014/play/a00h/index.m3u8
@@ -61,6 +61,9 @@ https://d39g1vxj2ef6in.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae0
 
 #EXTINF:-1 tvg-id="CANALPlus360.pl" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/Canal360_1920x1080.png/960px-Canal360_1920x1080.png" group-title="波兰",CANAL+ 360 (576i)
 http://92.114.85.87:8019/play/a003/index.m3u8
+
+#EXTINF:-1 tvg-id="CBeebies.pl@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/1/16/CBeebies.svg/960px-CBeebies.svg.png" group-title="波兰",CBeebies (Poland) (360p)
+https://gist.githubusercontent.com/xykt-fix/e01ce187bbad74d0a0c5a86e0fc1b885/raw/eb00491161b819c2321733e929a27aeb2972b416/cbeeb-stream.m3u8
 
 #EXTINF:-1 tvg-id="CBeebies.pl" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/1/16/CBeebies.svg/960px-CBeebies.svg.png" group-title="波兰",CBeebies (Poland) (576p)
 http://92.114.85.87:8017/play/a004/index.m3u8
@@ -350,6 +353,9 @@ https://amg17560-fcb-amg17560c1-rakuten-uk-4891.playouts.now.amagi.tv/playlist/a
 #EXTINF:-1 tvg-id="TTT.tt" tvg-logo="https://i.imgur.com/rxf4x8J.jpg" group-title="波兰",TTT
 https://sktv-forwarders.7m.pl/get.php?x=TTT
 
+#EXTINF:-1 tvg-id="TTV.pl@SD" tvg-logo="https://i.imgur.com/MrWB4Gc.png" group-title="波兰",TTV (Poland) (720p)
+http://91.226.96.110:5555/TTV/index.m3u8
+
 #EXTINF:-1 tvg-id="TVASTA.pl" tvg-logo="https://i.imgur.com/5g7lq9N.png" group-title="波兰",TV ASTA (720p)
 https://5cce8c6f0e84c.streamlock.net/LiveCast/smil:PlayStream9.smil/playlist.m3u8
 
@@ -389,11 +395,14 @@ https://tvk.smnt.pl/memfs/cf3a66ef-133a-4579-86da-5995ab23ae2a.m3u8
 #EXTINF:-1 tvg-id="TVKStella.pl" tvg-logo="https://www.tvkstella.pl/img/poster.png" group-title="波兰",TVK Stella (576p)
 https://stream.tvkstella.pl/stella/stella.m3u8
 
-#EXTINF:-1 tvg-id="TVN24.pl@SD" tvg-logo="https://i.imgur.com/zATBgL6.png" group-title="波兰",TVN24 (720p)
-http://91.226.96.110:5555/tvn24/index.m3u8
+#EXTINF:-1 tvg-id="TVN.pl@SD" tvg-logo="https://i.imgur.com/PeUsth6.png" group-title="波兰",TVN (Poland) (720p)
+http://91.226.96.110:5555/tvn/index.m3u8
 
-#EXTINF:-1 tvg-id="TVN24.do@SD" tvg-logo="https://i.imgur.com/bu6bQMa.png" group-title="波兰",TVN24 (720p) [Not 24/7]
+#EXTINF:-1 tvg-id="TVN24.do@SD" tvg-logo="https://i.imgur.com/bu6bQMa.png" group-title="波兰",TVN24 (Dominican Republic) (720p) [Not 24/7]
 https://edge.essastream.com/vozzmedia/index.m3u8
+
+#EXTINF:-1 tvg-id="TVN24.pl@SD" tvg-logo="https://i.imgur.com/zATBgL6.png" group-title="波兰",TVN24 (Poland) (720p)
+http://91.226.96.110:5555/tvn24/index.m3u8
 
 #EXTINF:-1 tvg-id="TVPABC.pl" tvg-logo="https://i.imgur.com/wP2mpfM.png" group-title="波兰",TVP ABC (576i)
 http://92.114.85.87:8002/play/a00b/index.m3u8
