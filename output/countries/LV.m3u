@@ -1,7 +1,7 @@
 #EXTM3U
 #PLAYLIST: 拉脱维亚 (LV) IPTV 直播源
-#生成时间: 2026-12-24 08:18:13
-#频道数: 6
+#生成时间: 2026-12-24 19:47:02
+#频道数: 7
 
 # ===== 拉脱维亚 (LV) =====
 
@@ -13,6 +13,9 @@ https://ltvlive3167.bstrm.net/ltvlive/_definst_/ltvlive_ltv07_ltv7_g_eb0_43187_d
 
 #EXTINF:-1 tvg-id="ReTV.lv" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/ReTV_Zals.svg/500px-ReTV_Zals.svg.png" group-title="拉脱维亚",ReTV
 https://retv2132.bstrm.net/slive/_definst_/retv_retv_channel_5k7_42787_default_891_hls.smil/playlist.m3u8
+
+#EXTINF:-1 tvg-id="TVJurmala.lv@SD" tvg-logo="https://i.imgur.com/tQHkHD0.png" group-title="拉脱维亚",TV Jurmala (1080p) [Geo-blocked]
+http://air.star.lv/TV_Jurmala_multistream/index.m3u8
 
 #EXTINF:-1 tvg-id="TVJurmala.lv" tvg-logo="https://i.imgur.com/tQHkHD0.png" group-title="拉脱维亚",TV Jūrmala
 https://air.star.lv/TV_Jurmala_multistream/index.m3u8

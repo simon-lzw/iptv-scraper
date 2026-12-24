@@ -1,7 +1,7 @@
 #EXTM3U
 #PLAYLIST: 墨西哥 (MX) IPTV 直播源
-#生成时间: 2026-12-24 08:18:13
-#频道数: 59
+#生成时间: 2026-12-24 19:47:02
+#频道数: 60
 
 # ===== 墨西哥 (MX) =====
 
@@ -85,6 +85,9 @@ http://72.1.184.5:8089/play/a05d/index.m3u8
 
 #EXTINF:-1 tvg-id="EstrellaTV.mx" tvg-logo="https://graph.facebook.com/EstrellaTV/picture?width=200&height=200" group-title="墨西哥",Estrella TV
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00567-estrellamedia-estrellatv-estrellamedia/playlist.m3u8
+
+#EXTINF:-1 tvg-id="FX.mx@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/FX_International_logo.svg/960px-FX_International_logo.svg.png" group-title="墨西哥",FX (Mexico) (1080p)
+http://edge02.cdn.omxx.net/live/en/us/unit/fxm/index.m3u8
 
 #EXTINF:-1 tvg-id="HipodromodelasAmericas.mx" tvg-logo="https://i.imgur.com/wc8MlGw.png" group-title="墨西哥",Hipodromo de las Americas
 http://wms30.tecnoxia.com/soelvi/abr_soelvi/playlist.m3u8

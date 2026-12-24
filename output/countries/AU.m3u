@@ -1,7 +1,7 @@
 #EXTM3U
 #PLAYLIST: 澳大利亚 (AU) IPTV 直播源
-#生成时间: 2026-12-24 08:18:13
-#频道数: 50
+#生成时间: 2026-12-24 19:47:02
+#频道数: 51
 
 # ===== 澳大利亚 (AU) =====
 
@@ -148,6 +148,9 @@ https://raw.githubusercontent.com/BellezaEmporium/IPTV_Exception/master/channels
 
 #EXTINF:-1 tvg-id="TVSN.au" tvg-logo="https://i.imgur.com/p3QCBOo.png" group-title="澳大利亚",TVSN
 https://tvsnhlslivetest.akamaized.net/hls/live/2034711/EXPO-MSL4/master.m3u8
+
+#EXTINF:-1 tvg-id="TeN.eg@SD" tvg-logo="https://i.imgur.com/gMnn6PD.png" group-title="澳大利亚",TeN (576p)
+http://edge02.cdn.omxx.net/live/ar/eg/xx/ten/index.m3u8
 
 #EXTINF:-1 tvg-id="ThePetCollective.us@Australia" tvg-logo="https://i.imgur.com/yH7n2dF.png" group-title="澳大利亚",The Pet Collective Australia (720p)
 https://the-pet-collective-international-au.samsung.wurl.tv/playlist.m3u8
