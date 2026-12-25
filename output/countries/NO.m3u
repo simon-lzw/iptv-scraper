@@ -1,9 +1,12 @@
 #EXTM3U
 #PLAYLIST: 挪威 (NO) IPTV 直播源
-#生成时间: 2026-12-24 19:47:02
-#频道数: 16
+#生成时间: 2026-12-25 08:34:47
+#频道数: 17
 
 # ===== 挪威 (NO) =====
+
+#EXTINF:-1 tvg-id="CartoonitoWesternEurope.uk@Norway" tvg-logo="https://i.imgur.com/9MrzLb1.png" group-title="挪威",Cartoonito Western Europe Norway (720p)
+http://edge02.cdn.omxx.net/live/no/no/unit/cartoonito_hd/index.m3u8
 
 #EXTINF:-1 tvg-id="DVBTV.mm@SD" tvg-logo="https://i.imgur.com/VdezHOv.png" group-title="挪威",DVB TV (720p) [Geo-blocked]
 https://live-stream.dvb.no/hls/stream_src/index.m3u8
