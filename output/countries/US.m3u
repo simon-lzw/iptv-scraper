@@ -1,7 +1,7 @@
 #EXTM3U
 #PLAYLIST: 美国 (US) IPTV 直播源
-#生成时间: 2026-12-26 08:09:31
-#频道数: 1838
+#生成时间: 2026-12-26 18:38:32
+#频道数: 1839
 
 # ===== 美国 (US) =====
 
@@ -1676,6 +1676,9 @@ http://102.129.186.182:81/discovery/index.m3u8
 #EXTINF:-1 tvg-id="DiscoveryChannel.no@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/2019_Discovery_logo.svg/960px-2019_Discovery_logo.svg.png" group-title="美国",Discovery Channel (Norway) (1080p)
 http://edge02.cdn.omxx.net/live/no/no/discovery/discovery_channel_hd/index.m3u8
 
+#EXTINF:-1 tvg-id="DiscoveryChannel.ro@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/2019_Discovery_logo.svg/960px-2019_Discovery_logo.svg.png" group-title="美国",Discovery Channel (Romania) (576i)
+https://rundle.tv/proxy5.php?src=https://cdn.sharkan.shop/disco/usergenrxljmx9sgd09u.m3u8
+
 #EXTINF:-1 tvg-id="DiscoveryChannel.us@East" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/2019_Discovery_logo.svg/960px-2019_Discovery_logo.svg.png" group-title="美国",Discovery Channel (United States) (1080p)
 http://23.237.104.27:8080/USA_DISCOVERY/index.m3u8
 
@@ -2207,7 +2210,7 @@ https://na.linear.zype.com/f2f02a72-71d0-45f3-829f-4ae51f721102/86ef0177-697d-41
 #EXTINF:-1 tvg-id="FreeStuff.us@SD" tvg-logo="https://31u.duckdns.org/logo" group-title="美国",Free Stuff (576p) [Not 24/7]
 https://31u.duckdns.org/hls/stream.m3u8
 
-#EXTINF:-1 tvg-id="Freeform.us@West" tvg-logo="https://i.ibb.co/qYtLJt8Q/IMG-2280.png" group-title="美国",Freeform West (480p)
+#EXTINF:-1 tvg-id="Freeform.us@West" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/Freeform_2022_pink.svg/1920px-Freeform_2022_pink.svg.png" group-title="美国",Freeform West (480p)
 http://edge02.cdn.omxx.net/live/en/us/unit/freeform/index.m3u8
 
 #EXTINF:-1 tvg-id="FrightFlix.us@SD" tvg-logo="https://i.imgur.com/rgNQYAl.png" group-title="美国",FrightFlix (720p)
@@ -5120,7 +5123,7 @@ https://jmp2.uk/plu-5d0c16d686454ead733d08f8.m3u8
 #EXTINF:-1 tvg-id="ToughJobs.us@SD" tvg-logo="https://images.pluto.tv/channels/65c69bf23ef47d0008583967/colorLogoPNG.png" group-title="美国",Tough Jobs
 https://jmp2.uk/plu-65c69bf23ef47d0008583967.m3u8
 
-#EXTINF:-1 tvg-id="TravelChannel.us@East" tvg-logo="https://i.imgur.com/RmHGeP1.png" group-title="美国",Travel Channel (United States) (1080p)
+#EXTINF:-1 tvg-id="TravelChannel.us@East" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/2018_Travel_Channel_logo.svg/1920px-2018_Travel_Channel_logo.svg.png" group-title="美国",Travel Channel (United States) (1080p)
 http://edge02.cdn.omxx.net/live/en/us/unit/travel_channel/index.m3u8
 
 #EXTINF:-1 tvg-id="TribecaChannel.us@SD" tvg-logo="https://i.imgur.com/JCpFAll.png" group-title="美国",Tribeca Channel (1080p) [Geo-blocked]
