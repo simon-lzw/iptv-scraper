@@ -3487,17 +3487,6 @@
     "is_active": true
   },
   {
-    "name": "Al-Zahra TV Turkic (720p)",
-    "url": "https://live.al-zahratv.com/live/playlist.m3u8",
-    "group": "Religious",
-    "country_code": "ZZ",
-    "country_name_zh": "ZZ",
-    "ip_version": "domain",
-    "score": 0.0,
-    "source": "iptv-org all streams",
-    "is_active": true
-  },
-  {
     "name": "Ala-Too 24 (480p) [Not 24/7]",
     "url": "https://st2.mediabay.tv/KG_KTRK-Ala-too/playlist.m3u8",
     "group": "News",
@@ -9770,7 +9759,7 @@
   {
     "name": "Canal Once (1080p)",
     "url": "https://vivo.canaloncelive.tv/securepkgr3/oncemexico/playlist.m3u8",
-    "group": "Undefined",
+    "group": "Culture;Education",
     "country_code": "ZZ",
     "country_name_zh": "ZZ",
     "ip_version": "domain",
@@ -11858,12 +11847,12 @@
     "is_active": true
   },
   {
-    "name": "Combate (720p)",
-    "url": "http://143.14.134.107/167/index.m3u8",
+    "name": "Combate (1080p)",
+    "url": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=960",
     "group": "Sports",
     "country_code": "ZZ",
     "country_name_zh": "ZZ",
-    "ip_version": "ipv4",
+    "ip_version": "domain",
     "score": 0.0,
     "source": "iptv-org all streams",
     "is_active": true
@@ -19998,17 +19987,6 @@
     "is_active": true
   },
   {
-    "name": "IMAMHUSSEINTV1 (1080p)",
-    "url": "http://fa.imamhossaintv.com/live/ih1.m3u8",
-    "group": "Religious",
-    "country_code": "ZZ",
-    "country_name_zh": "ZZ",
-    "ip_version": "domain",
-    "score": 0.0,
-    "source": "iptv-org all streams",
-    "is_active": true
-  },
-  {
     "name": "INC Radio (1080p)",
     "url": "https://stream-243529.castr.net/6842a712b68c56f675d988f1/live_b60a96e056fc11f084c05f5d0649296b/rewind-1800.m3u8",
     "group": "Religious",
@@ -20320,28 +20298,6 @@
     "name": "Imai TV (576i)",
     "url": "https://jalworldiptv.vercel.app/iptv/imaitv/playlist.m3u8",
     "group": "Culture",
-    "country_code": "ZZ",
-    "country_name_zh": "ZZ",
-    "ip_version": "domain",
-    "score": 0.0,
-    "source": "iptv-org all streams",
-    "is_active": true
-  },
-  {
-    "name": "Imam Hussein TV 2 (1080p)",
-    "url": "http://ar.imamhossaintv.com/live/ih2.m3u8",
-    "group": "Religious",
-    "country_code": "ZZ",
-    "country_name_zh": "ZZ",
-    "ip_version": "domain",
-    "score": 0.0,
-    "source": "iptv-org all streams",
-    "is_active": true
-  },
-  {
-    "name": "Imam Hussein TV 4 (1080p)",
-    "url": "http://ur.imamhossaintv.com/live/ih4.m3u8",
-    "group": "Religious",
     "country_code": "ZZ",
     "country_name_zh": "ZZ",
     "ip_version": "domain",
@@ -46004,7 +45960,7 @@
   {
     "name": "Teleritmo (720p) [Not 24/7]",
     "url": "https://mdstrm.com/live-stream-playlist/57b4dc126338448314449d0c.m3u8",
-    "group": "Undefined",
+    "group": "Music",
     "country_code": "ZZ",
     "country_name_zh": "ZZ",
     "ip_version": "domain",
@@ -53790,6 +53746,17 @@
     "is_active": true
   },
   {
+    "name": "朝天综合",
+    "url": "https://m3u8.channel.dzsm.com/nmip-media/channellive/channel104601/playlist.m3u8",
+    "group": "地方频道",
+    "country_code": "ZZ",
+    "country_name_zh": "ZZ",
+    "ip_version": "domain",
+    "score": 0.0,
+    "source": "zhi35 aggregated",
+    "is_active": true
+  },
+  {
     "name": "朝阳新闻综合",
     "url": "http://120.76.248.139/live/bfgd/4200000282.m3u8",
     "group": "☘️辽宁频道",
@@ -53952,6 +53919,17 @@
     "ip_version": "domain",
     "score": 0.0,
     "source": "Guovin/iptv-api (combined)",
+    "is_active": true
+  },
+  {
+    "name": "武进新闻",
+    "url": "https://live.wjyanghu.com/live/CH1.m3u8",
+    "group": "地方频道",
+    "country_code": "ZZ",
+    "country_name_zh": "ZZ",
+    "ip_version": "domain",
+    "score": 0.0,
+    "source": "zhi35 aggregated",
     "is_active": true
   },
   {
@@ -60170,12 +60148,12 @@
     "is_active": true
   },
   {
-    "name": "CBC Television CBOT-DT (720p) [Geo-blocked]",
-    "url": "https://cbcrclinear-tor.akamaized.net/hls/live/2042762/CBCRCLINEAR_TOR_8/master5.m3u8",
+    "name": "CBC Television CBOT-DT",
+    "url": "http://204.15.194.229:5004/auto/v5.1",
     "group": "General",
     "country_code": "CA",
     "country_name_zh": "加拿大",
-    "ip_version": "domain",
+    "ip_version": "ipv4",
     "score": 0.0,
     "source": "iptv-org all streams",
     "is_active": true
@@ -63668,6 +63646,17 @@
     "is_active": true
   },
   {
+    "name": "CCTV4K",
+    "url": "http://vip1.xinketongxun.fun:8082/tsfile/live/1026_1.m3u8",
+    "group": "央视频道",
+    "country_code": "CN",
+    "country_name_zh": "中国",
+    "ip_version": "domain",
+    "score": 0.0,
+    "source": "vbskycn/iptv (ipv4)",
+    "is_active": true
+  },
+  {
     "name": "CCTV4K超高清",
     "url": "rtp://239.3.1.245:2000",
     "group": "央视",
@@ -64526,6 +64515,17 @@
     "is_active": true
   },
   {
+    "name": "中华特产",
+    "url": "http://120.76.248.139/live/bfgd/4200000158.m3u8",
+    "group": "地方频道",
+    "country_code": "CN",
+    "country_name_zh": "中国",
+    "ip_version": "ipv4",
+    "score": 0.0,
+    "source": "vbskycn/iptv (ipv4)",
+    "is_active": true
+  },
+  {
     "name": "中国交通",
     "url": "rtp://239.3.1.188:8001",
     "group": "数字",
@@ -64889,17 +64889,6 @@
     "is_active": true
   },
   {
-    "name": "兵团五师双河影",
-    "url": "https://liveout.btzx.com.cn/62ds9e/6o77s4.m3u8?zxinjd",
-    "group": "纪录频道",
-    "country_code": "CN",
-    "country_name_zh": "中国",
-    "ip_version": "domain",
-    "score": 0.0,
-    "source": "vbskycn/iptv (ipv4)",
-    "is_active": true
-  },
-  {
     "name": "兵团五师双河新闻综合",
     "url": "http://liveout.btzx.com.cn/62ds9e/4nxdih.m3u8?fbl=",
     "group": "地方频道",
@@ -65073,6 +65062,17 @@
     "ip_version": "ipv4",
     "score": 0.0,
     "source": "YueChan/Live",
+    "is_active": true
+  },
+  {
+    "name": "农林卫视",
+    "url": "http://120.76.248.139/live/bfgd/4200000122.m3u8",
+    "group": "卫视频道",
+    "country_code": "CN",
+    "country_name_zh": "中国",
+    "ip_version": "ipv4",
+    "score": 0.0,
+    "source": "vbskycn/iptv (ipv4)",
     "is_active": true
   },
   {
@@ -65610,6 +65610,17 @@
     "country_code": "CN",
     "country_name_zh": "中国",
     "ip_version": "domain",
+    "score": 0.0,
+    "source": "vbskycn/iptv (ipv4)",
+    "is_active": true
+  },
+  {
+    "name": "奎屯汉语",
+    "url": "http://218.84.12.186:8001/hls/main/playlist.m3u8?zxinjd",
+    "group": "纪录频道",
+    "country_code": "CN",
+    "country_name_zh": "中国",
+    "ip_version": "ipv4",
     "score": 0.0,
     "source": "vbskycn/iptv (ipv4)",
     "is_active": true
@@ -66484,6 +66495,17 @@
     "is_active": true
   },
   {
+    "name": "新视觉",
+    "url": "http://120.76.248.139/live/bfgd/4200000249.m3u8",
+    "group": "数字频道",
+    "country_code": "CN",
+    "country_name_zh": "中国",
+    "ip_version": "ipv4",
+    "score": 0.0,
+    "source": "vbskycn/iptv (ipv4)",
+    "is_active": true
+  },
+  {
     "name": "新野综合",
     "url": "http://tvpull.dxhmt.cn:9081/tv/11329-1.m3u8?zhend",
     "group": "☘️河南频道",
@@ -66547,17 +66569,6 @@
     "ip_version": "ipv4",
     "score": 0.0,
     "source": "YueChan/Live",
-    "is_active": true
-  },
-  {
-    "name": "朝天综合",
-    "url": "https://m3u8.channel.dzsm.com/nmip-media/channellive/channel104601/playlist.m3u8",
-    "group": "地方频道",
-    "country_code": "CN",
-    "country_name_zh": "中国",
-    "ip_version": "domain",
-    "score": 0.0,
-    "source": "vbskycn/iptv (ipv4)",
     "is_active": true
   },
   {
@@ -66690,17 +66701,6 @@
     "ip_version": "domain",
     "score": 0.0,
     "source": "Guovin/iptv-api (combined)",
-    "is_active": true
-  },
-  {
-    "name": "武进新闻",
-    "url": "https://live.wjyanghu.com/live/CH1.m3u8",
-    "group": "地方频道",
-    "country_code": "CN",
-    "country_name_zh": "中国",
-    "ip_version": "domain",
-    "score": 0.0,
-    "source": "vbskycn/iptv (ipv4)",
     "is_active": true
   },
   {
@@ -68163,7 +68163,7 @@
     "country_name_zh": "中国",
     "ip_version": "domain",
     "score": 0.0,
-    "source": "vbskycn/iptv (ipv4)",
+    "source": "zhi35 aggregated",
     "is_active": true
   },
   {
@@ -68673,6 +68673,17 @@
     "is_active": true
   },
   {
+    "name": "辽宁公共",
+    "url": "http://120.76.248.139/live/bfgd/4200000481.m3u8",
+    "group": "地方频道",
+    "country_code": "CN",
+    "country_name_zh": "中国",
+    "ip_version": "ipv4",
+    "score": 0.0,
+    "source": "vbskycn/iptv (ipv4)",
+    "is_active": true
+  },
+  {
     "name": "辽宁北方",
     "url": "https://stream1.freetv.fun/liao-zhu-bei-fang-3.m3u8",
     "group": "☘️辽宁频道",
@@ -68948,6 +68959,17 @@
     "is_active": true
   },
   {
+    "name": "重庆汽摩",
+    "url": "http://120.76.248.139/live/bfgd/4200000168.m3u8",
+    "group": "地方频道",
+    "country_code": "CN",
+    "country_name_zh": "中国",
+    "ip_version": "ipv4",
+    "score": 0.0,
+    "source": "vbskycn/iptv (ipv4)",
+    "is_active": true
+  },
+  {
     "name": "重温经典",
     "url": "rtp://239.3.1.25:8001",
     "group": "数字",
@@ -69218,17 +69240,6 @@
     "country_code": "CN",
     "country_name_zh": "中国",
     "ip_version": "domain",
-    "score": 0.0,
-    "source": "vbskycn/iptv (ipv4)",
-    "is_active": true
-  },
-  {
-    "name": "音乐欣赏",
-    "url": "http://61.221.215.25:8800/hls/49/index.m3u8",
-    "group": "音乐频道",
-    "country_code": "CN",
-    "country_name_zh": "中国",
-    "ip_version": "ipv4",
     "score": 0.0,
     "source": "vbskycn/iptv (ipv4)",
     "is_active": true
@@ -88946,6 +88957,28 @@
     "is_active": true
   },
   {
+    "name": "Animal Planet (India) (576p)",
+    "url": "http://45.251.32.131:8096/ANIMAL_PLANET/index.m3u8",
+    "group": "Documentary",
+    "country_code": "IN",
+    "country_name_zh": "印度",
+    "ip_version": "ipv4",
+    "score": 0.0,
+    "source": "iptv-org all streams",
+    "is_active": true
+  },
+  {
+    "name": "Animal Planet (India) HD (1080p)",
+    "url": "http://45.251.32.131:8096/ANIMAL_PLANET_HD/index.m3u8",
+    "group": "Documentary",
+    "country_code": "IN",
+    "country_name_zh": "印度",
+    "ip_version": "ipv4",
+    "score": 0.0,
+    "source": "iptv-org all streams",
+    "is_active": true
+  },
+  {
     "name": "Animax Asia India (1080p) [Geo-blocked]",
     "url": "https://amg02159-kcglobal-amg02159c1-samsung-in-521.playouts.now.amagi.tv/playlist/amg02159-kcglobal-animax-samsungin/playlist.m3u8",
     "group": "Animation",
@@ -97440,7 +97473,7 @@
   {
     "name": "Rai Italia North Americas (1080p)",
     "url": "http://138.59.177.78:9999/play/a0gf/index.m3u8",
-    "group": "Undefined",
+    "group": "General",
     "country_code": "IT",
     "country_name_zh": "意大利",
     "ip_version": "ipv4",
@@ -125125,6 +125158,17 @@
     "is_active": true
   },
   {
+    "name": "Discovery Kids (576p)",
+    "url": "http://45.251.32.131:8096/DISCOVERY_KIDS/index.m3u8",
+    "group": "Kids",
+    "country_code": "US",
+    "country_name_zh": "美国",
+    "ip_version": "ipv4",
+    "score": 0.0,
+    "source": "iptv-org all streams",
+    "is_active": true
+  },
+  {
     "name": "Discovery Kids Latin America (1080p)",
     "url": "http://181.224.200.5:2277/play/a00o/index.m3u8",
     "group": "Kids",
@@ -125169,7 +125213,18 @@
     "is_active": true
   },
   {
-    "name": "Discovery Science (1080p)",
+    "name": "Discovery Science (India) (576p)",
+    "url": "http://45.251.32.131:8096/DISCOVERY_SCIENCE/index.m3u8",
+    "group": "Science",
+    "country_code": "US",
+    "country_name_zh": "美国",
+    "ip_version": "ipv4",
+    "score": 0.0,
+    "source": "iptv-org all streams",
+    "is_active": true
+  },
+  {
+    "name": "Discovery Science (United States) (1080p)",
     "url": "http://23.237.104.106:8080/USA_SCIENCE/index.m3u8",
     "group": "Science",
     "country_code": "US",
@@ -125194,6 +125249,17 @@
     "name": "Discovery Theater Latin America (1080p)",
     "url": "http://181.224.200.5:2277/play/a0bj/index.m3u8",
     "group": "Undefined",
+    "country_code": "US",
+    "country_name_zh": "美国",
+    "ip_version": "ipv4",
+    "score": 0.0,
+    "source": "iptv-org all streams",
+    "is_active": true
+  },
+  {
+    "name": "Discovery Turbo (India) (576p)",
+    "url": "http://45.251.32.131:8096/DISCOVERY_TURBO/index.m3u8",
+    "group": "Auto",
     "country_code": "US",
     "country_name_zh": "美国",
     "ip_version": "ipv4",
@@ -128227,17 +128293,6 @@
     "is_active": true
   },
   {
-    "name": "Imam Hussein TV 3 (1080p)",
-    "url": "http://en.imamhossaintv.com/live/ih3.m3u8",
-    "group": "Religious",
-    "country_code": "US",
-    "country_name_zh": "美国",
-    "ip_version": "domain",
-    "score": 0.0,
-    "source": "iptv-org United States",
-    "is_active": true
-  },
-  {
     "name": "Iman TV (480p)",
     "url": "https://live.relentlessinnovations.net:1936/imantv/imantv/playlist.m3u8",
     "group": "Religious",
@@ -128339,6 +128394,28 @@
   {
     "name": "Investigation Discovery (Hungary)",
     "url": "http://88.212.7.14/live/id_hun/index.m3u8",
+    "group": "Documentary",
+    "country_code": "US",
+    "country_name_zh": "美国",
+    "ip_version": "ipv4",
+    "score": 0.0,
+    "source": "iptv-org all streams",
+    "is_active": true
+  },
+  {
+    "name": "Investigation Discovery (India) (576p)",
+    "url": "http://45.251.32.131:8096/INVESTIGATION_DISCOVERY/index.m3u8",
+    "group": "Documentary",
+    "country_code": "US",
+    "country_name_zh": "美国",
+    "ip_version": "ipv4",
+    "score": 0.0,
+    "source": "iptv-org all streams",
+    "is_active": true
+  },
+  {
+    "name": "Investigation Discovery (India) HD (1080p)",
+    "url": "http://45.251.32.131:8096/INVESTIGATION_DISCOVERY_HD/index.m3u8",
     "group": "Documentary",
     "country_code": "US",
     "country_name_zh": "美国",
@@ -138347,7 +138424,7 @@
     "is_active": true
   },
   {
-    "name": "World Channel KOCE-TV",
+    "name": "World Channel KOCE-TV (720p)",
     "url": "https://world.lls.pbs.org/index_720p.m3u8",
     "group": "Education",
     "country_code": "US",
@@ -139637,6 +139714,17 @@
     "name": "ETV+ (720p)",
     "url": "https://sb.err.ee/live/etvpluss.m3u8",
     "group": "Entertainment",
+    "country_code": "ZA",
+    "country_name_zh": "南非",
+    "ip_version": "domain",
+    "score": 0.0,
+    "source": "iptv-org all streams",
+    "is_active": true
+  },
+  {
+    "name": "JustGospel TV (720p)",
+    "url": "https://tv.justgospelrtv.co.za/hls/stream.m3u8",
+    "group": "Religious",
     "country_code": "ZA",
     "country_name_zh": "南非",
     "ip_version": "domain",

@@ -1,7 +1,7 @@
 #EXTM3U
 #PLAYLIST: 南非 (ZA) IPTV 直播源
-#生成时间: 2026-12-28 09:21:14
-#频道数: 35
+#生成时间: 2026-12-28 23:39:24
+#频道数: 36
 
 # ===== 南非 (ZA) =====
 
@@ -73,6 +73,9 @@ https://d1qkhu31k9gfli.cloudfront.net/v1/a801314f85894ba289029d23aae579a7/airt16
 
 #EXTINF:-1 tvg-id="ETVPlus.ee@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/a/a2/ETV%2B_logo.png" group-title="南非",ETV+ (720p)
 https://sb.err.ee/live/etvpluss.m3u8
+
+#EXTINF:-1 tvg-id="JustGospelTV.za@SD" tvg-logo="https://tv.justgospelrtv.co.za/logo" group-title="南非",JustGospel TV (720p)
+https://tv.justgospelrtv.co.za/hls/stream.m3u8
 
 #EXTINF:-1 tvg-id="SABC1.za@SD" tvg-logo="https://i.imgur.com/G8OXWe4.png" group-title="南非",SABC 1 (720p) [Geo-blocked]
 https://sabconeta.cdn.mangomolo.com/sabc1/smil:sabc1.stream.smil/master.m3u8
