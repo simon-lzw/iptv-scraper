@@ -1,7 +1,7 @@
 #EXTM3U
 #PLAYLIST: 韩国 (KR) IPTV 直播源
-#生成时间: 2026-12-27 18:43:07
-#频道数: 109
+#生成时间: 2026-12-28 09:21:14
+#频道数: 105
 
 # ===== 韩国 (KR) =====
 
@@ -227,9 +227,6 @@ https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-iraq/e38c44b1b43474e1c39c
 #EXTINF:-1 tvg-id="MBCLoud.sa@SD" tvg-logo="https://i.imgur.com/mptwwLs.png" group-title="韩国",MBC Loud
 https://radio-loud-fm.mbc.net/radio-loud-fm_1.m3u8
 
-#EXTINF:-1 tvg-id="MBCMax.sa@SD" tvg-logo="https://i.imgur.com/A02CptP.png" group-title="韩国",MBC Max (1080p)
-http://edge02.cdn.omxx.net/live/ar/sa/mbc/mbc_max/index.m3u8
-
 #EXTINF:-1 tvg-id="MBCMood.sa@HD" tvg-logo="https://shahid.mbc.net/mediaObject/c2b6a882-458b-446e-b0fe-f97f7992149a?height=auto&width=144&croppingPoint=&version=1&type=png" group-title="韩国",MBC Mood (1080p)
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-mood/78367bf48ccdba501d0d014a10c21031/index.m3u8
 
@@ -243,16 +240,7 @@ https://www.youtube.com/c/mbctvlive/live
 https://cdn.pishow.tv/ott/live/1017/master.m3u8
 
 #EXTINF:-1 tvg-id="MBCPlusDrama.sa@SD" tvg-logo="https://i.imgur.com/lxWdjXG.png" group-title="韩国",MBC+ Drama (1080p)
-http://edge02.cdn.omxx.net/live/ar/sa/mbc/mbc_drama_plus/index.m3u8
-
-#EXTINF:-1 tvg-id="MBCPlusEtisalat.ae@SD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/6/62/Mbcpetis.png/revision/latest/scale-to-width-down/250?cb=20261111200648" group-title="韩国",MBC+ Etisalat (720p)
-http://edge02.cdn.omxx.net/live/ar/sa/mbc/mbc_elife/index.m3u8
-
-#EXTINF:-1 tvg-id="MBCPlusPower.ae@SD" tvg-logo="https://i.imgur.com/SWa6PX4.png" group-title="韩国",MBC+ Power (1080p)
-http://edge02.cdn.omxx.net/live/ar/sa/mbc/mbc_power/index.m3u8
-
-#EXTINF:-1 tvg-id="MBCPlusVariety.ae@SD" tvg-logo="https://i.imgur.com/SfA0YaR.png" group-title="韩国",MBC+ Variety (1080p)
-http://edge02.cdn.omxx.net/live/ar/sa/mbc/mbc_variety/index.m3u8
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-plus-drama/e37251ec2aac8f6c98f75cd0fa37cd28/index.m3u8
 
 #EXTINF:-1 tvg-id="MTN.kr@SD" tvg-logo="https://i.imgur.com/MS0lqoG.png" group-title="韩国",MTN (720p)
 http://183.110.27.87/mtnlive/720/playlist.m3u8

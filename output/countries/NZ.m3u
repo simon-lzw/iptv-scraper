@@ -1,15 +1,12 @@
 #EXTM3U
 #PLAYLIST: 新西兰 (NZ) IPTV 直播源
-#生成时间: 2026-12-27 18:43:07
-#频道数: 12
+#生成时间: 2026-12-28 09:21:14
+#频道数: 11
 
 # ===== 新西兰 (NZ) =====
 
-#EXTINF:-1 tvg-id="AlkassThree.qa@SD" tvg-logo="https://i.imgur.com/d57BdFh.png" group-title="新西兰",Alkass Three (1080p)
-http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_3/index.m3u8
-
-#EXTINF:-1 tvg-id="BBCThree.uk@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/BBC_Three_2022.svg/960px-BBC_Three_2022.svg.png" group-title="新西兰",BBC Three (720p) [Geo-blocked]
-https://vs-cmaf-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_three_hd/iptv_hd_abr_v1.mpd
+#EXTINF:-1 tvg-id="BBCThree.uk@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/BBC_Three_2022.svg/960px-BBC_Three_2022.svg.png" group-title="新西兰",BBC Three (1080p)
+http://85.237.89.70:9590/uk-s/BBC-Three-HD/index.m3u8
 
 #EXTINF:-1 tvg-id="HGTV.nz@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/HGTV_US_Logo_2015.svg/960px-HGTV_US_Logo_2015.svg.png" group-title="新西兰",HGTV (New Zealand) (1080p)
 https://mediapackage-sky-hgtv-source.fullscreen.nz/index.m3u8
