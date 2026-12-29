@@ -1,7 +1,7 @@
 #EXTM3U
 #PLAYLIST: 菲律宾 (PH) IPTV 直播源
-#生成时间: 2026-12-28 23:39:24
-#频道数: 14
+#生成时间: 2026-12-29 09:05:29
+#频道数: 16
 
 # ===== 菲律宾 (PH) =====
 
@@ -20,8 +20,8 @@ https://streamer.zapitv.com/PTV_CORDOBA/index.m3u8
 #EXTINF:-1 tvg-id="PTVGranada.es@SD" tvg-logo="https://i.imgur.com/eOcAakM.png" group-title="菲律宾",PTV Granada (720p)
 https://streamer.zapitv.com/PTV-granada/index.m3u8
 
-#EXTINF:-1 tvg-id="PTVHome.pk@SD" tvg-logo="https://i.imgur.com/O1Bavlz.png" group-title="菲律宾",PTV Home
-http://103.86.132.58:9981/stream/service/2c87c87feb544ce8d317aa60f5cafa62
+#EXTINF:-1 tvg-id="PTVHome.pk@SD" tvg-logo="https://i.imgur.com/O1Bavlz.png" group-title="菲律宾",PTV Home (720p)
+https://live.msnetworks.net/ptv-home/master.m3u8
 
 #EXTINF:-1 tvg-id="PTVLinares.es@SD" tvg-logo="https://i.imgur.com/IqChsLQ.png" group-title="菲律宾",PTV Linares (720p)
 https://streamer.zapitv.com/ptv-linarez/index.m3u8
@@ -29,8 +29,14 @@ https://streamer.zapitv.com/ptv-linarez/index.m3u8
 #EXTINF:-1 tvg-id="PTVMalaga.es@SD" tvg-logo="https://i.imgur.com/4eZYIX1.png" group-title="菲律宾",PTV Malaga (1080p)
 https://streamer.zapitv.com/PTV-malaga/index.m3u8
 
+#EXTINF:-1 tvg-id="PTVNews.pk@SD" tvg-logo="https://i.imgur.com/Fpn8VU7.png" group-title="菲律宾",PTV News (720p)
+https://live.msnetworks.net/ptv-news/master.m3u8
+
 #EXTINF:-1 tvg-id="PTVSevilla.es@SD" tvg-logo="https://i.imgur.com/EcinFGu.png" group-title="菲律宾",PTV Sevilla (1080p)
 https://streamer.zapitv.com/PTV_sevilla/index.m3u8
+
+#EXTINF:-1 tvg-id="PTVSports.pk@SD" tvg-logo="https://i.imgur.com/CPm6GHA.png" group-title="菲律宾",PTV Sports (720p)
+https://live.msnetworks.net/ptv-sports/master.m3u8
 
 #EXTINF:-1 tvg-id="TV5Cambodia.kh@SD" tvg-logo="https://i.imgur.com/iMZLyoX.png" group-title="菲律宾",TV5 Cambodia
 https://ip.pdtvhd.com/Khmer/streams/CTV5.m3u8
