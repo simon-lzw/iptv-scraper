@@ -1,7 +1,7 @@
 #EXTM3U
 #PLAYLIST: 巴西 (BR) IPTV 直播源
-#生成时间: 2026-12-29 21:03:28
-#频道数: 130
+#生成时间: 2026-12-30 08:59:19
+#频道数: 131
 
 # ===== 巴西 (BR) =====
 
@@ -274,6 +274,9 @@ http://187.102.210.46/universo/index.m3u8
 
 #EXTINF:-1 tvg-id="TCM10HD.br@SD" tvg-logo="https://i.imgur.com/aMuMVvB.png" group-title="巴西",TCM 10 HD (1080p)
 https://live.tcm10.com.br/tcm10hd/stream.m3u8
+
+#EXTINF:-1 tvg-id="TCMLatinAmerica.us@Brazil" tvg-logo="https://i.imgur.com/QpDkrmT.png" group-title="巴西",TCM Latin America Brazil (1306p)
+https://cdn-1.netplaygo.com.br/TCM/playlist.m3u8
 
 #EXTINF:-1 tvg-id="TLCLatinAmerica.us@Brazil" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/TLC_Logo.svg/960px-TLC_Logo.svg.png" group-title="巴西",TLC Latin America Brazil (720p)
 http://79.127.238.228:14433
