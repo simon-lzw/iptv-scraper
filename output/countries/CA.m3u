@@ -1,7 +1,7 @@
 #EXTM3U
 #PLAYLIST: 加拿大 (CA) IPTV 直播源
-#生成时间: 2026-12-30 08:59:19
-#频道数: 90
+#生成时间: 2026-12-30 20:33:07
+#频道数: 91
 
 # ===== 加拿大 (CA) =====
 
@@ -139,6 +139,9 @@ https://vtm1.msinteractiva.com/globaltv/globaltv/playlist.m3u8
 
 #EXTINF:-1 tvg-id="GlobalTV.pe@SD" tvg-logo="https://i.imgur.com/yuEou9C.png" group-title="加拿大",Global TV (Peru) (1080p)
 http://38.250.174.39:8199/play/a03z/index.m3u8
+
+#EXTINF:-1 tvg-id="GlobalTravelChannel.cn@SD" tvg-logo="https://i.imgur.com/7qpMDZx.png" group-title="加拿大",Global Travel Channel
+http://120.76.248.139/live/bfgd/4200000147.m3u8
 
 #EXTINF:-1 tvg-id="HaberGlobal.tr@SD" tvg-logo="https://i.imgur.com/fu6XeGS.png" group-title="加拿大",Haber Global (720p) [Not 24/7]
 https://tv.ensonhaber.com/haberglobal/haberglobal.m3u8
