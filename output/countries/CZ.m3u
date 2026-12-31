@@ -1,7 +1,7 @@
 #EXTM3U
 #PLAYLIST: 捷克 (CZ) IPTV 直播源
-#生成时间: 2026-12-30 20:33:07
-#频道数: 83
+#生成时间: 2026-12-31 08:57:46
+#频道数: 86
 
 # ===== 捷克 (CZ) =====
 
@@ -28,6 +28,12 @@ https://sktv.mxnticek.eu/new/stream.php?ch=CS%20Mystery
 
 #EXTINF:-1 tvg-id="CT1.cz@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/%C4%8CT1_logo_2012.svg/960px-%C4%8CT1_logo_2012.svg.png" group-title="捷克",CT1
 http://88.212.15.50/live/test_ct1_25p/playlist.m3u8
+
+#EXTINF:-1 tvg-id="CanalPlusActionEurope.nl@Czechia" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/Canal%2B_Action_2024.svg/1920px-Canal%2B_Action_2024.svg.png" group-title="捷克",Canal+ Action Europe Czechia
+http://176.65.153.99:3001/play/a017/index.m3u8
+
+#EXTINF:-1 tvg-id="CanalPlusDramaCzechia.cz@SD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/a/ab/Canal%2B_Drama_2026.svg/revision/latest?cb=20261022161753" group-title="捷克",Canal+ Drama Czechia
+http://176.65.153.99:3002/play/a00v/index.m3u8
 
 #EXTINF:-1 tvg-id="CartoonitoCEE.uk@Czechia" tvg-logo="https://i.imgur.com/9MrzLb1.png" group-title="捷克",Cartoonito CEE Czechia
 http://88.212.7.14/live/test_boomerang_tizen/playlist.m3u8
@@ -223,6 +229,9 @@ http://88.212.7.14/live/travel_xp/index.m3u8
 
 #EXTINF:-1 tvg-id="utv.cz" tvg-logo="https://imgur.com/ulfeIwM.png" group-title="捷克",UTV
 https://vysilani.zaktv.cz/broadcast/hls/utv/index.m3u8
+
+#EXTINF:-1 tvg-id="ViasatTrueCrime.pl@Czechia" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/1/18/Viasat_True_Crime_%2820.05.2026%29.png" group-title="捷克",Viasat True Crime Czechia
+http://176.65.153.99:3001/play/a00j/index.m3u8
 
 #EXTINF:-1 tvg-id="V1.cz" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/czech-republic/tv-v1-cz.png" group-title="捷克",Východoceská TV
 https://stream.polar.cz/vctv/vctvlive-1/playlist.m3u8
