@@ -1,7 +1,7 @@
 #EXTM3U
 #PLAYLIST: 秘鲁 (PE) IPTV 直播源
-#生成时间: 2026-12-31 20:47:13
-#频道数: 107
+#生成时间: 2027-01-01 09:18:31
+#频道数: 108
 
 # ===== 秘鲁 (PE) =====
 
@@ -172,6 +172,9 @@ https://v4.tustreaming.cl:2020/hls/ondatv/ondatv.m3u8
 
 #EXTINF:-1 tvg-id="OzonoTV.pe@SD" tvg-logo="https://i.imgur.com/Wkdibpv.png" group-title="秘鲁",Ozono TV (720p)
 https://live-evg8.tv360.bitel.com.pe/bitel/ozonotv/playlist.m3u8
+
+#EXTINF:-1 tvg-id="PBO.pe@SD" tvg-logo="https://i.imgur.com/vBpxX4S.png" group-title="秘鲁",PBO (Peru) (1080p)
+http://190.93.224.42/PBO/index.m3u8
 
 #EXTINF:-1 tvg-id="PanamericanaTV.pe" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/26/Panamericana_tv_2009.png" group-title="秘鲁",Panamericana TV
 http://45.171.108.253:8888/PANAMERICANA/index.m3u8
