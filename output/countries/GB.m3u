@@ -1,7 +1,7 @@
 #EXTM3U
 #PLAYLIST: 英国 (GB) IPTV 直播源
-#生成时间: 2027-01-02 08:47:54
-#频道数: 805
+#生成时间: 2027-01-02 19:13:44
+#频道数: 808
 
 # ===== 英国 (GB) =====
 
@@ -650,6 +650,9 @@ https://jmp2.uk/plu-61f1d27a189ed10007b7393e.m3u8
 #EXTINF:-1 tvg-id="DiscoveryChannel.uk@UK" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb2401.png" group-title="英国",Discovery Channel (United Kingdom) (720p)
 http://85.237.89.70:9590/uk-s/Discovery-Channel/index.m3u8
 
+#EXTINF:-1 tvg-id="DiscoveryTurbo.uk@SD" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb2409.png" group-title="英国",Discovery Turbo (United Kingdom) (576p)
+http://85.237.89.70:9590/uk-s/Discovery-Turbo/index.m3u8
+
 #EXTINF:-1 tvg-id="DivyaBhajan.in@SD" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/DivyaBhajan.png" group-title="英国",Divya Bhajan (1080p)
 https://jmp2.uk/stvp-IN1600002IQ
 
@@ -922,6 +925,9 @@ https://jmp2.uk/plu-67f7d328efc5473b6b4ac5f4.m3u8
 
 #EXTINF:-1 tvg-id="MTV.uk@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/MTV_2021_%28brand_version%29.svg/960px-MTV_2021_%28brand_version%29.svg.png" group-title="英国",MTV (United Kingdom) (720p)
 http://85.237.89.70:9590/uk-s/MTV-Music/index.m3u8
+
+#EXTINF:-1 tvg-id="MTV.uk@HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/MTV_2021_%28brand_version%29.svg/960px-MTV_2021_%28brand_version%29.svg.png" group-title="英国",MTV (United Kingdom) HD (720p)
+http://85.237.89.70:9590/uk-s/MTV-Hits/index.m3u8
 
 #EXTINF:-1 tvg-id="MacGyver.us@BR" tvg-logo="https://images.pluto.tv/channels/63eb9dc84e83e70008abea92/colorLogoPNG.png" group-title="英国",MacGyver
 https://jmp2.uk/plu-63eb9dc84e83e70008abea92.m3u8
@@ -2071,6 +2077,9 @@ http://15.204.22.117/stream/1530/index.m3u8
 
 #EXTINF:-1 tvg-id="SkySportsRacing.uk@UK" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1354.png" group-title="英国",Sky Sports Racing
 http://15.204.22.117/stream/845/index.m3u8
+
+#EXTINF:-1 tvg-id="SkySportsTennis.uk@SD" tvg-logo="https://i.postimg.cc/nLCng5F3/Sky-Sports-Tennis.png" group-title="英国",Sky Sports Tennis
+http://15.204.22.117/stream/841/index.m3u8
 
 #EXTINF:-1 tvg-id="SkySportsPlus.uk@HD" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb3839.png" group-title="英国",Sky Sports+
 http://15.204.22.117/stream/1531/index.m3u8
